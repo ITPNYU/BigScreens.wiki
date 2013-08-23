@@ -27,7 +27,7 @@
 (Mandatory)
 
 ##### Homework: 
-- Make something that lasts 3 minutes for 3840x1080 pixels. Be prepared to talk about it in terms of arc: Beginning - Middle - End. We will look at it on the wall at IAC the following week.
+- Make something that lasts 3 minutes for 3840x1080 pixels. We will look at it on the wall at IAC the following week. Be prepared to talk about it in terms of temporal arc: Beginning - Middle - End.
 - [Technical Specs for IAC](http://itp.nyu.edu/varwiki/BigScreens/FirstTime-F12)
 - [Set up your Dropbox Folder and put your homework in it](http://itp.nyu.edu/varwiki/BigScreens/Dropbox)
 - Set up a blog / site for your project (you may add a category to an existing blog). Each week, you should post documentation of project progress to your site. Link to it from here.
