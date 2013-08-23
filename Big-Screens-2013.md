@@ -10,8 +10,7 @@
 - [Big Screens Cinder](https://github.com/wdlindmeier/Most-Pixels-Ever-Cinder)
 
 
-https://github.com/shiffman/Most-Pixels-Ever
-Big Screen Syllabus
+# Syllabus
 
 ### Class 1: Meet at ITP, Friday, Sep 6, 12:30pm - 3:00pm
 
