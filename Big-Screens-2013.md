@@ -2,6 +2,8 @@
 - Mimi Yin, mimi.yin@nyu.edu
 - Office Hours Signup
 
+### [Projects](https://github.com/ITPNYU/BigScreens/wiki/Big-Screens-2013-Projects)
+
 ### Resources
 - Sign up for [Big Screens Google Group](https://groups.google.com/a/itp.nyu.edu/group/bigscreens/) (Mandatory)
 - [Logging into Screens](http://itp.nyu.edu/varwiki/BigScreens/LoggingIntoScreens)
@@ -49,7 +51,7 @@ Show and Tell! 10 minutes per project
 - Tutorial: [ASyncClient](https://github.com/shiffman/Most-Pixels-Ever-Processing/wiki/AsyncClient-Tutorial)
 - Tutorial: [Watchout Rendering / After Effects](http://itp.nyu.edu/varwiki/BigScreens/Rendering)
 
-[Sign-up here](https://github.com/ITPNYU/BigScreens/wiki/Big-Screens-2013-Sign-ups)
+[Sign-up here](https://github.com/ITPNYU/BigScreens/wiki/Big-Screens-2013-Projects)
 All examples are in [this GitHub repo] (https://github.com/ITPNYU/BigScreens)
 
 ##### Homework: 
