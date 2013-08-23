@@ -40,9 +40,7 @@
 
 ### Class 3: Friday Sep 20
 
-### Class 4: Friday, Sep 28
-
-## Class 5: Tutorials! Meet at ITP, Friday, Oct 4
+## Class 4: Tutorials! Meet at ITP, Friday, Sep 28
 
 - Tutorial: [Processing in Eclipse](https://github.com/shiffman/Most-Pixels-Ever/wiki/Eclipse-Tutorial)
 - Tutorial: [Dropbox and Eclipse](http://itp.nyu.edu/varwiki/BigScreens/DropBoxStuff)
@@ -57,6 +55,8 @@ All examples are in [this GitHub repo] (https://github.com/ITPNYU/BigScreens)
 ##### Homework: 
 - Technical Proposal (More details to come.)
 - Prepare a first prototype of your project running across the entire video wall. Test first at ITP before coming to IAC. Make sure you are signed up for a time to work at IAC for next week:
+
+### Class 5: Friday, Oct 4
 
 ### Class 6: Friday, Oct 11
 
