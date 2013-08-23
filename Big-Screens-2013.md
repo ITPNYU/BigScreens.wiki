@@ -4,7 +4,12 @@
 
 ### Resources
 - Sign up for [Big Screens Google Group](https://groups.google.com/a/itp.nyu.edu/group/bigscreens/) (Mandatory)
+- [Logging into Screens](http://itp.nyu.edu/varwiki/BigScreens/LoggingIntoScreens)
+- [Rendering Specs](http://itp.nyu.edu/varwiki/BigScreens/Rendering)
+- [Column Layout](http://itp.nyu.edu/varwiki/BigScreens/Columns)
 - [All other Big Screen wikis](http://itp.nyu.edu/varwiki/BigScreens/BigScreens)
+
+### Libraries
 - [Big Screens Processing](https://github.com/shiffman/Most-Pixels-Ever-Processing/)
 - [Big Screens Openframeworks](https://github.com/Flightphase/Most-Pixels-Ever)
 - [Big Screens Cinder](https://github.com/wdlindmeier/Most-Pixels-Ever-Cinder)
@@ -21,7 +26,7 @@
 - Overview of Most Pixels Ever library
 
 - Tutorial: Dropbox && DropBoxStuff
-- Sign up for Big Screens Google Group: https://groups.google.com/a/itp.nyu.edu/group/bigscreens/ (Mandatory)
+- [Sign up for Big Screens Google Group](https://groups.google.com/a/itp.nyu.edu/group/bigscreens/) (Mandatory)
 
 ##### Homework: 
 - Set up a blog / site for your project (you may add a category to an existing blog). Each week, you should post documentation of project progress to your site. Link to it from here.
