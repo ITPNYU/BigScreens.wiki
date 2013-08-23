@@ -11,7 +11,7 @@
 
 ### Rendering Files, Code Examples & Libraries
 - [Basic Big Screens Examples](https://github.com/ITPNYU/BigScreens)
-- [Most-Pixels-Ever-Processing](https://github.com/shiffman/Most-Pixels-Ever-Processing/) | [MPE Tutorials](https://github.com/shiffman/Most-Pixels-Ever-Processing/wiki)
+- [Most-Pixels-Ever-Processing](https://github.com/shiffman/Most-Pixels-Ever-Processing/) | [MPE-Processing Tutorials](https://github.com/shiffman/Most-Pixels-Ever-Processing/wiki)
 - [Most-Pixels-Ever-Openframeworks](https://github.com/Flightphase/Most-Pixels-Ever)
 - [Most-Pixels-Ever-Cinder](https://github.com/wdlindmeier/Most-Pixels-Ever-Cinder)
 
