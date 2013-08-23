@@ -24,14 +24,13 @@
 
 - Overview of IAC video wall system
 - Overview of Most Pixels Ever library
-
-- Tutorial: Dropbox && DropBoxStuff
-- [Sign up for Big Screens Google Group](https://groups.google.com/a/itp.nyu.edu/group/bigscreens/) (Mandatory)
+(Mandatory)
 
 ##### Homework: 
-- Set up a blog / site for your project (you may add a category to an existing blog). Each week, you should post documentation of project progress to your site. Link to it from here.
 - Make something that lasts 3 minutes for 3840x1080 pixels. Be prepared to talk about it in terms of arc: Beginning - Middle - End. We will look at it on the wall at IAC the following week.
 - [Technical Specs for IAC](http://itp.nyu.edu/varwiki/BigScreens/FirstTime-F12)
+- [Set up your Dropbox Folder and put your homework in it](http://itp.nyu.edu/varwiki/BigScreens/Dropbox)
+- Set up a blog / site for your project (you may add a category to an existing blog). Each week, you should post documentation of project progress to your site. Link to it from here.
 
 ## Class 2: Meet at IAC, Friday, Sep 13, 12:30 - 3:00 pm
 
