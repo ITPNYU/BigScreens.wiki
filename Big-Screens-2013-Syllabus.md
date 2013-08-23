@@ -15,10 +15,8 @@ Big Screen Syllabus
 
 ### Class 1: Meet at ITP, Friday, Sep 6, 12:30pm - 3:00pm
 
-- IAC Video Wall: Architecture as a medium
-- What does interactivity mean at the Big Screens event?
+- IAC Video Wall: Architecture as a visual/performative/interactive medium.
 - Past projects
-- Big Screens as a Performance: 3 minutes to...
 
 - Overview of IAC video wall system
 - Overview of Most Pixels Ever library
@@ -26,7 +24,7 @@ Big Screen Syllabus
 - Tutorial: Dropbox && DropBoxStuff
 - Sign up for Big Screens Google Group: https://groups.google.com/a/itp.nyu.edu/group/bigscreens/ (Mandatory)
 
-Homework: 
+##### Homework: 
 - Set up a blog / site for your project (you may add a category to an existing blog). Each week, you should post documentation of project progress to your site. Link to it from here.
 - Make something that lasts 3 minutes for 3840x1080 pixels. Be prepared to talk about it in terms of arc: Beginning - Middle - End. We will look at it on the wall at IAC the following week.
 - [Technical Specs for IAC](http://itp.nyu.edu/varwiki/BigScreens/FirstTime-F12)
@@ -50,7 +48,7 @@ Show and Tell! 10 minutes per project
 
 All examples are in [this GitHub repo] (https://github.com/ITPNYU/BigScreens)
 
-Homework: 
+##### Homework: 
 - Technical Proposal (More details to come.)
 - Prepare a first prototype of your project running across the entire video wall. Test first at ITP before coming to IAC. Make sure you are signed up for a time to work at IAC for next week:
 
