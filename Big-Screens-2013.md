@@ -19,7 +19,7 @@
 
 ### Class 1: Meet at ITP, Friday, Sep 6, 12:30pm - 3:00pm
 
-- IAC Video Wall: Architecture as a visual/performative/interactive medium.
+- IAC Video Wall: Architecture as a medium.
 - Past projects
 - Overview of IAC video wall system
 - Overview of Most Pixels Ever library
