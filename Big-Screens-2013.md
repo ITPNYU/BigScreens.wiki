@@ -21,10 +21,8 @@
 
 - IAC Video Wall: Architecture as a visual/performative/interactive medium.
 - Past projects
-
 - Overview of IAC video wall system
 - Overview of Most Pixels Ever library
-(Mandatory)
 
 ##### Homework: 
 - Make something that lasts 3 minutes for 3840x1080 pixels. We will look at it on the wall at IAC the following week. Be prepared to talk about it in terms of temporal arc: Beginning - Middle - End.
