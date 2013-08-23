@@ -1,6 +1,6 @@
 - Fall 2013, Fridays, 12:30pm - 3:00pm
 - Mimi Yin, mimi.yin@nyu.edu
-- Office Hours Signup
+- [Office Hours Signup](https://itp.nyu.edu/inwiki/Signup/Mimi)
 
 ### [Projects](https://github.com/ITPNYU/BigScreens/wiki/Big-Screens-2013-Projects)
 
