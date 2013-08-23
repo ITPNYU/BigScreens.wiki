@@ -42,7 +42,7 @@ Show and Tell! 10 minutes per project
 
 ### Class 4: Friday, Sep 28
 
-## Class 5: Friday, Oct 4
+## Class 5: Tutorials! Meet at ITP, Friday, Oct 4
 
 - Tutorial: [Processing in Eclipse](https://github.com/shiffman/Most-Pixels-Ever/wiki/Eclipse-Tutorial)
 - Tutorial: [Dropbox and Eclipse](http://itp.nyu.edu/varwiki/BigScreens/DropBoxStuff)
