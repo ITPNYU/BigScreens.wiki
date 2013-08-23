@@ -42,12 +42,12 @@ Show and Tell! 10 minutes per project
 
 ## Class 5: Friday, Oct 4
 
-- Tutorial: Processing in eclipse: https://github.com/shiffman/Most-Pixels-Ever/wiki/Eclipse-Tutorial
-- Tutorial: dropbox and eclipse: DropBoxStuff
+- Tutorial: [Processing in Eclipse](https://github.com/shiffman/Most-Pixels-Ever/wiki/Eclipse-Tutorial)
+- Tutorial: [Dropbox and Eclipse](http://itp.nyu.edu/varwiki/BigScreens/DropBoxStuff)
 - Tutorial: openFrameWorks for video playback OFVideoPlayer
-- Tutorial: MPEMessaging, MPEMessagingPart2
-- Tutorial: ASyncClient
-- Tutorial: Watchout Rendering / After Effects
+- Tutorial: [User and data inputs through MPE Messaging](http://itp.nyu.edu/varwiki/BigScreens/MPEMessaging)
+- Tutorial: [ASyncClient](https://github.com/shiffman/Most-Pixels-Ever-Processing/wiki/AsyncClient-Tutorial)
+- Tutorial: [Watchout Rendering / After Effects](http://itp.nyu.edu/varwiki/BigScreens/Rendering)
 
 All examples are in [this GitHub repo] (https://github.com/ITPNYU/BigScreens)
 
