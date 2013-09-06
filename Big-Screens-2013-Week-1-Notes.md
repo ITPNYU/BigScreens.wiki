@@ -156,6 +156,7 @@ With high-res: You can think about textures
 * [Bill Viola - The Greeting](https://www.youtube.com/watch?v=RTPf6mHKYD0) - start at 5:00
 
 # Narrative Arc
+* [Graphs of narrative arc](https://www.google.com/search?q=Narrative+Arc&um=1&ie=UTF-8&hl=en&tbm=isch&source=og&sa=N&tab=wi&ei=QDwqUonUK5ei4APDgIHQCA&biw=1201&bih=882&sei=QjwqUo2XEKXD4APJuYDICQ)
 * [Space Odyssey](https://www.youtube.com/watch?v=e-QFj59PON4)
 * [Louis C.K.](http://www.youtube.com/watch?v=jthonveVvDg)
 * [Run Lola Run](https://www.youtube.com/watch?v=1tIuD5aqc4o)
