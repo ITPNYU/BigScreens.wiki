@@ -79,7 +79,7 @@ The Residents!
    * [Mermaids](http://www.gowallpaper.co.uk/media/catalog/product/w/a/walltastic_mermaids_scene_wallpaper_mural_40588_4.jpg)
 
 ### Big Screens Magnifies
-* http://www.thebohmerian.com/wp-content/uploads/2012/04/a-large-scale-wall-mural-collaboration-with-french-
+* [Eye and Finger](http://www.thebohmerian.com/wp-content/uploads/2012/04/a-large-scale-wall-mural-collaboration-with-french-)
 * [Stipple Art] (http://arrestedmotion.com/wp-content/uploads/2011/04/5593989115_c20b1aa56a_b.jpg)
 * Mount Rushmore
 * Roy Lichtenstein
