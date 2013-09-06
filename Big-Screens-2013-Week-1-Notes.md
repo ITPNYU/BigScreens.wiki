@@ -44,10 +44,10 @@ Prysm Screen
 - After Effects --> OF or Watchout (takes time!!!)
 
 # What is Big Screens Anyway?
-- Pushing the boundaries of the space/time continuum?
+Big Screens is pushing the boundaries of the space/time continuum!
 
 What's possible?
-http://itp.nyu.edu/varwiki/BigScreens/TheOthers
+[Compendium of Past Projects](http://itp.nyu.edu/varwiki/BigScreens/TheOthers)
 
 * 3 giant dollhouses: [Stopover](http://emilywebster.com/stopover/)
 * Faking "interactive": [Claptime](https://vimeo.com/2542561)
