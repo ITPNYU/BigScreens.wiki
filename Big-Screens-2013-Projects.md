@@ -8,4 +8,3 @@
 - Zhenzhen Qi | Yang Wang
 - Tiffany K Hewlett | Myriam G Melki
 - Maria Paula Saba dos Reis | Samuel J Slover
-- Tarana Gupta
