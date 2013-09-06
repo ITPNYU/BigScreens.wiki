@@ -1,8 +1,9 @@
 ### Basic Technical Specs on the space
 - Pixel Space: 11520 x 947-ish (1080)
 - 3840 x 1080 pixels per "computer"
-- 3 tower computers
+- 3 computers
 - 1 app that runs on all 3
+- 1 optional "MPE" server (which lives in computer 2)
 
 Prysm Screen
 - Max resolution is actually 22,000 x 1920 - We're not using all of this.
