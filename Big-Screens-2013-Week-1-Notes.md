@@ -153,7 +153,7 @@ With high-res: You can think about textures
 - Laugh and cried and see a whole life flash before their eyes.
 
 ### Magnification Through Time
-* [Bill Viola - The Greeting](https://www.youtube.com/watch?v=RTPf6mHKYD0 (start at 5:00))
+* [Bill Viola - The Greeting](https://www.youtube.com/watch?v=RTPf6mHKYD0) - start at 5:00
 
 # Narrative Arc
 * [Space Odyssey](https://www.youtube.com/watch?v=e-QFj59PON4)
