@@ -4,6 +4,7 @@
 - 3 computers
 - 1 app that runs on all 3
 - 1 optional "MPE" server (which lives in computer 2)
+- Or you can use IAC's Watchout system for pre-rendered stuff.
 
 Prysm Screen
 - Max resolution is actually 22,000 x 1920 - We're not using all of this.
