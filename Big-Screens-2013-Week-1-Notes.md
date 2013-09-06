@@ -5,7 +5,7 @@
 - 1 app that runs on all 3
 
 Prysm Screen
-- Max resolution is 22,000 x 1920
+- Max resolution is actually 22,000 x 1920 - We're not using all of this.
 - 568 tiles putting out 13w per tile
 
 *****
