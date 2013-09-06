@@ -59,11 +59,11 @@ http://itp.nyu.edu/varwiki/BigScreens/TheOthers
 
 ****
 The Residents!
-* [Roopa](https://vimeo.com/73492825)
-* [Sarah](http://sarahmak.es/huge-videos)
-* [Danne](https://vimeo.com/61396508)
-* [Jihyun](https://vimeo.com/62662256)
-* [Antonius](https://vimeo.com/40616469)
+* [Roopa](https://vimeo.com/73492825): Tesla
+* [Sarah](http://sarahmak.es/huge-videos): Glitchy Heads
+* [Danne](https://vimeo.com/61396508): Splat!
+* [Jihyun](https://vimeo.com/62662256): Grumpyland
+* [Antonius](https://vimeo.com/40616469): Pool
 
 *****
 
