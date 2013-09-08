@@ -8,7 +8,7 @@
 - Tiffany K Hewlett | Myriam G Melki
 - Maria Paula Saba dos Reis | Samuel J Slover
 
-# Thurs Sep 19 @IAC
+### Thurs Sep 19 @IAC
 * 11:30-2
    * Team 1:
    * Team 2: 
@@ -16,7 +16,7 @@
    * Team 1:
    * Team 2: 
 
-# Fri Sep 20 @IAC
+### Fri Sep 20 @IAC
 * 11:30-2
    * Team 1:
    * Team 2: 
