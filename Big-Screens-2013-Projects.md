@@ -9,18 +9,14 @@
 - Maria Paula Saba dos Reis | Samuel J Slover
 
 ### Thurs Sep 19 @IAC
-* 11:30-2:00PM
-   * Team 1:
-   * Team 2: 
-* 2:00-4:30PM
-   * Team 1:
-   * Team 2: 
+* 11:00 - 1:00PM
+* 12:00 - 2:00PM
+* 1:00 - 3:00PM
+* 2:00 - 4:00PM
 
 ### Fri Sep 20 @IAC
-* 11:30-2:00PM
-   * Team 1:
-   * Team 2: 
-* 2:00-4:30PM
-   * Team 1:
-   * Team 2: 
+* 11:00 - 1:00PM
+* 12:00 - 2:00PM
+* 1:00 - 3:00PM
+* 2:00 - 4:00PM
  
