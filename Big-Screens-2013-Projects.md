@@ -1,5 +1,5 @@
 # Project Blogs
-- Alexandra Diracles | Talya G. Stein Rochlin
+- http://itp.nyu.edu/~tsr267/MyPOV/category/big-screens/ - Alexandra Diracles | Talya G. Stein Rochlin
 - Maria Fernanda Alves da Silva | Hanbyul Jo
 - Jiyoung Jung | Ju Young Park
 - Yuliya Parshina |Yang Jiang
