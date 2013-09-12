@@ -15,7 +15,7 @@
 * 3:00 - 5:00PM
 
 ### Fri Sep 20 @IAC
-* 11:00 - 1:00PM
+* 11:00 - 1:00PM - Alexandra Diracles | Talya G. Stein Rochlin
 * 12:00 - 2:00PM
 * 2:00 - 4:00PM
 * 3:00 - 5:00PM
