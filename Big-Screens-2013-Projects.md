@@ -16,7 +16,7 @@
 
 ### Fri Sep 20 @IAC
 * 11:00 - 1:00PM - Alexandra Diracles | Talya G. Stein Rochlin
-* 12:00 - 2:00PM
+* 12:00 - 2:00PM - Maria Paula Saba dos Reis | Samuel J Slover
 * 2:00 - 4:00PM
 * 3:00 - 5:00PM
  
