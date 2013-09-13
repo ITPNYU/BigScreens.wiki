@@ -9,7 +9,7 @@
 - Maria Paula Saba dos Reis | Samuel J Slover
 
 ### Thurs Sep 19 @IAC
-* 11:00 - 1:00PM
+* 11:00 - 1:00PM - Jess Jiyoung Jung | Juyoung Park
 * 12:00 - 2:00PM
 * 2:00 - 4:00PM
 * 3:00 - 5:00PM
