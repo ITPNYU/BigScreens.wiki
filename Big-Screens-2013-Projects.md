@@ -3,7 +3,7 @@
 - Maria Fernanda Alves da Silva | Hanbyul Jo
 - Jiyoung Jung | Ju Young Park
 - Yuliya Parshina |Yang Jiang
-- Ryan T Bartley |William D Lindmeier	
+- Ryan T Bartley | William D Lindmeier	
 - Seyedenegar Behbahani | Wajma Mohseni
 - Tiffany K Hewlett | Myriam G Melki
 - Maria Paula Saba dos Reis | Samuel J Slover
@@ -17,6 +17,6 @@
 ### Fri Sep 20 @IAC
 * 11:00 - 1:00PM - Alexandra Diracles | Talya G. Stein Rochlin
 * 12:00 - 2:00PM - Maria Paula Saba dos Reis | Samuel J Slover
-* 2:00 - 4:00PM
+* 2:00 - 4:00PM - Bill Lindmeier | Ryan Bartley
 * 3:00 - 5:00PM
  
