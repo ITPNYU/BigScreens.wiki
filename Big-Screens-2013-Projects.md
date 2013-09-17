@@ -26,7 +26,7 @@
 
 ### 10AM-12:00PM
 * Room 20: Processing with MPE (Mimi)
-* Room 15: After Effects --> OF or Watchout
+* Room 15: After Effects --> OF or Watchout (Roopa)
    * Generative Graphics (Processing/OF) --> After Effects
 * Conf Room: Cinder + MPE (Bill and Ryan?)
 
