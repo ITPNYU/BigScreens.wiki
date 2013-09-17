@@ -26,9 +26,9 @@
 
 ### 10AM-12:00PM
 * Room 20: Processing with MPE (Mimi)
-* Conf Room: Cinder + MPE (Bill and Ryan?)
 * Room 15: After Effects --> OF or Watchout
    * Generative Graphics (Processing/OF) --> After Effects
+* Conf Room: Cinder + MPE (Bill and Ryan?)
 
 ### 12:00-1:00PM: LUNCH
 
