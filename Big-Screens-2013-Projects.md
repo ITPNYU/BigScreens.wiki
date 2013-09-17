@@ -18,7 +18,7 @@
 * 10:00 - 12:00PM -
 * 11:00 - 1:00PM - Alexandra Diracles | Talya G. Stein Rochlin
 * 12:00 - 2:00PM - Maria Paula Saba dos Reis | Samuel J Slover
-* 1:00 - 3:00PM -
+* 1:00 - 3:00PM - Negar Behbahani | Wajma Mohseni
 * 2:00 - 4:00PM - Bill Lindmeier | Ryan Bartley
 * 3:00 - 5:00PM - Yuliya | DD 
  
