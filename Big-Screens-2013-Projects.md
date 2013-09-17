@@ -12,7 +12,7 @@
 * 11:00 - 1:00PM - Jess Jiyoung Jung | Juyoung Park
 * 12:00 - 2:00PM
 * 2:00 - 4:00PM
-* 3:00 - 5:00PM
+* 3:00 - 5:00PM - Mary Fe | HanByul Jo
 
 ### Fri Sep 20 @IAC
 * 11:00 - 1:00PM - Alexandra Diracles | Talya G. Stein Rochlin
