@@ -34,6 +34,7 @@
 ### 1-2:30PM
 * Room 50: OF/Processing + Video
 * Conf Room: Cinder + MPE (Bill and Ryan?)
+
 ### 2:30-3:00PM
 * Lounge: Logging into the screens (Everyone)
  
