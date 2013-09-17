@@ -24,16 +24,17 @@
 
 # Tutorials on Oct 4th
 
-### 10AM-12PM
+### 10AM-12:00PM
 * Room 20: Processing with MPE (Mimi)
+* Conf Room: Cinder + MPE (Bill and Ryan?)
 * Room 15: After Effects --> OF or Watchout
    * Generative Graphics (Processing/OF) --> After Effects
 
-### 12-1PM: LUNCH
+### 12:00-1:00PM: LUNCH
 
-### 1-2:30PM
+### 1:00-2PM
 * Room 50: OF/Processing + Video
-* Conf Room: Cinder + MPE (Bill and Ryan?)
+* Conf Room: Mobile interaction
 
 ### 2:30-3:00PM
 * Lounge: Logging into the screens (Everyone)
