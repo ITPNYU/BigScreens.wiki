@@ -21,4 +21,19 @@
 * 2:00 - 4:00PM - Negar Behbahani | Wajma Mohseni
 * 3:00 - 5:00PM - Bill Lindmeier | Ryan Bartley
 * 3:00 - 5:00PM - Yuliya | DD 
+
+# Tutorials on Oct 4th
+
+### 10AM-12PM
+* Room 20: Processing with MPE (Mimi)
+* Room 15: AfterEffects --> OF or Watchout
+   * Generative Graphics (Processing/OF) --> After Effects
+
+### 12-1PM: LUNCH
+
+### 1-2:30PM
+* Room 50: OF/Processing + Video
+* Conf Room: Cinder + MPE (Bill and Ryan?)
+### 2:30-3:00PM
+* Lounge: Logging into the screens (Everyone)
  
