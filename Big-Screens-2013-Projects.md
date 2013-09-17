@@ -34,7 +34,7 @@
 
 ### 1:00-2:30PM
 * Room 50: OF/Processing + Video
-* Conf Room: Mobile interaction
+* Conf Room: Mobile device interaction
 
 ### 2:30-3:00PM
 * Lounge: Logging into the screens (Everyone)
