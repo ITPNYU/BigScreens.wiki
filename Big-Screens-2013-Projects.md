@@ -26,7 +26,7 @@
 
 ### 10AM-12PM
 * Room 20: Processing with MPE (Mimi)
-* Room 15: AfterEffects --> OF or Watchout
+* Room 15: After Effects --> OF or Watchout
    * Generative Graphics (Processing/OF) --> After Effects
 
 ### 12-1PM: LUNCH
