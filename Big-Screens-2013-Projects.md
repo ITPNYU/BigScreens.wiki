@@ -32,7 +32,7 @@
 
 ### 12:00-1:00PM: LUNCH
 
-### 1:00-2PM
+### 1:00-2:30PM
 * Room 50: OF/Processing + Video
 * Conf Room: Mobile interaction
 
