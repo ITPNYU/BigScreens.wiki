@@ -19,9 +19,8 @@
 5. Sources of inspiration
 
 #IF YOU'RE DOING INTERACTION...
-Some questions to begin trying to answer:
+Some questions to begin trying to answer: Who's participating? (A performer? Whole audience? Select audience?)
 
-##Who's participating? (A performer? Whole audience? Select audience?)
 ###Performer: 
 - Some early thoughts on how you will draw the audience's attention to the tiny person in front of the giant screen.
 - What role does the performer play in your concept / narrative / piece?
