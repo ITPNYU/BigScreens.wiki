@@ -19,13 +19,14 @@
 5. Sources of inspiration
 
 #IF YOU'RE DOING INTERACTION...
-Some questions to begin trying to answer: Who's participating? (A performer? Whole audience? Select audience?)
+###Who's participating? (A performer? Whole audience? Select audience?)
 
-###Performer: 
+### Performer: 
 - Some early thoughts on how you will draw the audience's attention to the tiny person in front of the giant screen.
 - What role does the performer play in your concept / narrative / piece?
 - Through what medium will the performer be expressing themselves? Sensors? Mouse/Keyboard? You operating mouse/keyboard in response to performer?
-###Audience:
+
+### Audience:
 - What's the call to action?
 - What's the motivation to participate? (Seeing themselves on the screen? Competition? Morbid curiosity?)
 - What's the pay-off for participation?
