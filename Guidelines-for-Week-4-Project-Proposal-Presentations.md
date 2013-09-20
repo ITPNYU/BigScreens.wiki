@@ -1,5 +1,7 @@
 **Time:** 5 minutes + discussion time.
+
 **Goal:** "Draw" as vivid a picture of your project idea as you can for the class to react to, provide feedback on and discuss.
+
 **Who will be there:** The whole class + residents.
 
 #Points to hit.
