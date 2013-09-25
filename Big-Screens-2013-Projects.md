@@ -5,7 +5,7 @@
 - Yuliya Parshina |Yang Jiang
 - Ryan T Bartley | William D Lindmeier	
 - Seyedenegar Behbahani | Wajma Mohseni
-- Tiffany K Hewlett | Myriam G Melki
+- http://bigscreens-tiffmyr.tumblr.com/ Tiffany K Hewlett | Myriam G Melki 
 - Maria Paula Saba dos Reis | Samuel J Slover
 
 ### Thurs Sep 19 @IAC
