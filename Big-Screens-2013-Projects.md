@@ -12,7 +12,7 @@
 ### 10AM-12:00PM
 * Room 20: Processing with MPE (Mimi)
    * Your name here
-* Conf Room: After Effects --> OF or Watchout Generative Graphics (Processing/OF) --> After Effects (Roopa)
+* Conf Room: After Effects --> OF or Watchout (Roopa)
    * Your name here
 * Room 15: Mobile device interaction (Jihyun)
    * Your name here
