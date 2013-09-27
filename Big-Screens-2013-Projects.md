@@ -12,9 +12,9 @@
 ### 10AM-12:00PM
 * Room 20: Processing with MPE (Mimi)
    * Tiffany / Ju Young Park
-* Conf Room: After Effects --> OF or Watchout (Roopa)
-   * Negar & Wajma - Myriam
    * Talya
+* Conf Room: After Effects --> OF or Watchout (Roopa)
+   * Negar & Wajma - Myriam 
 * Room 15: Mobile device interaction (Jihyun)
    * Jess Jiyoung Jung
    * Allie
