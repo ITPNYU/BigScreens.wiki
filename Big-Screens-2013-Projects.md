@@ -11,9 +11,9 @@
 
 ### 10AM-12:00PM
 * Room 20: Processing with MPE (Mimi)
-   * Your name here
+   * Tiffany
 * Conf Room: After Effects --> OF or Watchout (Roopa)
-   * Negar & Wajma
+   * Negar & Wajma - Myriam
 * Room 15: Mobile device interaction (Jihyun)
    * Your name here
 
@@ -21,7 +21,7 @@
 
 ### 1:00-2:30PM
 * Room 50: OF/Processing + Video (Mimi and Jihyun)
-   * Your name here
+   * Tiffany & Myriam - 
 * Conf Room: Cinder + MPE (Bill and Ryan?)
    * Your name here
 
