@@ -26,6 +26,9 @@
 * Room 50: OF/Processing + Video (Mimi and Jihyun)
    * Tiffany & Myriam - 
    * T & A
+* Room 15: After Effects --> OF or Watchout (Roopa)
+   * Negar & Wajma - Myriam
+   * Talya
 * Conf Room: Cinder + MPE (Bill and Ryan?)
    * Ju Young Park / Jess Jiyoung Jung
 
