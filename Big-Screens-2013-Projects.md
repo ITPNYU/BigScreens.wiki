@@ -3,7 +3,7 @@
 - http://hanbyul-here.tumblr.com/tagged/bigscreen Maria Fernanda Alves da Silva | Hanbyul Jo
 - https://www.dropbox.com/s/uxeukl15z6lezpo/concept%20proposal.pdf -Jiyoung Jung | Ju Young Park
 - Yuliya Parshina |Yang Jiang
-- Ryan T Bartley | William D Lindmeier	
+- https://github.com/wdlindmeier/bigscreens/wiki Ryan T Bartley | William D Lindmeier	
 - Seyedenegar Behbahani | Wajma Mohseni
 - http://bigscreens-tiffmyr.tumblr.com/ Tiffany K Hewlett | Myriam G Melki 
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
