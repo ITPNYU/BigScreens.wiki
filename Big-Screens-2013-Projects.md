@@ -11,7 +11,8 @@
 
 ### 10AM-12:00PM
 * Room 20: Processing with MPE (Mimi)
-   * Tiffany / Ju Young Park
+   * Tiffany
+   * Ju Young Park
    * Talya
 * Conf Room: After Effects --> OF or Watchout (Roopa)
    * Negar & Wajma - Myriam
@@ -28,7 +29,8 @@
    * Tiffany & Myriam - 
    * T & A
 * Conf Room: Cinder + MPE (Bill and Ryan?)
-   * Ju Young Park / Jess Jiyoung Jung
+   * Ju Young Park 
+   * Jess Jiyoung Jung
 
 ### 2:30-3:00PM
 * Lounge: Logging into the screens (Everyone)
