@@ -15,7 +15,7 @@
 * Conf Room: After Effects --> OF or Watchout (Roopa)
    * Negar & Wajma - Myriam
 * Room 15: Mobile device interaction (Jihyun)
-   * Your name here
+   * Jess Jiyoung Jung
 
 ### 12:00-1:00PM: LUNCH
 
