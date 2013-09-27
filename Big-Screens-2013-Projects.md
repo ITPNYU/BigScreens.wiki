@@ -6,7 +6,7 @@
 - Ryan T Bartley | William D Lindmeier	
 - Seyedenegar Behbahani | Wajma Mohseni
 - http://bigscreens-tiffmyr.tumblr.com/ Tiffany K Hewlett | Myriam G Melki 
-- http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba dos Reis | Samuel J Slover
+- http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 # Tutorials on Oct 4th
 
 ### 10AM-12:00PM
