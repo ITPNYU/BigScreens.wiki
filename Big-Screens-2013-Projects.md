@@ -13,7 +13,7 @@
 * Room 20: Processing with MPE (Mimi)
    * Your name here
 * Conf Room: After Effects --> OF or Watchout (Roopa)
-   * Your name here
+   * Negar & Wajma
 * Room 15: Mobile device interaction (Jihyun)
    * Your name here
 
