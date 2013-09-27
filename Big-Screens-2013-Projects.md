@@ -14,14 +14,18 @@
    * Tiffany / Ju Young Park
 * Conf Room: After Effects --> OF or Watchout (Roopa)
    * Negar & Wajma - Myriam
+   * Talya
 * Room 15: Mobile device interaction (Jihyun)
    * Jess Jiyoung Jung
+   * Allie
+   
 
 ### 12:00-1:00PM: LUNCH
 
 ### 1:00-2:30PM
 * Room 50: OF/Processing + Video (Mimi and Jihyun)
    * Tiffany & Myriam - 
+   * T & A
 * Conf Room: Cinder + MPE (Bill and Ryan?)
    * Ju Young Park / Jess Jiyoung Jung
 
