@@ -23,7 +23,7 @@
 * Room 50: OF/Processing + Video (Mimi and Jihyun)
    * Tiffany & Myriam - 
 * Conf Room: Cinder + MPE (Bill and Ryan?)
-   * Your name here
+   * Ju Young Park / Jess Jiyoung Jung
 
 ### 2:30-3:00PM
 * Lounge: Logging into the screens (Everyone)
