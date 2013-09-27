@@ -7,7 +7,24 @@
 - Seyedenegar Behbahani | Wajma Mohseni
 - http://bigscreens-tiffmyr.tumblr.com/ Tiffany K Hewlett | Myriam G Melki 
 - Maria Paula Saba dos Reis | Samuel J Slover
+# Tutorials on Oct 4th
 
+### 10AM-12:00PM
+* Room 20: Processing with MPE (Mimi)
+* Room 15: After Effects --> OF or Watchout (Roopa)
+   * Generative Graphics (Processing/OF) --> After Effects
+* Conf Room: Mobile device interaction
+
+### 12:00-1:00PM: LUNCH
+
+### 1:00-2:30PM
+* Room 50: OF/Processing + Video
+* Conf Room: Cinder + MPE (Bill and Ryan?)
+
+### 2:30-3:00PM
+* Lounge: Logging into the screens (Everyone)
+
+# Sep 19-20 @IAC
 ### Thurs Sep 19 @IAC
 * 11:00 - 1:00PM - Jess Jiyoung Jung | Juyoung Park
 * 12:00 - 2:00PM
@@ -22,20 +39,5 @@
 * 3:00 - 5:00PM - Bill Lindmeier | Ryan Bartley
 * 3:00 - 5:00PM - Yuliya | DD 
 
-# Tutorials on Oct 4th
 
-### 10AM-12:00PM
-* Room 20: Processing with MPE (Mimi)
-* Room 15: After Effects --> OF or Watchout (Roopa)
-   * Generative Graphics (Processing/OF) --> After Effects
-* Conf Room: Cinder + MPE (Bill and Ryan?)
-
-### 12:00-1:00PM: LUNCH
-
-### 1:00-2:30PM
-* Room 50: OF/Processing + Video
-* Conf Room: Mobile device interaction
-
-### 2:30-3:00PM
-* Lounge: Logging into the screens (Everyone)
  
