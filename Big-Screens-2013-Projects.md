@@ -13,12 +13,12 @@
 * Room 20: Processing with MPE (Mimi)
 * Room 15: After Effects --> OF or Watchout (Roopa)
    * Generative Graphics (Processing/OF) --> After Effects
-* Conf Room: Mobile device interaction
+* Conf Room: Mobile device interaction (Jihyun)
 
 ### 12:00-1:00PM: LUNCH
 
 ### 1:00-2:30PM
-* Room 50: OF/Processing + Video
+* Room 50: OF/Processing + Video (Mimi and Jihyun)
 * Conf Room: Cinder + MPE (Bill and Ryan?)
 
 ### 2:30-3:00PM
