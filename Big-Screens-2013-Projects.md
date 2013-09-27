@@ -1,7 +1,7 @@
 # Project Blogs
 - http://itp.nyu.edu/~tsr267/MyPOV/category/big-screens/ - Alexandra Diracles | Talya G. Stein Rochlin
 - http://hanbyul-here.tumblr.com/tagged/bigscreen Maria Fernanda Alves da Silva | Hanbyul Jo
-- Jiyoung Jung | Ju Young Park
+- https://www.dropbox.com/s/uxeukl15z6lezpo/concept%20proposal.pdf -Jiyoung Jung | Ju Young Park
 - Yuliya Parshina |Yang Jiang
 - Ryan T Bartley | William D Lindmeier	
 - Seyedenegar Behbahani | Wajma Mohseni
