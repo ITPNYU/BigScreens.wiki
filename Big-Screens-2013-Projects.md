@@ -11,9 +11,9 @@
 
 ### 10AM-12:00PM
 * Room 20: Processing with MPE (Mimi)
-* Room 15: After Effects --> OF or Watchout (Roopa)
+* Conf Room: After Effects --> OF or Watchout (Roopa)
    * Generative Graphics (Processing/OF) --> After Effects
-* Conf Room: Mobile device interaction (Jihyun)
+* Room 15: Mobile device interaction (Jihyun)
 
 ### 12:00-1:00PM: LUNCH
 
