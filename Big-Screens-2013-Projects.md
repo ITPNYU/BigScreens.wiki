@@ -15,6 +15,8 @@
    * Tiffany
    * Ju Young Park
    * Talya
+   * Hanbyul 
+   * Mary Fe
 * Conf Room: After Effects --> OF or Watchout (Roopa)
    * Negar & Wajma - Myriam
    * Talya
@@ -24,11 +26,14 @@
    
 
 ### 12:00-1:00PM: LUNCH
+   * Mary Fe
 
 ### 1:00-2:30PM
 * Room 50: OF/Processing + Video (Mimi and Jihyun)
-   * Tiffany & Myriam - 
+   * Tiffany & Myriam  
    * T & A
+   * Mary Fe 
+   * Hanbyul
 * Conf Room: Cinder + MPE (Bill and Ryan?)
    * Ju Young Park 
    * Jess Jiyoung Jung
