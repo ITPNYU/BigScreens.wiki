@@ -9,6 +9,7 @@
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 # Tutorials on Oct 4th
 
+# Oct 4 Tutorials
 ### 10AM-12:00PM
 * Room 20: Processing with MPE (Mimi)
    * Tiffany
