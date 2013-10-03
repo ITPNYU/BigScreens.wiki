@@ -28,17 +28,18 @@
 ### 12:00-1:00PM: LUNCH
    * Mary Fe
    * Sam
+   * Hanbyul (Big one)
 
 ### 1:00-2:30PM
 * Room 50: OF/Processing + Video (Mimi and Jihyun)
    * Tiffany & Myriam  
    * T & A
    * Mary Fe 
-   * Hanbyul
    * Sam
 * Conf Room: Cinder + MPE (Bill and Ryan?)
    * Ju Young Park 
    * Jess Jiyoung Jung
+   * Hanbyul
 
 ### 2:30-3:00PM
 * Lounge: Logging into the screens (Everyone)
