@@ -20,7 +20,6 @@
    * Sam
 * Conf Room: After Effects --> OF or Watchout (Roopa)
    * Negar - Myriam
-   * Talya
 * Room 15: Mobile device interaction (Jihyun)
    * Jess Jiyoung Jung
    * Allie
