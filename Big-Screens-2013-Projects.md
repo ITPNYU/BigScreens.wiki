@@ -14,12 +14,12 @@
 * Room 20: Processing with MPE (Mimi)
    * Tiffany
    * Ju Young Park
-   * Talya
    * Hanbyul 
    * Mary Fe
    * Sam
 * Conf Room: After Effects --> OF or Watchout (Roopa)
    * Negar - Myriam
+   * Talya
    * Wajma
 * Room 15: Mobile device interaction (Jihyun)
    * Jess Jiyoung Jung
