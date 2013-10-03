@@ -20,10 +20,10 @@
    * Sam
 * Conf Room: After Effects --> OF or Watchout (Roopa)
    * Negar - Myriam
+   * Wajma
 * Room 15: Mobile device interaction (Jihyun)
    * Jess Jiyoung Jung
    * Allie
-   * Wajma
 
 ### 12:00-1:00PM: LUNCH
    * Mary Fe
