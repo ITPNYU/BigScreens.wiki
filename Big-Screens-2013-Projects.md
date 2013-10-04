@@ -9,13 +9,14 @@
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 
 # Oct 11
-### @ITP
+## @ITP
 * 10-11:30PM
 * 11:30-1PM
 * 1-2:30PM
 * 2:30-4PM
 
-### @IAC
+## @IAC
+###Make sure you get your project running in the lounge first!!!
 * 10-11:30PM
 * 11:30-1PM
 * 1-2:30PM
