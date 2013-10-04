@@ -38,6 +38,7 @@
    * Mary Fe 
    * Sam
    * Yuliya
+   * Wajma
 * Conf Room: Cinder + MPE (Bill and Ryan?)
    * Ju Young Park 
    * Jess Jiyoung Jung
