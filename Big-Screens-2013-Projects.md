@@ -21,6 +21,7 @@
    * Negar - Myriam
    * Talya
    * Wajma
+   * Yuliya
 * Room 15: Mobile device interaction (Jihyun)
    * Jess Jiyoung Jung
    * Allie
@@ -36,6 +37,7 @@
    * T & A
    * Mary Fe 
    * Sam
+   * Yuliya
 * Conf Room: Cinder + MPE (Bill and Ryan?)
    * Ju Young Park 
    * Jess Jiyoung Jung
