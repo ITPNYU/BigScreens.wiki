@@ -13,7 +13,7 @@
 * 10-11:30PM Ryan & Bill
 * 11:30-1PM   T & A
 * 1-2:30PM
-* 2:30-4PM
+* 2:30-4PM J & J
 
 ## @IAC
 ###Make sure you get your project running in the lounge first!!!
