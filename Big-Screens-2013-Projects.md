@@ -20,7 +20,7 @@
 * 10-11:30PM
 * 11:30-1PM
 * 1-2:30PM
-* 2:30-4PM
+* 2:30-4PM MF + H
 
 # Oct 4 Tutorials @ITP
 ### 10AM-12:00PM
