@@ -18,7 +18,7 @@
 ## @IAC
 ###Make sure you get your project running in the lounge first!!!
 * 10-11:30PM - Tiffany & Myriam
-* 11:30-1PM
+* 11:30-1PM - Sam & Maria
 * 1-2:30PM Yuliya | DD 
 * 2:30-4PM MF + H
 
