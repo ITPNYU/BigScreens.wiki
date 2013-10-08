@@ -10,7 +10,7 @@
 
 # Oct 11
 ## @ITP
-* 10-11:30PM Ryan & Bill
+* 10-11:30PM R & B
 * 11:30-1PM   T & A
 * 1-2:30PM W & N
 * 2:30-4PM J & J
