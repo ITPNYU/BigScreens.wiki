@@ -19,7 +19,7 @@
 ## @IAC
 ###Make sure you get your project running in the lounge first!!!
 * 10-11:30PM
-* 11:30-1PM 
+* 11:30-1PM T & A
 * 1-2:30PM Ryan & Bill
 * 2:30-4PM
 
