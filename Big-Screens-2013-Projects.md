@@ -14,7 +14,6 @@
 * Noon-1PM
 * 1-2PM
 * 2-3PM
-
 * 3PM-4PM: Everybody in the Lounge
 
 ## @IAC
