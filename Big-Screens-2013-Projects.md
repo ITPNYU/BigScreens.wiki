@@ -11,7 +11,7 @@
 # Oct 18
 ## @ITP
 * 11-Noon - Hanbyul + Mary Fe 
-* Noon-1PM
+* Noon-1PM - Sam + Maria Paula
 * 1-2PM 
 * 2-3PM 
 * 3PM-4PM: Everybody in the Lounge
