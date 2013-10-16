@@ -13,7 +13,7 @@
 * 11-Noon - Hanbyul + Mary Fe 
 * Noon-1PM - Sam + Maria Paula
 * 1-2PM 
-* 2-3PM 
+* 2-3PM - Tiffany & Myriam
 * 3PM-4PM: Everybody in the Lounge
 
 ## @IAC
