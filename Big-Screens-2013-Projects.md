@@ -7,6 +7,7 @@
 - Seyedenegar Behbahani | Wajma Mohseni
 - http://bigscreens-tiffmyr.tumblr.com/ Tiffany K Hewlett | Myriam G Melki 
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
+
 # Oct 18
 ## @ITP
 * 11-Noon - Hanbyul + Mary Fe 
