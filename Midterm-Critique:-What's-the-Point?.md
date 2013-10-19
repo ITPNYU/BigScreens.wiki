@@ -1,5 +1,5 @@
 # Goal
-###A rough draft of your piece (beginning-middle-end) for the audience to react to and provide feedback. 
+###A rough draft of your piece (beginning-middle-end) for the critics to react to and provide feedback on. 
 
 # Show versus Tell
 You won't be presenting your idea to the critics. If you have big gaps in your piece, you can describe what will happen (the more vivid the description, the better!), but you won't be able to explain things like concept, meaning, etc. Why? Because you won't be able to at the real show either!
