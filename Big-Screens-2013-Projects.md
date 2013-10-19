@@ -18,7 +18,7 @@
 * 2:30-4:30PM - Negar & Wajma
 * 3-5PM - Ryan and Bill
 * 5-7PM Mary Fe & Hanbyul
-* 5:30-7:30PM 
+* 5:30-7:30PM Jess&Ju
 
 # Oct 18
 ## @ITP
