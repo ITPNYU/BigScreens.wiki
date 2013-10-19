@@ -1,0 +1,18 @@
+# Goal
+A rough draft of your piece (beginning-middle-end) for the audience to react to and provide feedback. 
+
+# Show versus Tell
+You won't be presenting your idea to the critics. If you have big gaps in your piece, you can describe what will happen (the more vivid the description, the better!), but you won't be able to explain things like concept, meaning, etc. Why? Because you won't be able to at the real show either!
+
+### Stuff you want to be able to show, not explain include: 
+- The concept: What's the point of it?
+- If there's interaction, why are people going to interact? What's the incentive? What's the pay-off? 
+- Emotional arc.
+- Basically anything subjective.
+
+# Get Answers To Your Burning Questions
+If you have questions about specific aspects of your piece, try it one way and get feedback.
+- What's the best way to instruct people to get out their phones?
+- How do I get people to focus their attention on my live performer?
+- Should the piece end with a bang or a peter out?
+
