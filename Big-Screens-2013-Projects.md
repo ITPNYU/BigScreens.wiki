@@ -13,7 +13,7 @@
 
 * 9:30-11:30AM
 * 10-12PM 
-* 12-2PM 
+* 12-2PM YY team
 * 12:30-2:30PM - Sam/MP/Max
 * 2:30-4:30PM - Negar & Wajma
 * 3-5PM 
