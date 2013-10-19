@@ -9,6 +9,8 @@
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 
 # Friday Oct 25
+## Get it working in the lounge first!
+
 * 9:30-11:30AM
 * 10-12PM 
 * 12-2PM 
