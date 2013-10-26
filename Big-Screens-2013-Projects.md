@@ -15,14 +15,14 @@
    * Tiffany and Myriam 
    * Negar and Wajma 
 * 11:30-1:30PM
-   *
-   * 
+   * Team 1
+   * Team 2
 * 1:30-3:30PM
-   *
-   *
+   * Team 1
+   * Team 2
 * 3:30-5:30PM
-   *Jess and Ju 
-   *
+   * Jess and Ju 
+   * Team 2
 
 # Friday Oct 25
 ### Get it working in the lounge first!
