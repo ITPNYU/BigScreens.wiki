@@ -16,11 +16,11 @@
 - Negar and Wajma 
 
 ##### 11:30-1:30PM
-- Team 1
+- T & A
 - Team 2
 
 ##### 1:30-3:30PM
-- T & A
+- Team 1
 - Team 2
 
 ##### 3:30-5:30PM
