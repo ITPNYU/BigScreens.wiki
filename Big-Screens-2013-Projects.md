@@ -25,7 +25,7 @@
 
 ##### 3:30-5:30PM
 - Jess and Ju 
-- Team 2
+- Sam/Maria/Max
 
 # Friday Oct 25
 ### Get it working in the lounge first!
