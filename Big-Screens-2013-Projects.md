@@ -12,11 +12,11 @@
 ### Get it working in the lounge first!
 
 * 9:30-11:30AM
-   * Tiffany & Myriam 
-   * Negar & Wajma 
+   -Tiffany & Myriam 
+   -Negar & Wajma 
 * 11:30-1:30PM
-   *
-   * 
+   -
+   - 
 * 1:30-3:30PM
    *
    *
