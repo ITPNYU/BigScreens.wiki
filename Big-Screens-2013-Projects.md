@@ -12,13 +12,17 @@
 ### Get it working in the lounge first!
 
 * 9:30-11:30AM
-* 10-12PM
-* 12-2PM
-* 12:30-2:30PM
-* 2:30-4:30PM
-* 3-5PM
-* 5-7PM
-* 5:30-7:30PM
+   * Tiffany & Myriam 
+   * Negar & Wajma 
+* 11:30-1:30PM
+   *
+   * 
+* 1:30-3:30PM
+   *
+   *
+* 3:30-5:30PM
+   * Jess and Ju 
+   *
 
 # Friday Oct 25
 ### Get it working in the lounge first!
