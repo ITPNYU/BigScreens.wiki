@@ -10,7 +10,6 @@
 
 # Thurs Oct 31
 ### Get it working in the lounge first!
-
 * 9:30-11:30AM
    * Tiffany and Myriam 
    * Negar and Wajma 
