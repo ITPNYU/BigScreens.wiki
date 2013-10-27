@@ -20,7 +20,7 @@
 - Team 2
 
 ##### 1:30-3:30PM
-- Team 1
+- Dd & Yuliya
 - Team 2
 
 ##### 3:30-5:30PM
