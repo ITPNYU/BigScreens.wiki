@@ -10,12 +10,14 @@
 
 # Fri Nov 1
 ####11AM - 12:45PM
+- Critics: Dan Shiffman, Despina Papadopoulos, Craig Protzel, The Residents
 - Ryan and Bill
 - Talya and Allie
 - Maria Paula, Sam and Max
 - Hanbyul and Mary Fe
 
 #### 1:15PM - 3PM
+- Critics: Marina Zurkow, Molly Schwartz, Genevieve Hoffman, The Residents
 - Negar and Wajma
 - Yuliya and DD
 - Jess and Ju
