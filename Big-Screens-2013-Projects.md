@@ -8,6 +8,19 @@
 - http://bigscreens-tiffmyr.tumblr.com/ Tiffany K Hewlett | Myriam G Melki 
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 
+# Fri Nov 1
+####11AM - 12:45PM
+- Ryan and Bill
+- Talya and Allie
+- Maria Paula, Sam and Max
+- Hanbyul and Mary Fe
+
+#### 1:15PM - 3PM
+- Negar and Wajma
+- Yuliya and DD
+- Jess and Ju
+- Tiffany and Myriam
+
 # Thurs Oct 31
 ### Get it working in the lounge first!
 
