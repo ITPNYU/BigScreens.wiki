@@ -29,9 +29,10 @@
 ##### 9:30-11:30AM
 - Tiffany and Myriam 
 - Negar and Wajma 
+- T & A
 
 ##### 11:30-1:30PM
-- T & A
+
 - Team 2
 
 ##### 1:30-3:30PM
