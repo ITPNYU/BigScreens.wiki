@@ -18,9 +18,9 @@
 
 #### 1:15PM - 3PM
 - Critics: Marina Zurkow, Molly Schwartz, Genevieve Hoffman, The Residents
+- Jess and Ju
 - Negar and Wajma
 - Yuliya and DD
-- Jess and Ju
 - Tiffany and Myriam
 
 # Thurs Oct 31
