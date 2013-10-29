@@ -36,7 +36,7 @@
 
 ##### 1:30-3:30PM
 - Dd & Yuliya
-- Team 2
+- Mary Fe and Hanbyul (Mary works till 2pm at the ER)
 
 ##### 3:30-5:30PM
 - Jess and Ju 
