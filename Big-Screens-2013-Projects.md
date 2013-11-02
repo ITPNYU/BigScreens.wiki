@@ -9,7 +9,7 @@
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 
 # Fri Nov 8 @IAC
-##### 10:30-12:30AM
+##### 10:30-12:30PM
 - Team 1
 - Team 2
 
