@@ -8,6 +8,23 @@
 - http://bigscreens-tiffmyr.tumblr.com/ Tiffany K Hewlett | Myriam G Melki 
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 
+# Fri Nov 8 @IAC
+##### 10:30-12:30AM
+- Team 1
+- Team 2
+
+##### 12:30-2:30PM
+- Team 1
+- Team 2
+
+##### 2:30-4:30PM
+- Team 1
+- Team 2
+
+##### 4:30-6:30PM
+- Team 1
+- Team 2
+
 # Fri Nov 1
 ####11AM - 12:45PM
 - Critics: Dan Shiffman, Despina Papadopoulos, Craig Protzel, The Residents
