@@ -19,7 +19,7 @@
 
 ##### 2:30-4:30PM
 - Negar & Wajma
-- Team 2
+- Dd & Yuliya
 
 ##### 4:30-6:30PM
 - Team 1
