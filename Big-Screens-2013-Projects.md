@@ -15,7 +15,7 @@
 
 ##### 12:30-2:30PM
 - Hanbyul & Mary
-- Team 2
+- Sam/Maria/Max
 
 ##### 2:30-4:30PM
 - Negar & Wajma
