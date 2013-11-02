@@ -18,7 +18,7 @@
 - Team 2
 
 ##### 2:30-4:30PM
-- Team 1
+- Negar & Wajma
 - Team 2
 
 ##### 4:30-6:30PM
