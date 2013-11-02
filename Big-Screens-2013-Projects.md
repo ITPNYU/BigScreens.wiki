@@ -14,7 +14,7 @@
 - Team 2
 
 ##### 12:30-2:30PM
-- Team 1
+- Hanbyul & Mary
 - Team 2
 
 ##### 2:30-4:30PM
