@@ -22,7 +22,7 @@
 - Dd & Yuliya
 
 ##### 4:30-6:30PM
-- Team 1
+- Ryan and Bill
 - Team 2
 
 # Fri Nov 1
