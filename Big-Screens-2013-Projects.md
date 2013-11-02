@@ -23,7 +23,7 @@
 
 ##### 4:30-6:30PM
 - Ryan and Bill
-- Team 2
+- MyrTiff
 
 # Fri Nov 1
 ####11AM - 12:45PM
