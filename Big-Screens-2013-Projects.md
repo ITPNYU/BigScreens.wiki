@@ -11,7 +11,7 @@
 # Fri Nov 8 @IAC
 ##### 10:30-12:30PM
 - Team 1
-- Team 2
+- T & A
 
 ##### 12:30-2:30PM
 - Hanbyul & Mary
