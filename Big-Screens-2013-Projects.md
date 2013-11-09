@@ -9,11 +9,12 @@
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 
 # Mon Nov 11 @IAC
-- Team TimeTable: Can do before 11AM or after 3PM
+- Team TimeTable: Can do before 11AM or after 3PM 
 - Team Dd & Y: Can do before 10:30am or between 2:30pm and 4:15pm
 - Team Jess & Ju: Can do between 12:30pm to 2:15pm or after 6pm 
 - Team Mary Fe & Hanbyul : before 1PM 
 - Team Maria/Sam/Max: before 2pm
+- Team Talya & Allie:  after 3 pm
 
 # Fri Nov 8 @IAC
 ##### 10:30-12:30PM
