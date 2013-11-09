@@ -17,7 +17,7 @@
 - Team 1
 - Team 2
 
-### 4-5PM: Maintenance
+#### 4-5PM: Maintenance
 
 ##### 5-7PM
 - Bill and Ryan
