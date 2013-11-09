@@ -9,7 +9,7 @@
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 
 # Mon Nov 11 @IAC
-- Team TimeTable: Can do 11AM-2PM or after 5PM
+- Team TimeTable: Can do before 11AM or after 3PM
 
 # Fri Nov 8 @IAC
 ##### 10:30-12:30PM
