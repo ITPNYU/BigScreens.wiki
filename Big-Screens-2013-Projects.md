@@ -10,6 +10,7 @@
 
 # Mon Nov 11 @IAC
 - Team TimeTable: Can do before 11AM or after 3PM
+- Team Dd & Y: Can do before 10:30am or between 2:30pm and 4:15pm
 
 # Fri Nov 8 @IAC
 ##### 10:30-12:30PM
