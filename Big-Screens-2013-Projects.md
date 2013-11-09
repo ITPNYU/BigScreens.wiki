@@ -9,6 +9,22 @@
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 
 # Mon Nov 11 @IAC
+
+##### 11-2PM
+- Mary Fe & Hanbyul (leaving at 1PM)
+- Maria/Sam/Max
+- Jess & Ju (arriving at 12:30)
+
+##### 2:30-5PM
+- Dd & Y
+- Talya & Allie (arriving at 3PM)
+
+##### 5-6PM Maintenance
+
+##### 6-7:30
+- Bill and Ryan
+- Jess & Ju (option to come back?)
+
 - Team TimeTable: Can do before 11AM or after 3PM 
 - Team Dd & Y: Can do before 10:30am or between 2:30pm and 4:15pm
 - Team Jess & Ju: Can do between 12:30pm and 2pm or after 6pm 
