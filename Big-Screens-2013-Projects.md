@@ -20,7 +20,6 @@
 - Talya & Allie (arriving at 3PM)
 
 ##### 5-6PM Maintenance
-
 ##### 6-7:30
 - Bill and Ryan
 - Jess & Ju (option to come back?)
