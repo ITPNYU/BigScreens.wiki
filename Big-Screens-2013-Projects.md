@@ -9,19 +9,7 @@
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 
 # Mon Nov 11 @IAC
-##### noon-2:00PM
-- Team 1
-- Team 2
-
-##### 2-4PM
-- Team 1
-- Team 2
-
-#### 4-5PM: Maintenance
-
-##### 5-7PM
-- Bill and Ryan
-- Team 2
+- Team TimeTable: Can do 11AM-2PM or after 5PM
 
 # Fri Nov 8 @IAC
 ##### 10:30-12:30PM
