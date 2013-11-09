@@ -20,7 +20,7 @@
 ### 4-5PM: Maintenance
 
 ##### 5-7PM
-- Team 1
+- Bill and Ryan
 - Team 2
 
 # Fri Nov 8 @IAC
