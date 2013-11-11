@@ -16,7 +16,7 @@
 - Jess & Ju (arriving at 12:30)
 
 ##### 2:30-5PM
-- Dd & Y
+- Team 2 [OPEN SPOT]
 - Talya & Allie (arriving at 3PM)
 
 ##### 5-6PM Maintenance
