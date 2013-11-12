@@ -9,13 +9,13 @@
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 
 # Fri Nov 15 @ITP
-####11-11:30AM
-- Sign up here!
+####noon-12:30PM
+- Sign up here?
 
-####11:30-noon
-- Or here.
+####12:30-1PM
+- Or here?
 
-####noon-1:30PM
+####1-1:30PM
 - What about here?
 
 ####1:30-2PM
