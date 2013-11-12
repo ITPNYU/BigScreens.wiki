@@ -11,18 +11,25 @@
 # Fri Nov 15 @ITP
 ####11-11:30AM
 - Sign up here!
+
 ####11:30-noon
 - Or here.
+
 ####noon-1:30PM
 - What about here?
+
 ####1:30-2PM
 - Surely not here!
+
 ####2-2:30PM
 - Or here.
+
 ####2:30-3PM
 - And here.
+
 ####3-3:30PM
 - There's always here.
+
 ####3:30-4PM
 - And last but not least here.
 
