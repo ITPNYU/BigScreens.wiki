@@ -28,10 +28,10 @@
 - And here.
 
 ####3-3:30PM
-- There's always here.
+- T & A
 
 ####3:30-4PM
-- And last but not least here.
+- T & A
 
 # Mon Nov 11 @IAC
 
