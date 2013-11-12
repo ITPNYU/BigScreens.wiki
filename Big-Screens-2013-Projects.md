@@ -8,6 +8,16 @@
 - http://bigscreens-tiffmyr.tumblr.com/ Tiffany K Hewlett | Myriam G Melki 
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 
+# Fri Nov 15 @ITP
+####11-11:30AM
+####11:30-noon
+####noon-1:30PM
+####1:30-2PM
+####2-2:30PM
+####2:30-3PM
+####3-3:30PM
+####3:30-4PM
+
 # Mon Nov 11 @IAC
 
 ##### 11-2PM
