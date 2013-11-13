@@ -14,7 +14,7 @@
 - TEAM 2
 
 ####3-6PM
-- TEAM 1
+- Jess & Ju 
 - TEAM 2
 
 # Thu Nov 21 @IAC
