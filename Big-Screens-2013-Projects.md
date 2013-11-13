@@ -34,7 +34,7 @@
 - Sam/Maria/Max
 
 ####1-1:30PM
-- What about here?
+- Hanbyul & Fe takes here
 
 ####1:30-2PM
 - Surely not here!
