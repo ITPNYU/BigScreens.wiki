@@ -15,7 +15,7 @@
 
 ####3-6PM
 - Jess & Ju 
-- TEAM 2
+- Allie & Talya
 
 # Thu Nov 21 @IAC
 ####11-2PM
@@ -24,7 +24,7 @@
 
 ####2-5PM
 - TEAM 1
-- TEAM 2
+- Talya & Allie
 
 # Fri Nov 15 @ITP
 ####noon-12:30PM
