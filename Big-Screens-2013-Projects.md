@@ -10,7 +10,7 @@
 
 # Fri Nov 15 @ITP
 ####noon-12:30PM
-- Sign up here?
+- YY TEAM
 
 ####12:30-1PM
 - Or here?
