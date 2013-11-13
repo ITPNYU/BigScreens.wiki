@@ -10,7 +10,7 @@
 
 # Friday Nov 22 @IAC
 ####noon-3PM
-- TEAM 1
+- Sam/Maria/Max
 - TEAM 2
 
 ####3-6PM
