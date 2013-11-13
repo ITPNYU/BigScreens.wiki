@@ -13,7 +13,7 @@
 - YY TEAM
 
 ####12:30-1PM
-- Or here?
+- Sam/Maria/Max
 
 ####1-1:30PM
 - What about here?
