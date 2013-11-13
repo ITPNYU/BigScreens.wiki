@@ -31,7 +31,7 @@
 - T & A
 
 ####3:30-4PM
-- T & A
+- Jess & Ju
 
 # Mon Nov 11 @IAC
 
