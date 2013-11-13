@@ -25,7 +25,7 @@
 - Or here.
 
 ####2:30-3PM
-- And here.
+- MyrTiff
 
 ####3-3:30PM
 - T & A
