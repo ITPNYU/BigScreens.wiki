@@ -14,13 +14,13 @@
 - MyrTiff
 
 ####3-6PM
-- Jess & Ju 
+-  
 - Allie & Talya
 
 # Thu Nov 21 @IAC
 ####11-2PM
 - TEAM 1
-- TEAM 2
+- TEAM 2 Jess&Ju
 
 ####2-5PM
 - TEAM 1
