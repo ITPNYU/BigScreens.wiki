@@ -11,7 +11,7 @@
 # Friday Nov 22 @IAC
 ####noon-3PM
 - Sam/Maria/Max
-- TEAM 2
+- MyrTiff
 
 ####3-6PM
 - Jess & Ju 
