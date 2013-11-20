@@ -23,7 +23,7 @@
 - TEAM 2 Jess&Ju
 
 ####2-5PM
-- TEAM 1
+-  Fe & HanB
 - TEAM 2
 
 # Fri Nov 15 @ITP
