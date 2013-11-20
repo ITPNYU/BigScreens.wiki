@@ -19,12 +19,12 @@
 
 # Thu Nov 21 @IAC
 ####11-2PM
-- TEAM 1
+- Talya & Allie
 - TEAM 2 Jess&Ju
 
 ####2-5PM
 - TEAM 1
-- Talya & Allie
+- TEAM 2
 
 # Fri Nov 15 @ITP
 ####noon-12:30PM
