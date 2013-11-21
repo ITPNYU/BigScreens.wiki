@@ -24,7 +24,7 @@
 
 ####2-5PM
 -  Fe & HanB
-- TEAM 2
+- Dd and Yuliya
 
 # Fri Nov 15 @ITP
 ####noon-12:30PM
