@@ -14,7 +14,7 @@
 - MyrTiff
 
 ####3-6PM
--  
+- Bill & Ryan
 - Allie & Talya
 
 # Thu Nov 21 @IAC
