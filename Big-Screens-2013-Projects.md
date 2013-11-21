@@ -12,6 +12,7 @@
 ####noon-3PM
 - Sam/Maria/Max
 - MyrTiff
+- Dd & Yuliya
 
 ####3-6PM
 - Bill & Ryan
