@@ -15,6 +15,7 @@
 
 ####3-6PM
 - Bill & Ryan
+- Negar & Wajma
 - Allie & Talya
 
 # Thu Nov 21 @IAC
