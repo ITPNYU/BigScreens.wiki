@@ -17,7 +17,7 @@
 
 ####11:15-12:30PM
 - Hanbyul & Mary Fe
-- Sign up here
+- Wajma & Negar
 - Sign up here
 - Sign up here
 
