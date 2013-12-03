@@ -8,6 +8,22 @@
 - http://bigscreens-tiffmyr.tumblr.com/ Tiffany K Hewlett | Myriam G Melki 
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 
+# Friday Dec 6 @IAC: SHOW DAY!!!
+####10-11:15
+- Sign up here
+- Sign up here
+- Sign up here
+- Sign up here
+
+####11:15-12:30
+- Sign up here
+- Sign up here
+- Sign up here
+- Sign up here
+
+#### Run-through @1PM
+- Everyone!
+
 # Friday Nov 22 @IAC
 ####noon-3PM
 - Sam/Maria/Max
