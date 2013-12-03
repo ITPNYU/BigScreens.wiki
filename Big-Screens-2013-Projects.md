@@ -13,7 +13,7 @@
 - Jess &Ju
 - Sam, Maria, Max
 - Allie and Talya
-- Sign up here
+- Dd & Yuliya
 
 ####11:15-12:30PM
 - Hanbyul & Mary Fe
