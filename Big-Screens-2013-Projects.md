@@ -18,7 +18,7 @@
 ####11:15-12:30PM
 - Hanbyul & Mary Fe
 - Wajma & Negar
-- Sign up here
+- Myriam & Tiffany
 - Sign up here
 
 #### Run-through @1PM
