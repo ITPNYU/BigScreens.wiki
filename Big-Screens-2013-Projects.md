@@ -9,13 +9,13 @@
 - http://itp.nyu.edu/~msd403/blog/?cat=21 Maria Paula Saba | Samuel J Slover
 
 # Friday Dec 6 @IAC: SHOW DAY!!!
-####10-11:15
+####10-11:15AM
 - Sign up here
 - Sign up here
 - Sign up here
 - Sign up here
 
-####11:15-12:30
+####11:15-12:30PM
 - Sign up here
 - Sign up here
 - Sign up here
