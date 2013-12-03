@@ -10,7 +10,7 @@
 
 # Friday Dec 6 @IAC: SHOW DAY!!!
 ####10-11:15AM
-- Sign up here
+- Jess &Ju
 - Sign up here
 - Sign up here
 - Sign up here
