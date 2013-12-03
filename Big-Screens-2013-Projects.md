@@ -12,7 +12,7 @@
 ####10-11:15AM
 - Jess &Ju
 - Sam, Maria, Max
-- Sign up here
+- Allie and Talya
 - Sign up here
 
 ####11:15-12:30PM
