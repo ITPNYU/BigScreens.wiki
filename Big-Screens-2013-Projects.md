@@ -11,15 +11,15 @@
 # Friday Dec 6 @IAC: SHOW DAY!!!
 ####10-11:15AM
 - Jess &Ju
-- Sam, Maria, Max
 - Allie and Talya
 - Dd & Yuliya
+- Signup here!
 
 ####11:15-12:30PM
 - Hanbyul & Mary Fe
 - Wajma & Negar
 - Myriam & Tiffany
-- Sign up here
+- Sam, Maria, Max
 
 #### Run-through @1PM
 - Everyone!
