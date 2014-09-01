@@ -37,11 +37,11 @@ Prysm Screen
 2 models:
 - Central server or peer-to-peer
 - 3 machines, same app on each
-- settings file (XML) tells each app dimensions its drawing which portion of the 11520 screen to draw
-- single server that says GO, GO, GO to keep the 3 computers in sync
-- asynchronous app that's not in lock-step
-   - getting data from the web
-   - getting user inputs through your laptop or sensors via arduino, etc
+- Settings file tells each app dimensions its drawing which portion of the 11520 screen to draw so you can reconfigure for any size screen!
+- Single server that says GO, GO, GO to keep the 3 computers in sync
+- Asynchronous app that's not in lock-step
+   - Getting data from the web
+   - Getting user inputs through your laptop or sensors via arduino, etc
 
 ### Technologies
 - ProcessingMPE + Processing
