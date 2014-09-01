@@ -1,2 +1,2 @@
 # Project Blogs
-- e.g. [http://mybigscreensblog.com](Carl Junior, Carla Tortelli)
+- e.g. [Carl Junior, Carla Tortelli](http://mybigscreensblog.com)
