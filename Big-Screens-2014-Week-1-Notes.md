@@ -29,7 +29,7 @@ Prysm Screen
 - Basic examples for OF Video players
 - Basic examples for Web Sockets - JS
 - Basic examples for Processing with MPE
-- [Looks here for Cinder MPE](https://github.com/wdlindmeier/Most-Pixels-Ever-Cinder)
+- [Look here for Cinder MPE](https://github.com/wdlindmeier/Most-Pixels-Ever-Cinder)
 
 *****
 ### Brief Technical Overview
