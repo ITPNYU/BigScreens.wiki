@@ -73,38 +73,40 @@ The Residents!
 *****
 
 ### Big Screens Takes Up Space and Creates Space
-* Monet's water lilies in The Orangerie
-* Changing up the perception of space: Wallpapers!
-   * http://demilked2.uuuploads.com/wall-mural-wallpaper/wall-mural-wallpaper-28.jpg
-   * http://4.bp.blogspot.com/-IWQEoEk9c5Q/UEJBj4xjAvI/AAAAAAAACdU/9ImSSmhhI8w/s1600/rainbow+wall+murals-rainbow+wall+murals-rainbow+wall+murals.jpg
-   * http://cdn.allwomenstalk.com/lifestyle.allwomenstalk.com/wp-content/uploads/2013/04/1_montmartre-paris-wall-mural.jpg
-   * http://decorationideas.files.wordpress.com/2010/08/white-horse-staring-over-a-wooden-fence.jpg
-   * http://artisphere.wpengine.com/wp-content/uploads/2012/03/08_newjob.jpeg
-   * [Looking down on the city](http://www.interiorholic.com/photos/wall-decor-photorealistic-wall-murals.jpg)
-   * [Mermaids](http://www.gowallpaper.co.uk/media/catalog/product/w/a/walltastic_mermaids_scene_wallpaper_mural_40588_4.jpg)
+* Cordoba, Lane of Trees, Road
+* Monet's Water Lilies in The Orangerie | [The Pool@2:50](https://vimeo.com/40616469)
+* Mark Rothko, Barnett Newman, Sol Lewitt, James Turrell, Olafur Eliasson, Richard Serra
+* The Chicago Bean [Replica@2:50](https://vimeo.com/19007123)
+* Giant stripes? [Conditions@1:00](https://vimeo.com/34868514)
 
 ### Big Screens Magnifies
-* [Eye and Finger](http://www.thebohmerian.com/wp-content/uploads/2012/04/a-large-scale-wall-mural-collaboration-with-french-)
-* [Stipple Art] (http://arrestedmotion.com/wp-content/uploads/2011/04/5593989115_c20b1aa56a_b.jpg)
 * Mount Rushmore
 * [Roy Lichtenstein](http://www.artfinding.com/images/svv/1/664/roy_lichtenstein_roy_lichtenstein_19231997_crying_girl_1963-268-1.jpg)
-* Chuck Close
 * Richard Avedon
-* Francisco Goya
-* Richard Serra
-* Depression era portraits
-
-Or you can go abstract…
-* Sol Lewitt
-* James Turrell - Guggenheim
-* Olafur Eliasson
-* Rothko Red Paintings
+* Projects: [Glitchy Heads](http://sarahmak.es/huge-videos) | [Flowering](https://vimeo.com/3004704)
 
 With high-res: You can think about textures
-* Illustration
-* Water color
-* Oil painting
-* Photography
+* Computer Graphics, Inks, Oil painting, Photorealistic
+* Fur, leather, skin, vomit
+* Granite, marble, wood
+
+
+
+### Magnification Through Time
+* [Bill Viola - The Greeting](https://www.youtube.com/watch?v=RTPf6mHKYD0) - start at 5:00
+* [Hyperlapse](http://www.theatlantic.com/technology/archive/2014/08/you-know-what-instagram-did-for-photography-this-app-could-do-the-same-for-video/379402/)
+
+### Story-telling Arcs
+* [Alien](https://www.youtube.com/watch?v=LjLamj-b0I8)
+* [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE)
+* [Little Children](https://www.youtube.com/watch?v=IiJLJd7cH1c)
+* [Snow Woman](https://www.youtube.com/watch?v=THwEGyBR5GM)
+* [Jeopardy](https://www.youtube.com/watch?v=VCczOnvL4xk)
+* [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
+
+### Time-Space Continuum
+* [Graphs of narrative arc](https://www.google.com/search?q=Narrative+Arc&um=1&ie=UTF-8&hl=en&tbm=isch&source=og&sa=N&tab=wi&ei=QDwqUonUK5ei4APDgIHQCA&biw=1201&bih=882&sei=QjwqUo2XEKXD4APJuYDICQ)
+* An opportunity to play with time expressed through space: [Rauschenberg](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png) | [Breathe Life In](https://vimeo.com/37045155)
 
 ### What gives you entry into a space?
 - Subway
@@ -146,29 +148,5 @@ With high-res: You can think about textures
 - Taking the elevator up to your floor
 
 ### Big Screens is a party! you control.
+- How do you interact with 500 people at once?
 - Bringing people through an experience that lasts 3 minutes.
-- What emotions are they going to be feeling at 0 seconds, 15 seconds, 30 seconds, 1.30 at the end?
-- What are they going to remember?
-- Transport them?
-- Immerse and overwhelm them?
-- Get them riled up?
-- Get them into a groove?
-- Bore them to tears?
-- Make them fidget and uncomfortable?
-- Laugh and cried and see a whole life flash before their eyes.
-
-### Magnification Through Time
-* [Bill Viola - The Greeting](https://www.youtube.com/watch?v=RTPf6mHKYD0) - start at 5:00
-* [Hyperlapse](http://www.theatlantic.com/technology/archive/2014/08/you-know-what-instagram-did-for-photography-this-app-could-do-the-same-for-video/379402/)
-
-### Story-telling Arcs
-* [Alien](https://www.youtube.com/watch?v=LjLamj-b0I8)
-* [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE)
-* [Little Children](https://www.youtube.com/watch?v=IiJLJd7cH1c)
-* [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
-* [Snow Woman](https://www.youtube.com/watch?v=THwEGyBR5GM)
-* [Jeopardy](https://www.youtube.com/watch?v=VCczOnvL4xk)
-
-### Time-Space Continuum
-* [Graphs of narrative arc](https://www.google.com/search?q=Narrative+Arc&um=1&ie=UTF-8&hl=en&tbm=isch&source=og&sa=N&tab=wi&ei=QDwqUonUK5ei4APDgIHQCA&biw=1201&bih=882&sei=QjwqUo2XEKXD4APJuYDICQ)
-* An opportunity to play with time expressed through space: [Rauschenberg](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png)
