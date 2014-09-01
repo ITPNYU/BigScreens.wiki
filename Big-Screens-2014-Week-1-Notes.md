@@ -33,7 +33,6 @@ Prysm Screen
 
 *****
 ### Brief Technical Overview
-
 2 models:
 - Central server or peer-to-peer
 - 3 machines, same app on each
@@ -52,18 +51,8 @@ Prysm Screen
 - After Effects --> OF or Watchout (takes time!!!)
 
 # What is Big Screens Anyway?
-Big Screens is pushing the boundaries of the space/time continuum!
-
-What's possible?
+Big Screens is pushing the boundaries of the space-time continuum!
 [Compendium of Past Projects](http://itp.nyu.edu/varwiki/BigScreens/TheOthers)
-
-* 3 giant dollhouses: [Stopover](http://emilywebster.com/stopover/)
-* Faking "interactive": [Claptime](https://vimeo.com/2542561)
-* Watercolor painting: [Momentary](http://www.youtube.com/watch?v=4C94bcJffJs)
-* Animation: [Breathe Life In](https://vimeo.com/37045155)
-* Live Drawing: [Inkscapes](http://adrianavarro.net/projects/inkscapes/)
-* Giant flowers, interactive touch suit: [Touched By Strangers](http://artandprogram.com/touchedbystrangers/index.php?img=1)
-* Giant Black and White Text: [Conditions](https://vimeo.com/channels/itpbigscreens2011/34868514)
 
 ****
 The Residents!
@@ -90,16 +79,12 @@ With high-res: You can think about textures
 * Fur, leather, skin, vomit
 * Granite, marble, wood
 
-
-
 ### Magnification Through Time
 * [Bill Viola - The Greeting](https://www.youtube.com/watch?v=RTPf6mHKYD0) - start at 5:00
 * [Hyperlapse](http://www.theatlantic.com/technology/archive/2014/08/you-know-what-instagram-did-for-photography-this-app-could-do-the-same-for-video/379402/)
 
 ### Story-telling Arcs
-* [Alien](https://www.youtube.com/watch?v=LjLamj-b0I8)
-* [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE)
-* [Little Children](https://www.youtube.com/watch?v=IiJLJd7cH1c)
+* How are they the same? How are they different? [Alien](https://www.youtube.com/watch?v=LjLamj-b0I8) | [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE) | [Little Children](https://www.youtube.com/watch?v=IiJLJd7cH1c)
 * [Snow Woman](https://www.youtube.com/watch?v=THwEGyBR5GM)
 * [Jeopardy](https://www.youtube.com/watch?v=VCczOnvL4xk)
 * [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
