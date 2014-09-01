@@ -75,9 +75,10 @@ The Residents!
 * Projects: [Glitchy Heads](http://sarahmak.es/huge-videos) | [Flowering](https://vimeo.com/3004704)
 
 With high-res: You can think about textures
-* Computer Graphics, Inks, Oil painting, Photorealistic
 * Fur, leather, skin, vomit
-* Granite, marble, wood
+* Granite, marble, wood, chrome
+* Computer Graphics, Inks, Oil painting, Photorealistic
+* Projects: [Caves of Wonder](https://vimeo.com/2542747) | [Inskscapes](https://vimeo.com/63057579)
 
 ### Magnification Through Time
 * [Bill Viola - The Greeting](https://www.youtube.com/watch?v=RTPf6mHKYD0) - start at 5:00
@@ -92,6 +93,13 @@ With high-res: You can think about textures
 ### Time-Space Continuum
 * [Graphs of narrative arc](https://www.google.com/search?q=Narrative+Arc&um=1&ie=UTF-8&hl=en&tbm=isch&source=og&sa=N&tab=wi&ei=QDwqUonUK5ei4APDgIHQCA&biw=1201&bih=882&sei=QjwqUo2XEKXD4APJuYDICQ)
 * An opportunity to play with time expressed through space: [Rauschenberg](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png) | [Breathe Life In](https://vimeo.com/37045155)
+
+### Interaction & Audience Participation
+* [Claptime](https://vimeo.com/2542561)
+* [Splat!](https://vimeo.com/61396508)
+* [Grinch](http://juyoungp.com/2014/02/18/live-web-game-grinch-vs-who/)
+* Group graffiti? Magnetic poetry? Improv comedy? Giant Chuck Close portrait?
+* What about the element of time-delay? Coordinated wave? [Avner The Eccentric](https://www.youtube.com/watch?v=hEuUPLEqfbw)
 
 ### What gives you entry into a space?
 - Subway
