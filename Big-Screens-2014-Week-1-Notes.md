@@ -87,7 +87,7 @@ The Residents!
 * [Eye and Finger](http://www.thebohmerian.com/wp-content/uploads/2012/04/a-large-scale-wall-mural-collaboration-with-french-)
 * [Stipple Art] (http://arrestedmotion.com/wp-content/uploads/2011/04/5593989115_c20b1aa56a_b.jpg)
 * Mount Rushmore
-* Roy Lichtenstein
+* [Roy Lichtenstein](http://www.artfinding.com/images/svv/1/664/roy_lichtenstein_roy_lichtenstein_19231997_crying_girl_1963-268-1.jpg)
 * Chuck Close
 * Richard Avedon
 * Francisco Goya
