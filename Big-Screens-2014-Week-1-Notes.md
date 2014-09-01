@@ -62,7 +62,7 @@ The Residents!
 *****
 
 ### Big Screens Takes Up Space and Creates Space
-* Cordoba, Lane of Trees, Road, [Project: Giant Disco Ball](https://vimeo.com/82401176)
+* Cordoba, Lane of Trees, Road, [Project: Giant Disco Ball @2:35](https://vimeo.com/82401176)
 * Monet's Water Lilies in The Orangerie | [The Pool@2:50](https://vimeo.com/40616469)
 * Mark Rothko, Barnett Newman, Sol Lewitt, James Turrell, Olafur Eliasson, Richard Serra
 * The Chicago Bean [Replica@2:50](https://vimeo.com/19007123)
