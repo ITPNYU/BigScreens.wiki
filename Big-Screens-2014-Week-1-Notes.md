@@ -64,7 +64,7 @@ The Residents!
 * Cordoba, Lane of Trees, Road, [Project: Giant Disco Ball @2:35](https://vimeo.com/82401176)
 * Monet's Water Lilies in The Orangerie | [The Pool@2:50](https://vimeo.com/40616469)
 * Mark Rothko, Barnett Newman, Sol Lewitt, James Turrell, Olafur Eliasson, Richard Serra
-* The Chicago Bean [Replica@2:50](https://vimeo.com/19007123)
+* The Chicago Bean [Replica@2:50](https://vimeo.com/19007123) | [Caves of Wonder](https://vimeo.com/2542747)
 * Giant stripes? [Conditions@1:00](https://vimeo.com/34868514)
 
 ### Big Screens Magnifies
@@ -77,7 +77,7 @@ With high-res: You can think about textures
 * Fur, leather, skin, vomit
 * Granite, marble, wood, chrome
 * Computer Graphics, Inks, Oil painting, Photorealistic
-* Projects: [Caves of Wonder](https://vimeo.com/2542747) | [Inskscapes](https://vimeo.com/63057579)
+* Projects: [Inkscapes](https://vimeo.com/63057579)
 
 ### Magnification Through Time
 * [Bill Viola - The Greeting](https://www.youtube.com/watch?v=RTPf6mHKYD0) - start at 5:00
