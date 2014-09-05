@@ -1,5 +1,5 @@
 ### Basic Technical Specs on the space
-- 120 feet wide x ~11 feet tall
+- 120 feet wide x ~10 feet tall
 - Pixel Space: 11520 x 947-ish (1080)
 - 3840 x 1080 pixels per "computer"
 - 3 computers
