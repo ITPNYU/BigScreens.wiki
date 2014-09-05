@@ -71,7 +71,7 @@ The Residents!
 * Mount Rushmore
 * [Roy Lichtenstein](http://www.artfinding.com/images/svv/1/664/roy_lichtenstein_roy_lichtenstein_19231997_crying_girl_1963-268-1.jpg)
 * Richard Avedon
-* Projects: [Glitchy Heads](http://sarahmak.es/huge-videos) | [Flowering](https://vimeo.com/3004704)
+* Projects: [Glitchy Heads](https://vimeo.com/74660385) | [Flowering](https://vimeo.com/3004704)
 
 With high-res: You can think about textures
 * Fur, leather, skin, vomit
