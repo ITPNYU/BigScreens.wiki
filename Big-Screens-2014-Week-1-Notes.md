@@ -3,8 +3,8 @@
 - Pixel Space: 11520 x 947-ish (1080)
 - 3840 x 1080 pixels per "computer"
 - 3 computers
-- 1 app that runs on all 3
-- 1 optional "MPE" or "Node" server (which lives in computer 2)
+- 1 app that runs on all 3 + 1 optional server (which lives in computer 2)
+- 3 sections of 1 movie with Peer-to-Peer messaging
 - Or you can use IAC's Watchout system for pre-rendered stuff.
 
 Prysm Screen
@@ -61,11 +61,11 @@ The Residents!
 *****
 
 ### Big Screens Takes Up Space and Creates Space
-* Cordoba, Lane of Trees, Road, [Project: Giant Disco Ball @2:35](https://vimeo.com/82401176)
-* Monet's Water Lilies in The Orangerie | [The Pool@2:50](https://vimeo.com/40616469)
+* Parthenon Frieze | Monet's Water Lilies in The Orangerie 
 * Mark Rothko, Barnett Newman, Sol Lewitt, James Turrell, Olafur Eliasson, Richard Serra
+* Projects: [The Pool@2:50](https://vimeo.com/40616469) | [Conditions@1:00](https://vimeo.com/34868514)
 * The Chicago Bean [Replica@2:50](https://vimeo.com/19007123) | [Caves of Wonder](https://vimeo.com/2542747)
-* Giant stripes? [Conditions@1:00](https://vimeo.com/34868514)
+* Cordoba, Lane of Trees, Road, [Project: Giant Disco Ball @2:35](https://vimeo.com/82401176)
 
 ### Big Screens Magnifies
 * Mount Rushmore
