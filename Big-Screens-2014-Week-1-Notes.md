@@ -80,7 +80,7 @@ With high-res: You can think about textures
 * Projects: [Inkscapes](https://vimeo.com/63057579)
 
 ### Magnification Through Time
-* [Bill Viola - The Greeting](https://www.youtube.com/watch?v=RTPf6mHKYD0) - start at 5:00
+* Bill Viola: [The Greeting](https://www.youtube.com/watch?v=Dg0IyGUVXaQ&list=PLWVIGsyLCc9UFP-UP5biC6BOilF0VLzd8) | [Emergence](https://www.youtube.com/watch?v=RTPf6mHKYD0) - start at 5:00
 * [Hyperlapse](http://www.theatlantic.com/technology/archive/2014/08/you-know-what-instagram-did-for-photography-this-app-could-do-the-same-for-video/379402/)
 
 ### Story-telling Arcs
