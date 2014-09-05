@@ -139,6 +139,6 @@ With high-res: You can think about textures
 - Waiting at a red light.
 - Taking the elevator up to your floor
 
-### Big Screens is a party! you control.
+### Big Screens is a party! you conduct.
 - How do you interact with 500 people at once?
 - Bringing people through an experience that lasts 3 minutes.
