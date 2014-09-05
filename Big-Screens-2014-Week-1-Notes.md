@@ -61,7 +61,7 @@ The Residents!
 *****
 
 ### Big Screens Takes Up Space and Creates Space
-* Parthenon Frieze | Monet's Water Lilies in The Orangerie 
+* Monet's Water Lilies in The Orangerie 
 * Mark Rothko, Barnett Newman, Sol Lewitt, James Turrell, Olafur Eliasson, Richard Serra
 * Projects: [The Pool@2:50](https://vimeo.com/40616469) | [Conditions@1:00](https://vimeo.com/34868514)
 * The Chicago Bean [Replica@2:50](https://vimeo.com/19007123) | [Caves of Wonder](https://vimeo.com/2542747)
@@ -81,23 +81,23 @@ With high-res: You can think about textures
 
 ### Magnification Through Time
 * Bill Viola: [The Greeting](https://www.youtube.com/watch?v=Dg0IyGUVXaQ&list=PLWVIGsyLCc9UFP-UP5biC6BOilF0VLzd8) | [Emergence](https://www.youtube.com/watch?v=RTPf6mHKYD0) - start at 5:00
-* [Hyperlapse - Tilt/Shift Photography for Time](http://www.theatlantic.com/technology/archive/2014/08/you-know-what-instagram-did-for-photography-this-app-could-do-the-same-for-video/379402/)
+* [Hyperlapse (iOS) - Tilt/Shift Photography for Time](http://www.theatlantic.com/technology/archive/2014/08/you-know-what-instagram-did-for-photography-this-app-could-do-the-same-for-video/379402/)
 
 ### Story-telling Arcs
+* [Graphs of narrative arc](https://www.google.com/search?q=Narrative+Arc&um=1&ie=UTF-8&hl=en&tbm=isch&source=og&sa=N&tab=wi&ei=QDwqUonUK5ei4APDgIHQCA&biw=1201&bih=882&sei=QjwqUo2XEKXD4APJuYDICQ)
 * How are they the same? How are they different? [Alien](https://www.youtube.com/watch?v=LjLamj-b0I8) | [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE) | [Little Children](https://www.youtube.com/watch?v=IiJLJd7cH1c)
 * [Snow Woman](https://www.youtube.com/watch?v=THwEGyBR5GM)
 * [Jeopardy](https://www.youtube.com/watch?v=VCczOnvL4xk)
 * [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
 
 ### Time-Space Continuum
-* [Graphs of narrative arc](https://www.google.com/search?q=Narrative+Arc&um=1&ie=UTF-8&hl=en&tbm=isch&source=og&sa=N&tab=wi&ei=QDwqUonUK5ei4APDgIHQCA&biw=1201&bih=882&sei=QjwqUo2XEKXD4APJuYDICQ)
-* An opportunity to play with time expressed through space: [Rauschenberg](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png) | [Breathe Life In](https://vimeo.com/37045155)
+* An opportunity to play with time expressed through space: Parthenon Frieze of The 12 Labors of Hercules | [Rauschenberg](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png) | [Breathe Life In](https://vimeo.com/37045155)
 
 ### Interaction & Audience Participation
 * [Claptime](https://vimeo.com/2542561)
 * [Splat!](https://vimeo.com/61396508)
 * [Grinch](http://juyoungp.com/2014/02/18/live-web-game-grinch-vs-who/)
-* Group graffiti? Magnetic poetry? Improv comedy? Giant Chuck Close portrait?
+* Group graffiti? Magnetic poetry? Improv sketch? Giant Chuck Close portrait?
 * What about the element of time-delay? Coordinated wave? [Avner The Eccentric](https://www.youtube.com/watch?v=hEuUPLEqfbw)
 
 ### What gives you entry into a space?
