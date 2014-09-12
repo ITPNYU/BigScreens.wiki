@@ -1,0 +1,6 @@
+# Project Blogs
+- Please add link to your project blog here.
+- [Devin Curry & Justin Restauri] (http://sofreshsoscreen.tumblr.com)
+- [Michelle Lin & Tan Ma] (http://ourbigscreens.tumblr.com/)
+- [Eozin Che & Julia Irwin] (http://115200px.tumblr.com/)
+- [Eozin Che & Julia Irwin Pinterest] (http://www.pinterest.com/jairwin06/big-screens/)
