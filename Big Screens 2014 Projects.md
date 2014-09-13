@@ -5,3 +5,4 @@
 - [Eozin Che & Julia Irwin] (http://115200px.tumblr.com/)
 - [Eozin Che & Julia Irwin Pinterest] (http://www.pinterest.com/jairwin06/big-screens/)
 - Alon Chitayat & Rosalie Yu
+- [Leslie Lin & Tessa Ndiaye] (http://thebiggerscreens.tumblr.com/)
