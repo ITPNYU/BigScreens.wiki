@@ -9,10 +9,10 @@
 - Because you never know.
 
 ### 2. Try a range of what you’re going for... 
-Textures: brush strokes, splatter paint, pencil, fur, skin, tongue, plastic, woods, sand. 
-Perspectives: aerial, fish-eye, road. 
-Architectural elements: arches, domes, hallways, staircases, doorways.
-Color:  spectrums, gradients, color combinations.
+- **Textures**: brush strokes, splatter paint, pencil, fur, skin, tongue, plastic, woods, sand. 
+- **Perspectives**: aerial, fish-eye, road. 
+- **Architectural** elements: arches, domes, hallways, staircases, doorways.
+- **Color**:  spectrums, gradients, color combinations.
 
 ### 3. Zoom in and out of the same image. 
 - Oftentimes something that looks boring in medium distance looks amazing super close up or really far away.
@@ -23,3 +23,5 @@ Color:  spectrums, gradients, color combinations.
 ### 5. Make 3 different visual storyboards of your idea(s).
 - Like Week 2: Make a storyboard. Remix it. Remix it again OR Make 3 completely different ones.
 - Attempt to pace the sections of your narrative. e.g. Out of 10 slides, how many slides are devoted to each section?
+
+If you also have more video or sketches for 1/3rd of the screen, you are welcome to test those as well.
