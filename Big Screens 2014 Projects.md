@@ -4,5 +4,5 @@
 - [Michelle Lin & Tan Ma] (http://ourbigscreens.tumblr.com/)
 - [Eozin Che & Julia Irwin] (http://115200px.tumblr.com/)
 - [Eozin Che & Julia Irwin Pinterest] (http://www.pinterest.com/jairwin06/big-screens/)
-- Alon Chitayat & Rosalie Yu
+- Alon Chitayat & Rosalie Yu (http://pencilonscreen.tumblr.com/)
 - [Leslie Lin & Tessa Ndiaye] (http://thebiggerscreens.tumblr.com/)
