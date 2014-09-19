@@ -9,3 +9,15 @@
 - [John Choi & Inpyo Chang & Eunice Kim] (http://bigscreen3.tumblr.com/)
 - [Amelia Winger-Bearskin and Kristina Budelis](https://www.dropbox.com/home/Big%20Screens)
 - [Federico Burch and Sabrina Osmany] 
+
+# Thursday Sep 25 @IAC
+   * 11-12:30PM
+   * 12:30-2:00PM
+   * 2-3:30PM
+   * 3:30-5PM
+
+# Friday Sep 26 @IAC
+   * 11-12:30PM
+   * 12:30-2:00PM
+   * 2-3:30PM
+   * 3:30-5PM
