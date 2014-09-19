@@ -1,4 +1,4 @@
-## Tech specs for next week:
+## Tech specs for testing images:
 - In your dropbox folder, organize 100 images into 10 folders of 10 images each.
 - Formats: PNGs, JPGS, GIFs are fine. No TIFs.
 - Dimensions are 11520 x 1080 pixels.
