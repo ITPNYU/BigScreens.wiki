@@ -20,7 +20,7 @@
 ### 4. Make collages.
 - To find interesting juxtapositions and unexpected relationships.
 
-### 5. Make 3 different visual storyboards of your idea(s).
+### 5. Make 3 different storyboards of your idea(s).
 - Like Week 2: Make a storyboard. Remix it. Remix it again OR Make 3 completely different ones.
 - Attempt to pace the sections of your narrative. e.g. Out of 10 slides, how many slides are devoted to each section?
 
