@@ -6,4 +6,3 @@
 - [Eozin Che & Julia Irwin Pinterest] (http://www.pinterest.com/jairwin06/big-screens/)
 - [Alon Chitayat & Rosalie Yu] (http://pencilonscreen.tumblr.com/)
 - [Leslie Lin & Tessa Ndiaye] (http://thebiggerscreens.tumblr.com/)
-- [John Choi & Inpyo Chang & Eunice Kim] (http://bigscreen3.tumblr.com)
