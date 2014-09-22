@@ -20,4 +20,4 @@
    * 11-12:30PM
    * 12:30-2:00PM
    * 2-3:30PM
-   * 3:30-5PM  Leslie Lin & Tessa Ndiaye
+   * 3:30-5PM:  Leslie Lin & Tessa Ndiaye
