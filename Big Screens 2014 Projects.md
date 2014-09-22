@@ -17,7 +17,7 @@
    * 3:30-5PM
 
 # Friday Sep 26 @IAC
-   * 11-12:30PM
-   * 12:30-2:00PM 
-   * 2-3:30PM   Michelle & MT
-   * 3:30-5PM:  Leslie Lin & Tessa Ndiaye
+   * 12-1:30PM
+   * 1:30-2:30PM 
+   * 2:30-4:00PM   Michelle & MT
+   * 4:30-6PM:  Leslie Lin & Tessa Ndiaye
