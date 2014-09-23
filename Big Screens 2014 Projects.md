@@ -14,10 +14,10 @@
    * 11-12:30PM
    * 12:30-2:00PM
    * 2-3:30PM
-   * 3:30-5PM
+   * 3:30-5PM  Eozin + Julia
 
 # Friday Sep 26 @IAC
    * 12-1:30PM John, Inpyo & Eunice
-   * 1:30-2:30PM  Eozin + Julia
+   * 1:30-2:30PM  
    * 2:30-4:00PM   Michelle & MT
    * 4:30-6PM:  Leslie Lin & Tessa Ndiaye
