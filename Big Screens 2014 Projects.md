@@ -12,9 +12,9 @@
 
 # Thursday Sep 25 @IAC
    * 11-12:30PM: Federico & Sabrina
-   * 12:30-2:00PM : 
-   * 2-3:30PM
-   * 3:30-5PM  Eozin + Julia
+   * 12:30-2:00PM: 
+   * 2-3:30PM:
+   * 3:30-5PM:  Eozin + Julia
 
 # Friday Sep 26 @IAC
    * 12-1:30PM John, Inpyo & Eunice
