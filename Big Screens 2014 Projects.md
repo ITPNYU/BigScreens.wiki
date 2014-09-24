@@ -21,5 +21,5 @@
    * 12:45-2:15PM
    * 1:30-3:00PM Alon & Rosalie ( + Kris and Amelia if we can't find someone to switch with)
    * 3:00-4:30PM   Michelle & MT
-   * 3:15-4:45PM 
+   * 3:45-5:15PM 
    * 4:30-6PM Leslie Lin & Tessa Ndiaye
