@@ -11,7 +11,7 @@
 - [Federico Burch and Sabrina Osmany] 
 
 # Thursday Sep 25 @IAC
-   * 11-12:30PM
+   * 11-12:30PM: Federico & Sabrina
    * 12:30-2:00PM : Kris & Amelia
    * 2-3:30PM
    * 3:30-5PM  Eozin + Julia
