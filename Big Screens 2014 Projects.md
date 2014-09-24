@@ -21,5 +21,5 @@
    * 12:45-2:15PM  Kris & Amelia
    * 1:30-3:00PM Alon & Rosalie 
    * 3:00-4:30PM   Michelle & MT
-   * 3:45-5:15PM 
+   * 3:45-5:15PM Devin & Justin
    * 4:30-6PM Leslie Lin & Tessa Ndiaye
