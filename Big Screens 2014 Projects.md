@@ -18,6 +18,6 @@
 
 # Friday Sep 26 @IAC
    * 12-1:30PM John, Inpyo & Eunice
-   * 1:30-3:00PM  
+   * 1:30-3:00PM Alon & Rosalie
    * 3:00-4:30PM   Michelle & MT
    * 4:30-6PM:  Leslie Lin & Tessa Ndiaye
