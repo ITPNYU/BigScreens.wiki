@@ -12,12 +12,12 @@
 
 # Thursday Sep 25 @IAC
    * 11-12:30PM: Federico & Sabrina
-   * 12:30-2:00PM : Kris & Amelia
+   * 12:30-2:00PM : Kris & Amelia (hoping to switch for Fri) 
    * 2-3:30PM
    * 3:30-5PM  Eozin + Julia
 
 # Friday Sep 26 @IAC
    * 12-1:30PM John, Inpyo & Eunice
-   * 1:30-3:00PM Alon & Rosalie
+   * 1:30-3:00PM Alon & Rosalie ( + Kris and Amelia if we can't find someone to switch with)
    * 3:00-4:30PM   Michelle & MT
    * 4:30-6PM:  Leslie Lin & Tessa Ndiaye
