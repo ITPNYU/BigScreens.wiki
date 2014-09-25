@@ -9,7 +9,7 @@
 ##WHAT IS IT? 
 - What do you want the audience to take away with them? 
    - Conceptual (e.g. I want people to admire the beauty of the square.) 
-   - Ideological (e.g. I want people to reflect on how language can hurt people.) 
+   - Ideological (e.g. I want people to reflect on how language can hurt.) 
    - Emotional (e.g. I want people to feel overwhelmed by cuteness.) 
    - And of course everything in between!
 
