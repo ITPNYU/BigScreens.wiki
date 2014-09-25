@@ -18,8 +18,8 @@
 
 # Friday Sep 26 @IAC
    * 12-1:30PM John, Inpyo & Eunice
-   * 12:45-2:15PM  Kris & Amelia
+   * 12:45-2:15PM  Devin & Justin
    * 1:30-3:00PM Alon & Rosalie 
    * 3:00-4:30PM   Michelle & MT
-   * 3:45-5:15PM Devin & Justin
+   * 3:45-5:15PM Kris & Amelia
    * 4:30-6PM Leslie Lin & Tessa Ndiaye
