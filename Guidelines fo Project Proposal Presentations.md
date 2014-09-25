@@ -8,9 +8,9 @@
 
 ##WHAT IS IT? 
 - What do you want the audience to take away with them? 
-   - It can be conceptual (e.g. I want people to admire the beauty of the square.) 
-   - It can be ideological (e.g. I want people to reflect on how language can hurt people.) 
-   - It can be emotional (e.g. I want people to feel overwhelmed by cuteness.) 
+   - Conceptual (e.g. I want people to admire the beauty of the square.) 
+   - Ideological (e.g. I want people to reflect on how language can hurt people.) 
+   - Emotional (e.g. I want people to feel overwhelmed by cuteness.) 
    - And of course everything in between!
 
 ##DESCRIBING WHAT WILL HAPPEN
