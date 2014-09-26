@@ -4,7 +4,7 @@
 
 **Who will be there:** The whole class + residents.
 
-#Points to hit.
+#Some points to hit.
 
 ##WHAT IS IT? 
 - What do you want the audience to take away with them? Some examples include...
