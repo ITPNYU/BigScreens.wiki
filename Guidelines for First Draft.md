@@ -13,7 +13,7 @@
    - Emotional (e.g. I want people to feel overwhelmed by cuteness.) 
 
 ##COMMUNICATE WHAT WILL HAPPEN
-1. Storyboard: 
+1. Visual Storyboard: 
    - Beginning - Middle - End
    - Once upon a time…then tiny trolls…then giant lawn mowers…then…the end.
 2. Pacing? 
