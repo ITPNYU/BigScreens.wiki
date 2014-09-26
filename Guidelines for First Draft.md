@@ -14,7 +14,8 @@
 
 ##COMMUNICATE WHAT WILL HAPPEN
 1. Storyboard: 
-   - Beginning - Middle - End (Once upon a time…then tiny trolls…then giant lawn mowers…then…the end.)
+   - Beginning - Middle - End
+   - Once upon a time…then tiny trolls…then giant lawn mowers…then…the end.
 2. Pacing? 
    - Assign timespans to your storyboard slides.
 3. What have you tried? 
