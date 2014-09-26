@@ -13,15 +13,22 @@
    - Emotional (e.g. I want people to feel overwhelmed by cuteness.) 
 
 ##COMMUNICATE WHAT WILL HAPPEN
-1. Storyboard: Beginning - Middle - End (Once upon a time…then tiny trolls…then giant lawn mowers…then…the end.)
-2. Pacing? Assign timespans to your storyboard slides.
-3. What have you tried? Show images/videos/sketches. What worked, what didn't, theories as to why?
+1. Storyboard: 
+   - Beginning - Middle - End (Once upon a time…then tiny trolls…then giant lawn mowers…then…the end.)
+2. Pacing? 
+   - Assign timespans to your storyboard slides.
+3. What have you tried? 
+   - Show images/videos/sketches. What worked, what didn't, theories as to why?
 4. Audio selections?
 
 ##PRODUCTION PLAN
 - What do you still need to investigate? 
+   - Can oil mix with water?
+   - Will I be able to mask out that hair?
+   - Can I build a camera rig that will survive a rollercoaster ride?
 - Shot list? What content do you need to shoot, create, produce?
-- What additional technologies are you planning on using? Maya? Max? iOS Devices? 
+- What additional technologies are you planning on using? 
+   - Maya? Max? iOS Devices? 
 - Any physical installations? What do you need to build?
 - Mobile interaction? PhysComp?
 
