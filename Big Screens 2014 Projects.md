@@ -13,12 +13,12 @@
 # Friday Oct 3 Tutorials @ITP
 ### 10AM-12:00PM
 * Room 50: Cinder + MPE
-   *
+   * Your Name Here
 ### 12:00-12:30PM: LUNCH
 
 ### 12:30-2:30PM
 * Room 50: After Effects --> OF Video Player / Watchout
-   * 
+   * Your Name Here
 
 # Thursday Sep 25 @IAC
    * 11-12:30PM: Federico & Sabrina
