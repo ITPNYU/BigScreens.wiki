@@ -10,6 +10,16 @@
 - [Amelia Winger-Bearskin and Kristina Budelis](https://www.dropbox.com/home/Big%20Screens)
 - [Federico Burch and Sabrina Osmany] 
 
+# Friday Oct 3 Tutorials @ITP
+### 10AM-12:00PM
+* Room 50: Cinder + MPE
+   *
+### 12:00-12:30PM: LUNCH
+
+### 12:30-2:30PM
+* Room 50: After Effects --> OF Video Player / Watchout
+   * 
+
 # Thursday Sep 25 @IAC
    * 11-12:30PM: Federico & Sabrina
    * 12:30-2:00PM: 
