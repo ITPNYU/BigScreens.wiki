@@ -17,7 +17,7 @@
    - Beginning - Middle - End
    - Once upon a time…then tiny trolls…then giant lawn mowers…then…the end.
 2. Pacing? 
-   - Assign timespans to your storyboard slides.
+   - Try assigning timespans to your storyboard slides.
 3. What have you tried? 
    - Show images/videos/sketches. What worked, what didn't, theories as to why?
 4. Audio selections?
