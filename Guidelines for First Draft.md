@@ -18,8 +18,9 @@
    - Once upon a time…then tiny trolls…then giant lawn mowers…then…the end.
 2. Pacing and Narrative Arc 
    - Try assigning timespans to your storyboard slides.
-3. What have you tried? 
-   - Show images/videos/sketches. What worked, what didn't, theories as to why?
+   - Tell us what the mood is at different points of your storyboard.
+3. Show us what you've already tried. 
+   - Images/videos/sketches. What worked, what didn't, theories as to why?
 4. Audio selections?
 
 ##PRODUCTION PLAN
