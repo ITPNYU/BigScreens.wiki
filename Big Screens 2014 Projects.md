@@ -20,7 +20,8 @@
 
 ### 12:30-2:30PM
 * Room 50: After Effects --> OF Video Player / Watchout
-   * Leslie + Tessa
+   * Leslie + Tessa 
+   * Kris + Amelia
 
 # Thursday Sep 25 @IAC
    * 11-12:30PM: Federico & Sabrina
