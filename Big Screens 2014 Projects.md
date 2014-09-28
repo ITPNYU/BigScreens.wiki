@@ -14,12 +14,13 @@
 ### 10AM-12:00PM
 * Room 50: Cinder + MPE
    * Inpyo Chang, John Choi and Eunice Kim
+   * Leslie + Tessa
 
 ### 12:00-12:30PM: LUNCH
 
 ### 12:30-2:30PM
 * Room 50: After Effects --> OF Video Player / Watchout
-   * Your Name Here
+   * Leslie + Tessa
 
 # Thursday Sep 25 @IAC
    * 11-12:30PM: Federico & Sabrina
