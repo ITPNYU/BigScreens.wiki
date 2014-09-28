@@ -2,8 +2,6 @@
 
 **Goal:** "Draw" as vivid a picture of your project idea as you can for the class to react to, provide feedback on and discuss.
 
-**Who will be there:** The whole class + residents.
-
 #Some points to hit.
 
 ##WHAT IS IT? 
@@ -12,7 +10,7 @@
    - Ideological (e.g. I want people to reflect on how language can hurt.) 
    - Emotional (e.g. I want people to feel overwhelmed by cuteness.) 
 
-##COMMUNICATE WHAT WILL HAPPEN
+##WHAT WILL HAPPEN?
 1. Visual Storyboard: 
    - Beginning - Middle - End
    - Once upon a time…then tiny trolls…then giant lawn mowers…then…the end.
@@ -38,6 +36,8 @@
 - Pre-rendered? Live? Interaction?
 - AfterEffects? Watchout? 
 - Processing? Web? Cinder?
+
+## OPEN ISSUES & QUESTIONS FOR THE CLASS
 
 #IF YOU'RE DOING LIVE PERFORMANCE OR INTERACTION...
 ###Who's participating? (A performer? Whole audience? Select audience?)
