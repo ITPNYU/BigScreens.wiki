@@ -6,13 +6,13 @@
 
 #Some points to hit.
 
-##WHAT IS IT? 
-- What do you want the audience to take away with them? Some examples include...
-   - Conceptual (e.g. I want people to admire the beauty of the square.) 
-   - Ideological (e.g. I want people to reflect on how language can hurt.) 
-   - Emotional (e.g. I want people to feel overwhelmed by cuteness.) 
+##What is it?
+- What do you want the audience to take away with them? e.g.
+   - Conceptual (I want people to admire the beauty of the square.) 
+   - Ideological (I want people to reflect on how language can hurt.) 
+   - Emotional (I want people to feel overwhelmed by cuteness.) 
 
-##WHAT WILL HAPPEN?
+##What will happen?
 1. Visual Storyboard: 
    - Beginning - Middle - End
    - Once upon a time…then tiny trolls…then giant lawn mowers…then…the end.
@@ -23,7 +23,7 @@
    - Images/videos/sketches. What worked, what didn't, theories as to why?
 4. Audio selections?
 
-##PRODUCTION PLAN
+##What's your production plan?
 - What do you still need to investigate? 
    - Can oil mix with water?
    - Will I be able to mask out that hair?
@@ -34,12 +34,12 @@
 - Any physical installations? What do you need to build?
 - Mobile interaction? PhysComp?
 
-## BIG SCREENS TECH
+## What Big Screens-specific technologies will you be using?
 - Pre-rendered? Live? Interaction?
 - AfterEffects? Watchout? 
 - Processing? Web? Cinder?
 
-## OPEN ISSUES & QUESTIONS FOR THE CLASS
+## Any other open issues, questions for the class?
 
 #IF YOU'RE DOING LIVE PERFORMANCE OR INTERACTION...
 ###Who's participating? (A performer? Whole audience? Select audience?)
