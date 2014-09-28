@@ -2,6 +2,8 @@
 
 **Goal:** Communicate vivid a picture of your project for the class to react to, provide feedback on and discuss.
 
+**Deliverable:** Please upload material to your Big Screens blog.
+
 #Some points to hit.
 
 ##WHAT IS IT? 
