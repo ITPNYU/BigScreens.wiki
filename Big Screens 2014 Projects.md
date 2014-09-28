@@ -13,7 +13,7 @@
 # Friday Oct 3 Tutorials @ITP
 ### 10AM-12:00PM
 * Room 50: Cinder + MPE
-   * Your Name Here
+   * Inpyo Chang, John Choi and Eunice Kim
 
 ### 12:00-12:30PM: LUNCH
 
