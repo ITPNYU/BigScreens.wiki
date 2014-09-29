@@ -7,7 +7,7 @@
 - [Alon Chitayat & Rosalie Yu] (http://pencilonscreen.tumblr.com/)
 - [Leslie Lin & Tessa Ndiaye] (http://thebiggerscreens.tumblr.com/)
 - [John Choi & Inpyo Chang & Eunice Kim] (http://bigscreen3.tumblr.com/)
-- [Amelia Winger-Bearskin and Kristina Budelis](https://www.dropbox.com/home/Big%20Screens)
+- [Amelia Winger-Bearskin and Kristina Budelis](https://www.tumblr.com/blog/bigscreenslittledrones)
 - [Federico Burch and Sabrina Osmany] 
 
 # Friday Oct 3 Tutorials @ITP
