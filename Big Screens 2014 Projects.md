@@ -15,6 +15,7 @@
 * Room 50: Cinder + MPE
    * Inpyo Chang, John Choi and Eunice Kim
    * Leslie + Tessa
+   * Eozin + Julia + Moon
 
 ### 12:00-12:30PM: LUNCH
 
