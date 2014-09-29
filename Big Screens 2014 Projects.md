@@ -23,6 +23,7 @@
    * Leslie + Tessa 
    * Kris + Amelia
    * Justin + Devin
+   * Michelle + Tan
 
 
 # Thursday Sep 25 @IAC
