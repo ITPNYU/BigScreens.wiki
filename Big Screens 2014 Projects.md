@@ -8,7 +8,7 @@
 - [Leslie Lin & Tessa Ndiaye] (http://thebiggerscreens.tumblr.com/)
 - [John Choi & Inpyo Chang & Eunice Kim] (http://bigscreen3.tumblr.com/)
 - [Amelia Winger-Bearskin and Kristina Budelis](https://www.tumblr.com/blog/bigscreenslittledrones)
-- [Federico Burch and Sabrina Osmany] ()
+- [Federico Burch and Sabrina Osmany] (http://www.pinterest.com/bigscreens/big-screens/)
 
 # Friday Oct 3 Tutorials @ITP
 ### 10AM-12:00PM
