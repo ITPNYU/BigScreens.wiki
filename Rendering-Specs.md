@@ -20,7 +20,7 @@
 ## Using the OF Video Player
 * [Get the OF VideoPlayer files.](https://www.dropbox.com/sh/x2rszu0c2ck13cq/AACIu1vUrsAXvlUq4TkLtH_sa?dl=0)
 * Add them to your dropbox, 1 set for every movie you would like to test.
-* Replace left.mov, middle. mov and right.mov in the Left, Middle, Right folders with your own files.
+* Replace **left.mov**, **middle.mov** and **right.mov** in the Left, Middle, Right folders with your own files.
 * @ITP: Make a copy of **itp_settings.xml** and rename it **settings.xml**
 * @IAC: Make a copy of **iac_settings.xml** and rename it **settings.xml**
 
