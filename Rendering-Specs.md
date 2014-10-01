@@ -25,6 +25,7 @@
 * @IAC: Make a copy of **iac_settings.xml** and rename it **settings.xml**
 
 ## Watchout Settings
+* [Download the AfterEffects templates](https://www.dropbox.com/home/Utils/utils/AE/watchout)
 * Resolution: 14200x1200 pixels
 * File format - Quicktime (.mov)
 * Video codec - H.264
