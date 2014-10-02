@@ -17,6 +17,7 @@
    * Leslie + Tessa
    * Eozin + Julia + Moon
    * Federico + Sabrina
+   * Alon + Rosalie
 
 ### 12:00-12:30PM: LUNCH
 
