@@ -19,9 +19,7 @@
    * Create 1 set for every movie you would like to test.
    * This is how they will be synced to both the computers @ITP and @IAC.
 * Replace **left.mov**, **middle.mov** and **right.mov** in the Left, Middle, Right folders with your own files.
-* Each app knows what to do by looking for a file called settings.xml
-   * @ITP: Make a copy of **itp_settings.xml** and rename it **settings.xml**
-   * @IAC: Make a copy of **iac_settings.xml** and rename it **settings.xml**
+* Launch **oscSenderExampleDebug** from the Left, Middle and Right folders on the left, middle and right computers.
 
 ## Watchout Settings
 * [Download the AfterEffects templates](https://www.dropbox.com/home/Utils/utils/AE/watchout)
