@@ -1,5 +1,5 @@
 ## Rendering for OF
-* Download the [AfterEffects templates](https://www.dropbox.com/home/Utils/utils/AE/ofPlayer_FPS)
+* Download the [AfterEffects templates](https://www.dropbox.com/sh/z3gwp252bfqa2ak/AAD_UTx9gcaXOu7A4RQTOxwDa?dl=0)
 * Resolution **11520x1080** pixels (remember only the top **973** pixels will be visible)
    * Each movie will be **3840x1080** pixels
 * We think exporting with **PHOTO-JPG codec** works best.
