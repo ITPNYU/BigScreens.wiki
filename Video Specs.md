@@ -13,9 +13,6 @@
 * Are you playing the correct player on the correct computer (left, middle, right)?
 * Check your settings.xml files for each.
    * Check the video file name.
-   * Check the IP addresses in the middle computer's settings.xml file
-      * @ITP, the addresses start with 128...
-      * @IAC, the addresses start with 192...
 
 ## Using the OF Video Player
 * **[Add the OF VideoPlayer files](https://www.dropbox.com/sh/x2rszu0c2ck13cq/AACIu1vUrsAXvlUq4TkLtH_sa?dl=0) to your Dropbox folder.** 
