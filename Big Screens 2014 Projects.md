@@ -12,7 +12,7 @@
 
 #Friday Oct 10 @IAC
 ### Morning Test Session 10AM-11AM
-   * Team 1
+   * Tessa & Leslie
    * Federico & Sabrina
 
 ### Morning Test Session 11AM-Noon
