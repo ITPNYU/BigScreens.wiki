@@ -22,7 +22,7 @@
 ### Project Presentations 12:10PM-2:40PM : Everyone
 
 ### Afternoon Test Session 3PM-4PM
-   * Team 5
+   * Inpyo John and Eunice
    * Team 6
 
 ### Afternoon Test Session 4PM-5PM
