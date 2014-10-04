@@ -11,17 +11,19 @@
 - [Federico Burch and Sabrina Osmany] (http://www.pinterest.com/bigscreens/big-screens/)
 
 #Friday Oct 10 @IAC
-* Morning Test Session 10AM-Noon
+### Morning Test Session 10AM-Noon
    * Team 1
    * Team 2
    * Team 3
    * Team 4
-* Afternoon Test Session 3PM-5PM
+
+### Project Presentations 12:10PM-2:40PM : Everyone
+
+### Afternoon Test Session 3PM-5PM
    * Team 5
    * Team 6
    * Team 7
    * Team 8
-* Project Presentations 12:10PM-2:40PM : Everyone
 
 
 # Friday Oct 3 Tutorials @ITP
