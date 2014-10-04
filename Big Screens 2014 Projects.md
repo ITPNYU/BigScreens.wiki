@@ -26,7 +26,7 @@
    * Team 6
 
 ### Afternoon Test Session 4PM-5PM
-   * Team 7
+   * Justin and Devin
    * Team 8
 
 
