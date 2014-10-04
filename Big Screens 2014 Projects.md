@@ -17,7 +17,7 @@
 
 ### Morning Test Session 11AM-Noon
    * Amelia and Kristina
-   * Team 4
+   * Alon and Rosalie
 
 ### Project Presentations 12:10PM-2:40PM : Everyone
 
