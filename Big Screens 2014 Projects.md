@@ -23,7 +23,7 @@
 
 ### Afternoon Test Session 3PM-4PM
    * Inpyo, John and Eunice
-   * Team 6
+   * MT and Michelle
 
 ### Afternoon Test Session 4PM-5PM
    * Justin and Devin
