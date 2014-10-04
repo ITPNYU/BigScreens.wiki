@@ -14,6 +14,7 @@
 ### Morning Test Session 10AM-11AM
    * Team 1
    * Team 2
+
 ### Morning Test Session 11AM-Noon
    * Team 3
    * Team 4
@@ -23,6 +24,7 @@
 ### Afternoon Test Session 3PM-4PM
    * Team 5
    * Team 6
+
 ### Afternoon Test Session 4PM-5PM
    * Team 7
    * Team 8
