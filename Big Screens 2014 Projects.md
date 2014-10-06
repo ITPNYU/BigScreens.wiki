@@ -27,7 +27,7 @@
 
 ### Afternoon Test Session 4PM-5PM
    * Justin and Devin
-   * Team 8
+   * Eozin, Julia and Moon
 
 
 # Friday Oct 3 Tutorials @ITP
