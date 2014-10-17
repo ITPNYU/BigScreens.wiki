@@ -11,9 +11,11 @@
 - [Federico Burch and Sabrina Osmany] (http://www.pinterest.com/bigscreens/big-screens/)
 
 #Thurs Oct 23 @IAC
+
 ### Noon-2PM
    * Team 1
    * Team 2
+
 ### 2-4PM
    * Team 1
    * Team 2
@@ -22,6 +24,7 @@
 ### Noon-2PM
    * Team 1
    * Team 2
+
 ### 2-4PM
    * Team 1
    * Team 2
