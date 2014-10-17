@@ -10,6 +10,22 @@
 - [Amelia Winger-Bearskin and Kristina Budelis](https://www.tumblr.com/blog/bigscreenslittledrones)
 - [Federico Burch and Sabrina Osmany] (http://www.pinterest.com/bigscreens/big-screens/)
 
+#Thurs Oct 23 @IAC
+### Noon-2PM
+   * 
+   * 
+### 2-4PM
+   *
+   *
+
+#Friday Oct 24 @IAC
+### Noon-2PM
+   * 
+   * 
+### 2-4PM
+   *
+   *
+
 #Friday Oct 17 @ITP
 ### After Effects Questions for Sarah
    * Your question here
