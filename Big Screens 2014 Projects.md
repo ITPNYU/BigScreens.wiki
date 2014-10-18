@@ -30,7 +30,7 @@
    * Amelia and Kristina TEAM DRONE!
 
 ### 2-4PM
-   * Team 1
+   * Sabrina and Federico
    * Team 2
 
 ### 4-6PM
