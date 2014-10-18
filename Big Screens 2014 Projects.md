@@ -26,7 +26,7 @@
 
 #Friday Oct 24 @IAC
 ### Noon-2PM
-   * Team 1
+   * Inpyo, John and Eunice
    * Team 2
 
 ### 2-4PM
