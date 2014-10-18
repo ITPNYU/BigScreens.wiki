@@ -27,7 +27,7 @@
 #Friday Oct 24 @IAC
 ### Noon-2PM
    * Inpyo, John and Eunice
-   * Team 2
+   * Amelia and Kristina TEAM DRONE!
 
 ### 2-4PM
    * Team 1
