@@ -14,7 +14,7 @@
 
 ### Noon-2PM
    * Leslie + Tessa
-   * Team 2
+   * Team Triangle
 
 ### 2-4PM
    * Team 1
