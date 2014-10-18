@@ -31,7 +31,7 @@
 
 ### 2-4PM
    * Sabrina and Federico
-   * Team 2
+   * Alon & Rosalie
 
 ### 4-6PM
    * Eozin + Julia + Moon
