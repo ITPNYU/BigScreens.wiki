@@ -21,7 +21,7 @@
    * Team 2
 
 ### 4-6PM
-   * Team 1
+   * Eozin + Julia + Moon
    * Team 2
 
 #Friday Oct 24 @IAC
