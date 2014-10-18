@@ -22,7 +22,7 @@
 
 ### 4-6PM
    * Team 1
-   * Team 2
+   * Leslie + Tessa
 
 #Friday Oct 24 @IAC
 ### Noon-2PM
@@ -35,7 +35,7 @@
 
 ### 4-6PM
    * Team 1
-   * Team 2
+   * Leslie + Tessa
 
 #Friday Oct 17 @ITP
 ### After Effects Questions for Sarah
