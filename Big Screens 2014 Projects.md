@@ -13,7 +13,7 @@
 #Thurs Oct 23 @IAC
 
 ### Noon-2PM
-   * Team 1
+   * Leslie + Tessa
    * Team 2
 
 ### 2-4PM
@@ -22,7 +22,7 @@
 
 ### 4-6PM
    * Team 1
-   * Leslie + Tessa
+   * Team 2
 
 #Friday Oct 24 @IAC
 ### Noon-2PM
