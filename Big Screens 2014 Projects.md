@@ -34,7 +34,7 @@
    * Team 2
 
 ### 4-6PM
-   * Team 1
+   * Eozin + Julia + Moon
    * Leslie + Tessa
 
 #Friday Oct 17 @ITP
