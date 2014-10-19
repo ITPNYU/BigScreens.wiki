@@ -13,11 +13,11 @@
 #Thurs Oct 23 @IAC
 
 ### Noon-2PM
-   * Leslie + Tessa
+   * Team 1
    * Team Triangle
 
 ### 2-4PM
-   * Team 1
+   * 2:30 - 4PM Leslie + Tessa
    * Team 2
 
 ### 4-6PM
