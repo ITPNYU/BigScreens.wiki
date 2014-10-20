@@ -18,7 +18,7 @@
 
 ### 2-4PM
    * 2:30 - 4PM Leslie + Tessa
-   * Team 2
+   * Michelle + MT
 
 ### 4-6PM
    * Eozin + Julia + Moon
