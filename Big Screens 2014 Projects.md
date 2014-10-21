@@ -14,11 +14,11 @@
 
 ### Noon-2PM
    * Team 1
-   * Team Triangle
+   * Team 2
 
 ### 2-4PM
    * 2:30 - 4PM Leslie + Tessa
-   * Michelle + MT
+   * Team 2
 
 ### 4-6PM
    * Eozin + Julia + Moon
