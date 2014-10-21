@@ -25,13 +25,18 @@
    * Team 2
 
 #Friday Oct 24 @IAC
+
+### 10-Noon
+   * Alon and Rosalie
+   * Devin and Justin
+
 ### Noon-2PM
    * Inpyo, John and Eunice
    * Amelia and Kristina TEAM DRONE!
 
 ### 2-4PM
    * Sabrina and Federico
-   * Alon & Rosalie
+   * MT and Michelle
 
 ### 4-6PM
    * Eozin + Julia + Moon
