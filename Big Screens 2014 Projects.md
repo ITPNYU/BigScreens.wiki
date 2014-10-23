@@ -17,7 +17,7 @@
    * Team 2
 
 ### 2-4PM
-   * 2:30 - 4PM Leslie + Tessa
+   * 3:00 - 4PM Leslie + Tessa
    * Team 2
 
 ### 4-6PM
