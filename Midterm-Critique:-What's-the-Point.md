@@ -15,5 +15,6 @@ You won't be presenting your idea to the critics. If you have big gaps in your p
 If you have questions about specific aspects of your piece, try it one way and get feedback.
 - What's the best way to instruct people to get out their phones?
 - How do I get people to focus their attention on my live performer?
+- Is that 2nd transition too abrupt?
 - Should the piece end with a bang or a whimper?
 
