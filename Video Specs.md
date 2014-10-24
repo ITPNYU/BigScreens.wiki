@@ -15,7 +15,7 @@
    * Check the video file name.
 
 ## Using the OF Video Player
-* **[Add the OF VideoPlayer files](https://www.dropbox.com/sh/x2rszu0c2ck13cq/AACIu1vUrsAXvlUq4TkLtH_sa?dl=0) to your Dropbox folder.** 
+* **[Add the OF VideoPlayer files](https://www.dropbox.com/sh/ttu8grlhbvktjcj/AADysbXXhais9cJ2o06tjCRCa?dl=0) to your Dropbox folder.** 
    * Create 1 set for every movie you would like to test.
    * This is how they will be synced to both the computers @ITP and @IAC.
 * Replace **left.mov**, **middle.mov** and **right.mov** in the Left, Middle, Right folders with your own files.
