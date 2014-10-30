@@ -18,7 +18,7 @@
 
 ### 11-11:45AM
    * MT & Michelle
-   * Team 4
+   * Tessa & Leslie
 
 #Thurs Oct 23 @IAC
 
