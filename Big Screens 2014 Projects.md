@@ -17,7 +17,7 @@
    * Eunice, Inpyo, John
 
 ### 11-11:45AM
-   * Team 3
+   * MT & Michelle
    * Team 4
 
 #Thurs Oct 23 @IAC
