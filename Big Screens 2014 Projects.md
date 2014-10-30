@@ -13,7 +13,7 @@
 #Fri Oct 31 @IAC
 
 ### 10-11AM
-   * Team 1 
+   * Federico And Sabrina 
    * Eunice, Inpyo, John
 
 ### 11-11:45AM
