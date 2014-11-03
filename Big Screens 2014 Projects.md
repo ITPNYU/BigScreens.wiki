@@ -21,7 +21,7 @@
 
 ### 2-4PM
    * Team 1
-   * Team 2
+   * Team Happy
 
 ### 4-6PM
    * Leslie + Tessa
