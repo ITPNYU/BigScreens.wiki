@@ -16,7 +16,7 @@
    * Team 2
 
 ### Noon-2PM
-   * Team 1
+   * Team Triangle
    * Team 2
 
 ### 2-4PM
