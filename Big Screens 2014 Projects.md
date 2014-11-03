@@ -27,6 +27,23 @@
    * Leslie + Tessa
    * Team 2
 
+#Mon Nov 10 @IAC
+### 10AM-Noon
+   * Devin + Justin
+   * Team 2
+
+### Noon-2PM
+   * Team 1
+   * Team 2
+
+### 2-4PM
+   * Team 1
+   * Team 2
+
+### 4-6PM
+   * Team 1
+   * Team 2
+
 #Fri Oct 31 @IAC
 
 ### 10-11AM
