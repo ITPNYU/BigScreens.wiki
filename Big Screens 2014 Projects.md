@@ -12,7 +12,7 @@
 
 #Thurs Nov 6 @IAC
 ### 10AM-Noon
-   * Team 1
+   * Team Elastic
    * Team 2
 
 ### Noon-2PM
