@@ -42,7 +42,7 @@
 
 ### 4-6PM
    * Leslie + Tessa
-   * Team 2
+   * Inpyo + John + Eunice
 
 #Fri Oct 31 @IAC
 
