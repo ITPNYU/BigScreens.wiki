@@ -41,7 +41,7 @@
    * Team 2
 
 ### 4-6PM
-   * Team 1
+   * Leslie + Tessa
    * Team 2
 
 #Fri Oct 31 @IAC
