@@ -37,7 +37,7 @@
    * Team 2
 
 ### 2-4PM
-   * Team 1
+   * Team Happy
    * Team Alon & Rosalie
 
 ### 4-6PM
