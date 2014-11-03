@@ -17,7 +17,7 @@
 
 ### Noon-2PM
    * Team Triangle
-   * Team 2
+   * Team Alon & Rosalie
 
 ### 2-4PM
    * Team 1
@@ -38,7 +38,7 @@
 
 ### 2-4PM
    * Team 1
-   * Team 2
+   * Team Alon & Rosalie
 
 ### 4-6PM
    * Leslie + Tessa
