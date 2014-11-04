@@ -25,7 +25,7 @@
 
 ### 4-6PM
    * Leslie + Tessa
-   * Team 2
+   * Eozin + Julia + Moon
 
 #Mon Nov 10 @IAC
 ### 10AM-Noon
