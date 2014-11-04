@@ -34,7 +34,7 @@
 
 ### Noon-2PM
    * Team 1
-   * Team 2
+   * Eozin + Julia + Moon
 
 ### 2-4PM
    * Team Happy
