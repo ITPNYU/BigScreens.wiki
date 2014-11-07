@@ -17,7 +17,7 @@
 
 ### 2-4PM
    * Team 1
-   * Team 2
+   * Michelle & MT
 
 ### 4-6PM
    * Team 1
