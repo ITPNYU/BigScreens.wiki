@@ -16,7 +16,7 @@
    * Team Eyeball
 
 ### 2-4PM
-   * Team 1
+   * Alon & Rosalie
    * Michelle & MT
 
 ### 4-6PM
