@@ -21,7 +21,7 @@
 
 ### 4-6PM
    * Team 1
-   * Team 2
+   * Team Triangle
 
 #Thurs Nov 6 @IAC
 ### 10AM-Noon
