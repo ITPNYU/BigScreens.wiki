@@ -10,6 +10,19 @@
 - [Amelia Winger-Bearskin and Kristina Budelis](https://www.tumblr.com/blog/bigscreenslittledrones)
 - [Federico Burch and Sabrina Osmany] (http://www.pinterest.com/bigscreens/big-screens/)
 
+#Fri Nov 14 @IAC
+### Noon-2PM
+   * Team 1
+   * Team 2
+
+### 2-4PM
+   * Team 1
+   * Team 2
+
+### 4-6PM
+   * Team 1
+   * Team 2
+
 #Thurs Nov 6 @IAC
 ### 10AM-Noon
    * Team Elastic
@@ -26,23 +39,6 @@
 ### 4-6PM
    * Leslie + Tessa
    * Team 2
-
-#Mon Nov 10 @IAC
-### 10AM-Noon
-   * Devin + Justin
-   * Team 2
-
-### Noon-2PM
-   * Team 1
-   * Eozin + Julia + Moon
-
-### 2-4PM
-   * Team Happy
-   * Team Alon & Rosalie
-
-### 4-6PM
-   * Leslie + Tessa
-   * Inpyo + John + Eunice
 
 #Fri Oct 31 @IAC
 
