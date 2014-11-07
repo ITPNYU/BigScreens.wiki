@@ -13,7 +13,7 @@
 #Fri Nov 14 @IAC
 ### Noon-2PM
    * Team 1
-   * Team 2
+   * Team Eyeball
 
 ### 2-4PM
    * Team 1
