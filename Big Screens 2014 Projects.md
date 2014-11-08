@@ -12,7 +12,7 @@
 
 #Fri Nov 14 @IAC
 ### Noon-2PM
-   * Team 1
+   * Kristina & Amelia
    * Team Eyeball
 
 ### 2-4PM
