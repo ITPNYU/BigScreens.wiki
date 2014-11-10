@@ -20,7 +20,7 @@
    * Michelle & MT
 
 ### 4-6PM
-   * Team 1
+   * Team Pong
    * Team Triangle
 
 #Thurs Nov 6 @IAC
