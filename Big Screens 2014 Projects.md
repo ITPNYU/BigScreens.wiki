@@ -36,6 +36,8 @@
    * Team 1
    * Team 2
 
+# Dress Rehearsal 6:30-8:30PM!!!
+
 #Fri Nov 14 @IAC
 ### Noon-2PM
    * Kristina & Amelia
