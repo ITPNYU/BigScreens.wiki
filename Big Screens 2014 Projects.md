@@ -26,7 +26,7 @@
 #Fri Nov 21 @IAC
 ### Noon-2PM
    * Team 1
-   * Team Eyeball
+   * Team 2
 
 ### 2-4PM
    * Team 1
