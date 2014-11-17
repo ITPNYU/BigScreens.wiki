@@ -30,7 +30,7 @@
 
 ### 2-4PM
    * Team 1
-   * Team 2
+   * Team Triangle
 
 ### 4-6PM
    * Team Eyeballs
