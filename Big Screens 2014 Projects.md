@@ -12,7 +12,7 @@
 
 #Thurs Nov 20 @IAC
 ### Noon-2PM
-   * Team 1
+   * Leslie + Tessa
    * Team 2
 
 ### 2-4PM
@@ -20,7 +20,7 @@
    * Team 2
 
 ### 4-6PM
-   * Leslie + Tessa
+   * Team 1
    * Team 2
 
 #Fri Nov 21 @IAC
