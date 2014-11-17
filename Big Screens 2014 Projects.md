@@ -10,6 +10,32 @@
 - [Amelia Winger-Bearskin and Kristina Budelis](https://www.tumblr.com/blog/bigscreenslittledrones)
 - [Federico Burch and Sabrina Osmany] (http://www.pinterest.com/bigscreens/big-screens/)
 
+#Thurs Nov 20 @IAC
+### Noon-2PM
+   * Team 1
+   * Team 2
+
+### 2-4PM
+   * Team 1
+   * Team 2
+
+### 4-6PM
+   * Team 1
+   * Team 2
+
+#Fri Nov 21 @IAC
+### Noon-2PM
+   * Team 1
+   * Team 2
+
+### 2-4PM
+   * Team 1
+   * Team 2
+
+### 4-6PM
+   * Team 1
+   * Team 2
+
 #Fri Nov 14 @IAC
 ### Noon-2PM
    * Kristina & Amelia
