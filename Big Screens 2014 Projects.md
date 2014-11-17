@@ -20,7 +20,7 @@
    * Team 2
 
 ### 4-6PM
-   * Team 1
+   * Leslie + Tessa
    * Team 2
 
 #Fri Nov 21 @IAC
@@ -34,7 +34,7 @@
 
 ### 4-6PM
    * Team Eyeballs
-   * Team 2
+   * Leslie + Tessa
 
 # Dress Rehearsal 6:30-8:30PM!!!
 
