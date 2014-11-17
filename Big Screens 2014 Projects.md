@@ -13,7 +13,7 @@
 #Thurs Nov 20 @IAC
 ### Noon-2PM
    * Leslie + Tessa
-   * Team 2
+   * Alon & Rosalie
 
 ### 2-4PM
    * Team 1
@@ -29,7 +29,7 @@
    * Team 2
 
 ### 2-4PM
-   * Team 1
+   * Alon & Rosalie
    * Team Triangle
 
 ### 4-6PM
