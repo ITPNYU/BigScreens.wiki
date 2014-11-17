@@ -33,7 +33,7 @@
    * Team 2
 
 ### 4-6PM
-   * Team 1
+   * Team Eyeballs
    * Team 2
 
 # Dress Rehearsal 6:30-8:30PM!!!
