@@ -16,7 +16,7 @@
    * Alon & Rosalie
 
 ### 2-4PM
-   * Team 1
+   * Michelle & MT
    * Team 2
 
 ### 4-6PM
@@ -25,7 +25,7 @@
 
 #Fri Nov 21 @IAC
 ### Noon-2PM
-   * Team 1
+   * Michelle & MT
    * Eozin + Julia + Moon
 
 ### 2-4PM
