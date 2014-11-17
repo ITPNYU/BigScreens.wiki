@@ -20,13 +20,13 @@
    * Team 2
 
 ### 4-6PM
-   * Team 1
+   * Eozin + Julia + Moon
    * Team 2
 
 #Fri Nov 21 @IAC
 ### Noon-2PM
    * Team 1
-   * Team 2
+   * Eozin + Julia + Moon
 
 ### 2-4PM
    * Alon & Rosalie
