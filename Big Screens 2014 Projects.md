@@ -17,11 +17,11 @@
 
 ### 2-4PM
    * Michelle & MT
-   * Team 2
+   * Federico + Sabrina
 
 ### 4-6PM
    * Eozin + Julia + Moon
-   * Federico + Sabrina
+   * 
 
 #Fri Nov 21 @IAC
 ### Noon-2PM
