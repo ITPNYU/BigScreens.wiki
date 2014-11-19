@@ -20,7 +20,7 @@
    * Federico + Sabrina
 
 ### 4-6PM
-   * Eozin + Julia + Moon
+   * 
    * 
 
 #Fri Nov 21 @IAC
