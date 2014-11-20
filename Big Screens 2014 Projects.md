@@ -16,11 +16,11 @@
    * Alon & Rosalie
 
 ### 2-4PM
-   * Michelle & MT
+   * 
    * Federico + Sabrina
 
 ### 4-6PM
-   * 
+   * Michelle & MT
    * 
 
 #Fri Nov 21 @IAC
