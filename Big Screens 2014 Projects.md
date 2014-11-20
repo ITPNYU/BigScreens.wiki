@@ -12,11 +12,11 @@
 
 #Thurs Nov 20 @IAC
 ### Noon-2PM
-   * Leslie + Tessa    // Kris and Amelia
-   * Alon & Rosalie
+   * Leslie + Tessa    
+   * Alon & Rosalie //// Kris and Amelia
 
 ### 2-4PM
-   * 
+   * Kris & Amelia
    * Federico + Sabrina
 
 ### 4-6PM
