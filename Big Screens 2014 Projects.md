@@ -17,7 +17,7 @@
 
 ### 2-4PM
    * Kris & Amelia
-   * Federico + Sabrina
+   * 
 
 ### 4-6PM
    * Michelle & MT
