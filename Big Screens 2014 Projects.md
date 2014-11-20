@@ -12,12 +12,12 @@
 
 #Thurs Nov 20 @IAC
 ### Noon-2PM
-   * Leslie + Tessa    
+   *     
    * Kris and Amelia
 
 ### 2-4PM
    * Kris & Amelia
-   * 
+   * Leslie + Tessa 
 
 ### 4-6PM
    * Michelle & MT
