@@ -13,7 +13,7 @@
 #Thurs Nov 20 @IAC
 ### Noon-2PM
    * Leslie + Tessa    
-   * Alon & Rosalie //// Kris and Amelia
+   * Kris and Amelia
 
 ### 2-4PM
    * Kris & Amelia
