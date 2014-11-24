@@ -14,7 +14,7 @@
    * 11:30AM
    * 12:00PM
    * 12:30PM
-   * 1:00PM
+   * 1:00PM Devin & Justin
    * 1:30PM Sabrina & Federico
    
 
