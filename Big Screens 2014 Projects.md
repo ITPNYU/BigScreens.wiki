@@ -13,7 +13,7 @@
 #Mon Dec 1 @IAC - Watchout Load-in
    * 11:30AM
    * 12:00PM
-   * 12:30PM
+   * 12:30PM MT & Michelle
    * 1:00PM Devin & Justin
    * 1:30PM Sabrina & Federico
    
