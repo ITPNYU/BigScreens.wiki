@@ -15,7 +15,7 @@
    * 12:00PM
    * 12:30PM
    * 1:00PM
-   * 1:30PM
+   * 1:30PM Sabrina & Federico
    
 
 #Thurs Nov 20 @IAC
