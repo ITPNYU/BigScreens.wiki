@@ -11,6 +11,7 @@
 - [Federico Burch and Sabrina Osmany] (http://www.pinterest.com/bigscreens/big-screens/)
 
 #Mon Dec 1 @IAC - Watchout Load-in
+   * 11:00AM
    * 11:30AM
    * 12:00PM
    * 12:30PM MT & Michelle
