@@ -14,8 +14,8 @@
    * 11:00AM
    * 11:30AM
    * 12:00PM Eozin,MOQN & Julia
-   * 12:30PM Devin & Justin
-   * 1:00PM Sabrina & Federico   
+   * 12:30PM Sabrina & Federico   
+   * 1:00PM Devin & Justin
 
 #Thurs Nov 20 @IAC
 ### Noon-2PM
