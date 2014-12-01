@@ -28,5 +28,5 @@
 * Video codec - **H.264**
 * Limit bitrate to: **24576 kbps**
 * Framerate: **29.97**
-* Audio: **Mono AIF** format.
+* Audio: **Mono AIF** format as a separate file.
 * **Watchout runs on Windows (XP!)** so you'll need to have your files on a drive that's formatted for Windows. MS-DOS FAT32. Individual files cannot exceed 4GB. [Directions on how to format your drive.](https://discussions.apple.com/thread/4805253)
