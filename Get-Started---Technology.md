@@ -8,14 +8,18 @@
 - [Cinder Video Player]()
    - Drop .mov file into assets folder.
    - Edit settings file in assets folder to point to correct file and specify dimensions, looping, fullscreen, etc.
+
 ### Processing
 - [Sketch + OSC Messenger Example]()
+
 ### Open Frameworks
 - [Sketch + OSC Messenger Example]()
 - Drop examples into "OF/apps/myApps" folder
+
 ### Cinder
 - [Sketch + OSC Messenger Example]()
 - Create "apps" folder in Cinder folder
 - Drop examples into "apps" folder
+
 ### Web
 - Use Firefox and WebGL
