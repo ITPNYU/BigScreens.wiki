@@ -5,6 +5,7 @@
 - Codec: Photo JPEG
 - Rendering out to 50% resolution looks fine in highly textured / "photo-realistic" video 
 - [After Effects Template]()
+- [Final Cut Pro Template]()
 - [Cinder Video Player]()
    - Drop .mov file into assets folder.
    - Edit settings file in assets folder to point to correct file and specify dimensions, looping, fullscreen, etc.
