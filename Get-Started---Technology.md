@@ -1,0 +1,21 @@
+### Video
+- Dimensions: 11520x1080
+- Bottom 140 pixels are cut-off
+- File format: Quicktime (.mov)
+- Codec: Photo JPEG
+- Rendering out to 50% resolution looks fine in highly textured / "photo-realistic" video 
+- [After Effects Template]()
+- [Cinder Video Player]()
+   - Drop .mov file into assets folder.
+   - Edit settings file in assets folder to point to correct file and specify dimensions, looping, fullscreen, etc.
+### Processing
+- [Sketch + OSC Messenger Example]()
+### Open Frameworks
+- [Sketch + OSC Messenger Example]()
+- Drop examples into "OF/apps/myApps" folder
+### Cinder
+- [Sketch + OSC Messenger Example]()
+- Create "apps" folder in Cinder folder
+- Drop examples into "apps" folder
+### Web
+- Use Firefox and WebGL
