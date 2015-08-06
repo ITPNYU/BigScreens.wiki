@@ -50,11 +50,11 @@ The Residents!
 * The Chicago Bean [Replica@2:50](https://vimeo.com/19007123) | [Caves of Wonder](https://vimeo.com/2542747)
 * Cordoba, Lane of Trees, Road, [Project: Giant Disco Ball @2:35](https://vimeo.com/82401176)
 
-### Big Screens Magnifies
+### Big Screens Magnifies Space
 * Mount Rushmore
 * [Roy Lichtenstein](http://www.artfinding.com/images/svv/1/664/roy_lichtenstein_roy_lichtenstein_19231997_crying_girl_1963-268-1.jpg)
-* Richard Avedon
-* Projects: [Glitchy Heads](https://vimeo.com/74660385) | [Flowering](https://vimeo.com/3004704)
+* [Richard Avedon](http://3.bp.blogspot.com/-gOJ_Hj4q4lA/UAWasNPvJ6I/AAAAAAAAAwI/Lz5pDjctWGM/s1600/DSC_0794.jpg)
+* Projects: [M1X3D 51GN4L5](https://vimeo.com/74660385) | [Flowering](https://vimeo.com/3004704)
 
 With high-res: You can think about textures
 * Fur, leather, skin, vomit
@@ -62,16 +62,9 @@ With high-res: You can think about textures
 * Computer Graphics, Inks, Oil painting, Photorealistic
 * Projects: [Inkscapes](https://vimeo.com/63057579)
 
-### Magnification Through Time
+### Big Screens Magnifies Time
 * Bill Viola: [The Greeting](https://www.youtube.com/watch?v=Dg0IyGUVXaQ&list=PLWVIGsyLCc9UFP-UP5biC6BOilF0VLzd8) | [Emergence](https://www.youtube.com/watch?v=RTPf6mHKYD0)
 * [Hyperlapse](http://www.theatlantic.com/technology/archive/2014/08/you-know-what-instagram-did-for-photography-this-app-could-do-the-same-for-video/379402/) (iOS) - Tilt/Shift Photography for Time
-
-### Story-telling Arcs
-* [Graphs of narrative arc](https://www.google.com/search?q=Narrative+Arc&um=1&ie=UTF-8&hl=en&tbm=isch&source=og&sa=N&tab=wi&ei=QDwqUonUK5ei4APDgIHQCA&biw=1201&bih=882&sei=QjwqUo2XEKXD4APJuYDICQ)
-* How are they the same? How are they different? [Alien](https://www.youtube.com/watch?v=LjLamj-b0I8) | [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE) | [Little Children](https://www.youtube.com/watch?v=IiJLJd7cH1c)
-* [Snow Woman](https://www.youtube.com/watch?v=THwEGyBR5GM)
-* [Jeopardy](https://www.youtube.com/watch?v=VCczOnvL4xk)
-* [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
 
 ### Time-Space Continuum
 * An opportunity to play with time expressed through space: Parthenon Frieze of The 12 Labors of Hercules | [Rauschenberg](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png) | [Breathe Life In](https://vimeo.com/37045155)
@@ -122,15 +115,14 @@ With high-res: You can think about textures
 - Waiting at a red light.
 - Taking the elevator up to your floor
 
-### Big Screens is a party! you conduct.
-- How do you interact with 500 people at once?
-- Bringing people through an experience that lasts 3 minutes.
+***
 
 ### [Jo Ha Kyu](https://en.wikipedia.org/wiki/Jo-ha-ky%C5%AB) and The Storygrapher
-- Chris Walken
+* [Graphs](https://www.google.com/search?q=Narrative+Arc&um=1&ie=UTF-8&hl=en&tbm=isch&source=og&sa=N&tab=wi&ei=QDwqUonUK5ei4APDgIHQCA&biw=1201&bih=882&sei=QjwqUo2XEKXD4APJuYDICQ)
+ | - [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
 - Space Odyssey 2001
-- The Shining
-- Little Children
+- [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE)
+- [Little Children](https://www.youtube.com/watch?v=IiJLJd7cH1c)
 
 ### Analyze Something
 
