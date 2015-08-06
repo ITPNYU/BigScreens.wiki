@@ -9,7 +9,7 @@
 - [Richard Avedon](http://3.bp.blogspot.com/-gOJ_Hj4q4lA/UAWasNPvJ6I/AAAAAAAAAwI/Lz5pDjctWGM/s1600/DSC_0794.jpg)
 - [Gulliver's Travels](http://movienews.ro/wp-content/uploads/2010/12/gulliver5.jpg)
 - [Alice in Wonderland](http://www.united-academics.org/magazine/wp-content/uploads/2012/05/aliceinwonderland.jpg)
-- [M1X3D 51GN4L5](https://vimeo.com/74660385) | [Flowering](https://vimeo.com/3004704)
+- Projects: [M1X3D 51GN4L5](https://vimeo.com/74660385) | [Flowering](https://vimeo.com/3004704)
 
 ### Flow and Line of Sight
 - Where is your eye directed? How is it directed?
@@ -24,7 +24,7 @@
 - Granite, marble, wood, chrome
 - Computer Graphics, Inks, Oil painting, Photorealistic
 - [Gold](https://upload.wikimedia.org/wikipedia/commons/7/7b/Cordoba,_la_Mezquita_-_C%C3%BApula_de_la_Maqsura_02.jpg)
-- [Trials & Triangulations](https://vimeo.com/123984299)
+- Projects: [Trials & Triangulations](https://vimeo.com/123984299)
 
 ### Mood
 - Color | [James Turell](http://jamesturrell.com/wp-content/uploads/2013/04/fh_bridgetsbardo-1400x1000.jpg)
@@ -33,10 +33,7 @@
 ### Place and Terrain
 - [Richard Serra](https://www.google.com/search?q=Richard+Serra&espv=2&biw=1323&bih=921&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMI_9mwqM2VxwIVB3UeCh0yfgr6#tbm=isch&tbs=rimg%3ACUcKoYkQM4OXIji4dUC3b3kEnjJozuvs0pd9AT4nWEfHM2CeFyLvTt9qzJJBC3d5KvF5mIMwIQWBylP3oGYOC8EmyioSCbh1QLdveQSeEWo-52y0NCfXKhIJMmjO6-zSl30RWAnImqaGAC8qEgkBPidYR8czYBFOVd0IwT6bSSoSCZ4XIu9O32rMEQOJNiaMw-PHKhIJkkELd3kq8XkRqC77X504Rs4qEgmYgzAhBYHKUxFqPudstDQn1yoSCfegZg4LwSbKEQLlfYk9KWm3&q=Richard%20Serra)
 - [Maya Lin](https://www.sartle.com/sites/default/files/images/artwork/1000254.jpg)
-- Stopover on A Quiet Street: [Middle](https://vimeo.com/36255896) | [Right](https://vimeo.com/36259996)
-- [Pool](https://vimeo.com/40180129)
-- [Attack Zone!](https://vimeo.com/105267524)
-- [Cub3](https://vimeo.com/82401176)
+- Projects: Stopover on A Quiet Street: [Middle](https://vimeo.com/36255896) | [Right](https://vimeo.com/36259996 | [Pool](https://vimeo.com/40180129) | [Attack Zone!](https://vimeo.com/105267524) | [Cub3](https://vimeo.com/82401176)
 
 ### Characters and Objects
 - What's in the foreground versus background?
