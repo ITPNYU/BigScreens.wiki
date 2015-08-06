@@ -4,6 +4,9 @@
 - Distance and Depth | [Louis Kahn: Salk Institute](http://www.amykathryn.com/blog/wp-content/uploads/2012/10/tumblr_lj516xA7JP1qz8vmxo1_1280.jpg)
 
 ###Scale
+- [Gulliver's Travels](http://movienews.ro/wp-content/uploads/2010/12/gulliver5.jpg)
+- [Alice in Wonderland](http://www.united-academics.org/magazine/wp-content/uploads/2012/05/aliceinwonderland.jpg)
+- [M1X3D 51GN4L5](https://vimeo.com/74660385) | [Flowering](https://vimeo.com/3004704)
 
 ### Flow and Line of Sight
 - [The Met: Madame Butterfly](http://www.tutti-magazine.fr/upload/record/img/Madama_Butterfly_Met_Opening.jpg)
@@ -18,13 +21,17 @@
 - Granite, marble, wood, chrome
 - Computer Graphics, Inks, Oil painting, Photorealistic
 - [Gold](https://upload.wikimedia.org/wikipedia/commons/7/7b/Cordoba,_la_Mezquita_-_C%C3%BApula_de_la_Maqsura_02.jpg)
+- [Trials & Triangulations](https://vimeo.com/123984299)
 
 ### Mood
 - Color | [James Turell](http://jamesturrell.com/wp-content/uploads/2013/04/fh_bridgetsbardo-1400x1000.jpg)
 - Lighting (Chiaroscuro) | [Rembrandt](http://uploads5.wikiart.org/images/rembrandt/self-portrait-in-a-gorget.jpg)
 
 ### Place and Terrain
+- Stopover on A Quiet Street: [Middle](https://vimeo.com/36255896) | [Right](https://vimeo.com/36259996)
+- [Pool](https://vimeo.com/40180129)
+- [Attack Zone!](https://vimeo.com/105267524)
+- [Cub3](https://vimeo.com/82401176)
 
-### Actors and Characters
-
-### Foreground versus Background
+### Characters and Objects
+- What's in the foreground versus background?
