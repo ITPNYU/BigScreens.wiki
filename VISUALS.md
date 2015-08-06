@@ -14,8 +14,7 @@
 - Where is your eye directed? How is it directed?
 - [The Met: Madame Butterfly](http://www.tutti-magazine.fr/upload/record/img/Madama_Butterfly_Met_Opening.jpg)
 - [Louis Kahn: Salk Institute](http://blog.makedesignedobjects.com/wp-content/uploads/2010/09/salk2-500x422.jpg)
-- [Louis Kahn: Bangladesh Capital](https://s-media-cache-ak0.pinimg.com/736x/de/d3/88/ded3888862c1f00663f501951599fb4d.jpg)
-- [Louis Kahn: Bangladesh Capital](https://dipfifth.files.wordpress.com/2012/09/photograp_380.jpeg)
+- Louis Kahn: Bangladesh Capital | [1](https://s-media-cache-ak0.pinimg.com/736x/de/d3/88/ded3888862c1f00663f501951599fb4d.jpg | [2](https://dipfifth.files.wordpress.com/2012/09/photograp_380.jpeg)
 - [Versaille: Hall of Mirrors](http://versailles3d.commondatastorage.googleapis.com/au-cours-des-siecles/illustration/fullscreen/2005-2007.jpg)
 - [Frank Lloyd Wright: Guggenheim](http://media.nbcnewyork.com/images/1200*803/GuggenheimInterior.jpg)
 
@@ -31,6 +30,8 @@
 - Lighting (Chiaroscuro) | [Rembrandt](http://uploads5.wikiart.org/images/rembrandt/self-portrait-in-a-gorget.jpg)
 
 ### Place and Terrain
+- [Richard Serra](https://www.google.com/search?q=Richard+Serra&espv=2&biw=1323&bih=921&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMI_9mwqM2VxwIVB3UeCh0yfgr6#tbm=isch&tbs=rimg%3ACUcKoYkQM4OXIji4dUC3b3kEnjJozuvs0pd9AT4nWEfHM2CeFyLvTt9qzJJBC3d5KvF5mIMwIQWBylP3oGYOC8EmyioSCbh1QLdveQSeEWo-52y0NCfXKhIJMmjO6-zSl30RWAnImqaGAC8qEgkBPidYR8czYBFOVd0IwT6bSSoSCZ4XIu9O32rMEQOJNiaMw-PHKhIJkkELd3kq8XkRqC77X504Rs4qEgmYgzAhBYHKUxFqPudstDQn1yoSCfegZg4LwSbKEQLlfYk9KWm3&q=Richard%20Serra)
+- [Maya Lin](https://www.sartle.com/sites/default/files/images/artwork/1000254.jpg)
 - Stopover on A Quiet Street: [Middle](https://vimeo.com/36255896) | [Right](https://vimeo.com/36259996)
 - [Pool](https://vimeo.com/40180129)
 - [Attack Zone!](https://vimeo.com/105267524)
