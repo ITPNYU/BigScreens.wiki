@@ -9,6 +9,7 @@
 - [M1X3D 51GN4L5](https://vimeo.com/74660385) | [Flowering](https://vimeo.com/3004704)
 
 ### Flow and Line of Sight
+- Where is your eye directed? How is it directed?
 - [The Met: Madame Butterfly](http://www.tutti-magazine.fr/upload/record/img/Madama_Butterfly_Met_Opening.jpg)
 - [Louis Kahn: Salk Institute](http://blog.makedesignedobjects.com/wp-content/uploads/2010/09/salk2-500x422.jpg)
 - [Louis Kahn: Bangladesh Capital](https://s-media-cache-ak0.pinimg.com/736x/de/d3/88/ded3888862c1f00663f501951599fb4d.jpg)
