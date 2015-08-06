@@ -124,14 +124,13 @@ With high-res: You can think about textures
 - How do you interact with 500 people at once?
 - Bringing people through an experience that lasts 3 minutes.
 
-### Analysis Exercise
+### [Jo Ha Kyu](https://en.wikipedia.org/wiki/Jo-ha-ky%C5%AB) and The Storygrapher
 - Chris Walken
 - Space Odyssey 2001
 - The Shining
+- Little Children
 
-### [Jo Ha Kyu](https://en.wikipedia.org/wiki/Jo-ha-ky%C5%AB) and Storygrapher
-
-### Analyze something
+### Analyze Something
 
 ### Pick your storyboard topic for next week
 - Question
