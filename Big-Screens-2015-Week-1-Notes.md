@@ -123,3 +123,17 @@ With high-res: You can think about textures
 ### Big Screens is a party! you conduct.
 - How do you interact with 500 people at once?
 - Bringing people through an experience that lasts 3 minutes.
+
+### Analysis Exercise
+- Chris Walken
+- Space Odyssey 2001
+- The Shining
+
+### [Jo Ha Kyu](https://en.wikipedia.org/wiki/Jo-ha-ky%C5%AB) and Storygrapher
+
+### Analyze something
+
+### Pick your storyboard topic for next week
+- Question
+- Anchor
+- Structure
