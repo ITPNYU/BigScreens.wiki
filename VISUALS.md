@@ -4,6 +4,7 @@
 - Distance and Depth | [Louis Kahn: Salk Institute](http://www.amykathryn.com/blog/wp-content/uploads/2012/10/tumblr_lj516xA7JP1qz8vmxo1_1280.jpg)
 
 ###Scale
+- [Jeff Koons: Play-doh](http://artobserved.com/artimages/2014/07/Play-doh-by-Jeff-Koons-at-The-Whitney.jpg)
 - [Roy Lichtenstein](http://www.artfinding.com/images/svv/1/664/roy_lichtenstein_roy_lichtenstein_19231997_crying_girl_1963-268-1.jpg)
 - [Richard Avedon](http://3.bp.blogspot.com/-gOJ_Hj4q4lA/UAWasNPvJ6I/AAAAAAAAAwI/Lz5pDjctWGM/s1600/DSC_0794.jpg)
 - [Gulliver's Travels](http://movienews.ro/wp-content/uploads/2010/12/gulliver5.jpg)
@@ -14,7 +15,7 @@
 - Where is your eye directed? How is it directed?
 - [The Met: Madame Butterfly](http://www.tutti-magazine.fr/upload/record/img/Madama_Butterfly_Met_Opening.jpg)
 - [Louis Kahn: Salk Institute](http://blog.makedesignedobjects.com/wp-content/uploads/2010/09/salk2-500x422.jpg)
-- Louis Kahn: Bangladesh Capital | [1](https://s-media-cache-ak0.pinimg.com/736x/de/d3/88/ded3888862c1f00663f501951599fb4d.jpg | [2](https://dipfifth.files.wordpress.com/2012/09/photograp_380.jpeg)
+- Louis Kahn: Bangladesh Capital | [1](https://s-media-cache-ak0.pinimg.com/736x/de/d3/88/ded3888862c1f00663f501951599fb4d.jpg) | [2](https://dipfifth.files.wordpress.com/2012/09/photograp_380.jpeg)
 - [Versaille: Hall of Mirrors](http://versailles3d.commondatastorage.googleapis.com/au-cours-des-siecles/illustration/fullscreen/2005-2007.jpg)
 - [Frank Lloyd Wright: Guggenheim](http://media.nbcnewyork.com/images/1200*803/GuggenheimInterior.jpg)
 
