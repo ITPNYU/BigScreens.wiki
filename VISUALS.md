@@ -1,11 +1,7 @@
-### Place and Terrain
-
 ### Perspective
 - Eagle-eye
 - Fish-eye
 - Distance and Depth | [Louis Kahn: Salk Institute](http://www.amykathryn.com/blog/wp-content/uploads/2012/10/tumblr_lj516xA7JP1qz8vmxo1_1280.jpg)
-
-### Foreground and Background
 
 ###Scale
 
@@ -18,10 +14,17 @@
 - [Frank Lloyd Wright: Guggenheim](http://media.nbcnewyork.com/images/1200*803/GuggenheimInterior.jpg)
 
 ### Texture
+- Fur, leather, skin, vomit
+- Granite, marble, wood, chrome
+- Computer Graphics, Inks, Oil painting, Photorealistic
+- [Gold](https://upload.wikimedia.org/wikipedia/commons/7/7b/Cordoba,_la_Mezquita_-_C%C3%BApula_de_la_Maqsura_02.jpg)
 
 ### Mood
-- Color
-- Lighting (Chiarascuro)
+- Color | [James Turell](http://jamesturrell.com/wp-content/uploads/2013/04/fh_bridgetsbardo-1400x1000.jpg)
+- Lighting (Chiaroscuro) | [Rembrandt](http://uploads5.wikiart.org/images/rembrandt/self-portrait-in-a-gorget.jpg)
+
+### Place and Terrain
 
 ### Actors and Characters
 
+### Foreground versus Background
