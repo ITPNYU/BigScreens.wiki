@@ -30,9 +30,11 @@ Prysm Screen
 
 *****
 
-# What is Big Screens?
-Big Screens is pushing the boundaries of the space-time continuum!
-[Compendium of Past Projects](http://itp.nyu.edu/varwiki/BigScreens/TheOthers)
+# What is the Big Screens class about?
+1. Creating a site-specific piece for the video wall at IAC.
+1. A way of working.
+
+[Past Projects](http://itp.nyu.edu/varwiki/BigScreens/TheOthers)
 
 ****
 The Residents!
