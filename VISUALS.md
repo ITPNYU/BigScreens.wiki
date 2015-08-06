@@ -29,11 +29,12 @@
 ### Mood
 - Color | [James Turell](http://jamesturrell.com/wp-content/uploads/2013/04/fh_bridgetsbardo-1400x1000.jpg)
 - Lighting (Chiaroscuro) | [Rembrandt](http://uploads5.wikiart.org/images/rembrandt/self-portrait-in-a-gorget.jpg)
+- Projects: [Stopover on A Quiet Street] (https://vimeo.com/36255896)
 
 ### Place and Terrain
 - [Richard Serra](https://www.google.com/search?q=Richard+Serra&espv=2&biw=1323&bih=921&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMI_9mwqM2VxwIVB3UeCh0yfgr6#tbm=isch&tbs=rimg%3ACUcKoYkQM4OXIji4dUC3b3kEnjJozuvs0pd9AT4nWEfHM2CeFyLvTt9qzJJBC3d5KvF5mIMwIQWBylP3oGYOC8EmyioSCbh1QLdveQSeEWo-52y0NCfXKhIJMmjO6-zSl30RWAnImqaGAC8qEgkBPidYR8czYBFOVd0IwT6bSSoSCZ4XIu9O32rMEQOJNiaMw-PHKhIJkkELd3kq8XkRqC77X504Rs4qEgmYgzAhBYHKUxFqPudstDQn1yoSCfegZg4LwSbKEQLlfYk9KWm3&q=Richard%20Serra)
 - [Maya Lin](https://www.sartle.com/sites/default/files/images/artwork/1000254.jpg)
-- Projects: Stopover on A Quiet Street: [Middle](https://vimeo.com/36255896) | [Right](https://vimeo.com/36259996 | [Pool](https://vimeo.com/40180129) | [Attack Zone!](https://vimeo.com/105267524) | [Cub3](https://vimeo.com/82401176)
+- Projects: [Stopover on A Quiet Street] (https://vimeo.com/36255896) | [Pool](https://vimeo.com/40180129) | [Attack Zone!](https://vimeo.com/105267524) | [Cub3](https://vimeo.com/82401176)
 
 ### Characters and Objects
 - What's in the foreground versus background?
