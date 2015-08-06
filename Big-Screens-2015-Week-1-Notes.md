@@ -24,38 +24,20 @@ Prysm Screen
 *****
 ### What's in this git repo?
 - Floorplan and to-scale layout of the screen
-- AfterEffects templates
-- Basic examples for OF Video players
-- Basic examples for Web Sockets - JS
-- Basic examples for Processing with MPE
-- [Look here for Cinder MPE](https://github.com/wdlindmeier/Most-Pixels-Ever-Cinder)
+- AfterEffects and Final Cut Pro templates for video
+- Cinder Video Player
+- Basic examples for Processing, OF and Cinder
 
 *****
-### Brief Technical Overview
-2 models:
-- Central server or peer-to-peer
-- 3 machines, same app on each
-- Settings file tells each app dimensions its drawing which portion of the 11520 screen to draw so you can reconfigure for any size screen!
-- Single server that says GO, GO, GO to keep the 3 computers in sync
-- Asynchronous app that's not in lock-step
-   - Getting data from the web
-   - Getting user inputs through your laptop or sensors via arduino, etc
 
-### Technologies
-- ProcessingMPE + Processing
-- CinderMPE + Cinder
-- NodeJSMPE + Browsers + HTML5
-- Master and Client and Osc messages - Processing and OpenFrameworks
-- After Effects --> OF or Watchout (takes time!!!)
-
-# What is Big Screens Anyway?
+# What is Big Screens?
 Big Screens is pushing the boundaries of the space-time continuum!
 [Compendium of Past Projects](http://itp.nyu.edu/varwiki/BigScreens/TheOthers)
 
 ****
 The Residents!
-* [Sam and Maria Paula: Annica](https://vimeo.com/84872077)
-* [Ryan and Bill: Attack Zone](https://www.youtube.com/watch?v=jHctdikWrlM)
+* [Eozin, Julia, Moon: Pong](https://vimeo.com/121000684)
+* [Alon, Rosalie: Skin Deep](https://vimeo.com/117559663)
 
 *****
 
