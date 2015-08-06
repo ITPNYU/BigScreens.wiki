@@ -4,6 +4,8 @@
 - Distance and Depth | [Louis Kahn: Salk Institute](http://www.amykathryn.com/blog/wp-content/uploads/2012/10/tumblr_lj516xA7JP1qz8vmxo1_1280.jpg)
 
 ###Scale
+- [Roy Lichtenstein](http://www.artfinding.com/images/svv/1/664/roy_lichtenstein_roy_lichtenstein_19231997_crying_girl_1963-268-1.jpg)
+- [Richard Avedon](http://3.bp.blogspot.com/-gOJ_Hj4q4lA/UAWasNPvJ6I/AAAAAAAAAwI/Lz5pDjctWGM/s1600/DSC_0794.jpg)
 - [Gulliver's Travels](http://movienews.ro/wp-content/uploads/2010/12/gulliver5.jpg)
 - [Alice in Wonderland](http://www.united-academics.org/magazine/wp-content/uploads/2012/05/aliceinwonderland.jpg)
 - [M1X3D 51GN4L5](https://vimeo.com/74660385) | [Flowering](https://vimeo.com/3004704)
