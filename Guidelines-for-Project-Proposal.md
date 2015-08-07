@@ -5,12 +5,18 @@
 - Game? Performance? Music Video? Ambient Landscape? First-Person Diary?
 
 ### What is it about? How will it be expressed?
-- Question
-- Anchor
-- Structure
+- Question: What is it about (conceptually)?
+- Anchor: What will express what it's about (concretely)?
+- Structure: How will it be expressed?
 
 ### What are your influences?
-- Music, Film, Painting, Architecture, Poetry, Plays, Novels
+- Music, Painting, Architecture, Film, Poetry, Plays, Novels
+- Music: Tempo, Counterpoint, Syncopation, Styles: Baroque, New Age, 
+- Painting: Perspective, Light and Shadow, Schools: Rococo, Impressionism, Cubism, Abstract Expressionism
+- Architecture: Mass, Materials, Flow, Rhythm
+- Poetry: Meter, Rhyme, Anagrams, Form: Sonnets, Haikus
+- Plays: Monologues, Narrator, Trois Unites
+- Novels: Character growth an development, internal dialogue
 
 ### Rough Storyboard
 - Give us a sketch of the beginning, middle end.
