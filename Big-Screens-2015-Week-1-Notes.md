@@ -115,8 +115,30 @@ The Residents!
 - Taking the elevator up to your floor
 
 ***
+# Timing, Pacing and Composing Narrative Arc
 
-### [Jo Ha Kyu](https://en.wikipedia.org/wiki/Jo-ha-ky%C5%AB) and The Storygrapher
+### [Sonata Form](https://en.wikipedia.org/wiki/Sonata_form) | [Jo Ha Kyu](https://en.wikipedia.org/wiki/Jo-ha-ky%C5%AB) and The Storygrapher
+
+* Questions
+** What stood out? What are the landmark moments?
+** What repeats?
+** What feels slow?
+** What feels fast?
+** Where are the "pregnant pauses", "moments of suspense"?
+** How long is the beginning, middle, end?
+
+* Sonata Form
+** (Introduction)
+** Exposition
+** Development
+** Recapitulation
+** (Coda)
+
+* Jo Ha Kyu
+** Jo: Introduction | Resistance | Hop
+** Ha: Exposition | Rupture | Skip
+** Kyu: Denouement | Acceleration | Jump
+
 * [Graphs](https://www.google.com/search?q=Narrative+Arc&um=1&ie=UTF-8&hl=en&tbm=isch&source=og&sa=N&tab=wi&ei=QDwqUonUK5ei4APDgIHQCA&biw=1201&bih=882&sei=QjwqUo2XEKXD4APJuYDICQ)
  | - [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
 - Space Odyssey 2001
