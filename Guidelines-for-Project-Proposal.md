@@ -26,7 +26,11 @@
 
 ### Is it interactive?
 - How will the audience know how to interact? 
+- Who will be the performers? How much rehearsal is required?
 
 ### What technologies are you exploring?
 - Plans for testing and proof of concept.
 - What are your success criteria for choosing the right technologies?
+
+### Open issues?
+- What questions do you have?
