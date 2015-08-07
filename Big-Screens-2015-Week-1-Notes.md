@@ -140,7 +140,7 @@ The Residents!
    * Kyu: Denouement | Acceleration | Jump
 
 * [Graphs](https://www.google.com/search?q=Narrative+Arc&um=1&ie=UTF-8&hl=en&tbm=isch&source=og&sa=N&tab=wi&ei=QDwqUonUK5ei4APDgIHQCA&biw=1201&bih=882&sei=QjwqUo2XEKXD4APJuYDICQ)
- | - [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
+* [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
 * Space Odyssey 2001
 * [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE)
 * [Little Children](https://www.youtube.com/watch?v=IiJLJd7cH1c)
