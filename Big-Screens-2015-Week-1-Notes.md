@@ -43,7 +43,7 @@ The Residents!
 
 *****
 
-### Big Screens Takes Up Space and Creates Space
+### Big Screens Creates Space
 * Monet's Water Lilies in The Orangerie 
 * Mark Rothko, Barnett Newman, Sol Lewitt, James Turrell, Olafur Eliasson, Richard Serra
 * Projects: [The Pool@2:50](https://vimeo.com/40616469) | [Conditions@1:00](https://vimeo.com/34868514)
@@ -56,17 +56,16 @@ The Residents!
 * [Richard Avedon](http://3.bp.blogspot.com/-gOJ_Hj4q4lA/UAWasNPvJ6I/AAAAAAAAAwI/Lz5pDjctWGM/s1600/DSC_0794.jpg)
 * Projects: [M1X3D 51GN4L5](https://vimeo.com/74660385) | [Flowering](https://vimeo.com/3004704)
 
-With high-res: You can think about textures
+### Big Screens Magnifies Textures
 * Fur, leather, skin, vomit
-* Granite, marble, wood, chrome
+* Granite, marble, wood, chrome, gold
 * Computer Graphics, Inks, Oil painting, Photorealistic
 * Projects: [Inkscapes](https://vimeo.com/63057579)
 
 ### Big Screens Magnifies Time
 * Bill Viola: [The Greeting](https://www.youtube.com/watch?v=Dg0IyGUVXaQ&list=PLWVIGsyLCc9UFP-UP5biC6BOilF0VLzd8) | [Emergence](https://www.youtube.com/watch?v=RTPf6mHKYD0)
-* [Hyperlapse](http://www.theatlantic.com/technology/archive/2014/08/you-know-what-instagram-did-for-photography-this-app-could-do-the-same-for-video/379402/) (iOS) - Tilt/Shift Photography for Time
 
-### Time-Space Continuum
+### Big Screens = Time-Space Continuum
 * An opportunity to play with time expressed through space: Parthenon Frieze of The 12 Labors of Hercules | [Rauschenberg](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png) | [Breathe Life In](https://vimeo.com/37045155)
 
 ### Interaction & Audience Participation
@@ -76,7 +75,7 @@ With high-res: You can think about textures
 * Group graffiti? Magnetic poetry? Improv sketch? Giant Chuck Close portrait?
 * What about the element of time-delay? Coordinated wave? [Avner The Eccentric](https://www.youtube.com/watch?v=hEuUPLEqfbw)
 
-### What gives you entry into a space?
+### What real-world spaces does IAC's video wall evoke?
 - Subway
 - Tunnels
 - Corridor
@@ -85,7 +84,7 @@ With high-res: You can think about textures
 - Shoreline
 - Desert
 - Arcade
-- Hall of mirrors
+- Hallway
 - Mountain range
 - River
 - Road
@@ -98,7 +97,7 @@ With high-res: You can think about textures
 - Procession: Noah's ark?
 - Canyon, Fjord
 
-### Big Screens happens over time, specifically about 3 minutes of time.
+### What lasts ~3 minutes?
 - Joke
 - Commercial break
 - Movie trailer
@@ -124,9 +123,14 @@ With high-res: You can think about textures
 - [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE)
 - [Little Children](https://www.youtube.com/watch?v=IiJLJd7cH1c)
 
-### Analyze Something
+### Pick Something, Analyze It
+- Video
+- Movie Trailer
+- Song
+- Poem
+- Joke
 
 ### Pick your storyboard topic for next week
-- Question
-- Anchor
-- Structure
+1. Question
+1. Anchor
+1. Structure
