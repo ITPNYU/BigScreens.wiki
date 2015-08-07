@@ -119,7 +119,7 @@ The Residents!
 
 ### [Sonata Form](https://en.wikipedia.org/wiki/Sonata_form) | [Jo Ha Kyu](https://en.wikipedia.org/wiki/Jo-ha-ky%C5%AB) and The Storygrapher
 
-* Questions
+#### Questions
    * What stood out? What are the landmark moments?
    * What repeats?
    * What feels slow?
@@ -127,23 +127,23 @@ The Residents!
    * Where are the "pregnant pauses", "moments of suspense"?
    * How long is the beginning, middle, end?
 
-* Sonata Form
+#### Sonata Form
    * (Introduction)
    * Exposition
    * Development
    * Recapitulation
    * (Coda)
 
-* Jo Ha Kyu
+#### Jo Ha Kyu
    * Jo: Introduction | Resistance | Hop
    * Ha: Exposition | Rupture | Skip
    * Kyu: Denouement | Acceleration | Jump
 
 * [Graphs](https://www.google.com/search?q=Narrative+Arc&um=1&ie=UTF-8&hl=en&tbm=isch&source=og&sa=N&tab=wi&ei=QDwqUonUK5ei4APDgIHQCA&biw=1201&bih=882&sei=QjwqUo2XEKXD4APJuYDICQ)
  | - [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
-- Space Odyssey 2001
-- [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE)
-- [Little Children](https://www.youtube.com/watch?v=IiJLJd7cH1c)
+* Space Odyssey 2001
+* [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE)
+* [Little Children](https://www.youtube.com/watch?v=IiJLJd7cH1c)
 
 ### Pick Something, Analyze It
 - Video
