@@ -127,18 +127,25 @@ The Residents!
    * Where are the "pregnant pauses", "moments of suspense"?
    * How long is the beginning, middle, end?
 
-#### Sonata Form
+#### Jo Ha Kyu
+   * Jo: Introduction | Resistance | Hop
+   * Ha: Exposition | Rupture | Skip
+   * Kyu: Denouement | Acceleration | Jump
+   * Examples: A rabbi, a lawyer and a priest walk into a bar...
+
+#### Sonata Form: ABA
    * (Introduction)
    * Exposition
    * Development
    * Recapitulation
    * (Coda)
+   * Examples: Teletubbies, Mr. Rogers
 
-#### Jo Ha Kyu
-   * Jo: Introduction | Resistance | Hop
-   * Ha: Exposition | Rupture | Skip
-   * Kyu: Denouement | Acceleration | Jump
-
+#### What other forms?
+* AB: Knock, knock jokes. Why did the chicken cross the road?
+* Haiku, Sonnet, Sestina
+* Chance operations
+* Sisyphus
 * [Graphs](https://www.google.com/search?q=Narrative+Arc&um=1&ie=UTF-8&hl=en&tbm=isch&source=og&sa=N&tab=wi&ei=QDwqUonUK5ei4APDgIHQCA&biw=1201&bih=882&sei=QjwqUo2XEKXD4APJuYDICQ)
 * [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
 * [Space Odyssey 2001](https://www.youtube.com/watch?v=e-QFj59PON4)
