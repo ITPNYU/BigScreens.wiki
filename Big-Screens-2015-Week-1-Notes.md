@@ -77,7 +77,7 @@ The Residents! and Devin
 ***
 ## Big Screens is 3 minutes long.
 
-## Questions for Analysis of [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
+## Questions for Analysis
    * What stood out? What are the landmark moments?
    * What repeats? What feels groovy?
    * What feels slow? Or slowing down?
@@ -87,5 +87,5 @@ The Residents! and Devin
    * What is the narrative graph?
 
 #### Links to Videos
-* [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
+* [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI) | [Analysis](https://docs.google.com/spreadsheets/d/1962Blhz4DFFgRhBnF6-shHaEK6Zeb1YWPUtEOC-0fxk/edit?usp=sharing)
 * [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE)
