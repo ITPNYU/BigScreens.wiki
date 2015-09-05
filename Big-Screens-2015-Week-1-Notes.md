@@ -30,16 +30,13 @@ Prysm Screen
 
 *****
 
-# What is the Big Screens class about?
-1. Creating a site-specific piece for the video wall at IAC.
-1. A way of working.
-
 [Past Projects](http://itp.nyu.edu/varwiki/BigScreens/TheOthers)
 
 ****
-The Residents!
+The Residents! and Devin
 * [Eozin, Julia, Moon: Pong](https://vimeo.com/121000684)
 * [Alon, Rosalie: Skin Deep](https://vimeo.com/117559663)
+* [Devin, Justin: Trials & Triangulations](https://vimeo.com/123984299)
 
 *****
 
@@ -77,91 +74,18 @@ The Residents!
 * Group graffiti? Magnetic poetry? Improv sketch? Giant Chuck Close portrait?
 * What about the element of time-delay? Coordinated wave? [Avner The Eccentric](https://www.youtube.com/watch?v=hEuUPLEqfbw)
 
-### What real-world spaces does IAC's video wall evoke?
-- Subway
-- Tunnels
-- Corridor
-- Skyline
-- Horizon
-- Shoreline
-- Desert
-- Arcade
-- Hallway
-- Mountain range
-- River
-- Road
-- Ship
-- Train
-- Plane
-- Moving walkway in the airport or mall
-- Assembly line
-- Mail slot
-- Procession: Noah's ark?
-- Canyon, Fjord
-
-### What lasts ~3 minutes?
-- Joke
-- Commercial break
-- Movie trailer
-- Pop song
-- Sunrise/Sunset (~2 minutes)
-- Flash flood. Flash rain.
-- Fire
-- A trip to the bathroom
-- Bumping into someone on the street
-- Giving confession
-- Making coffee
-- Boiling 2 cups of water
-- Boiling an egg
-- Waiting at a red light.
-- Taking the elevator up to your floor
-
 ***
-# Timing, Pacing and Composing Narrative Arc
+## Big Screens is 3 minutes long.
 
-### [Sonata Form](https://en.wikipedia.org/wiki/Sonata_form) | [Jo Ha Kyu](https://en.wikipedia.org/wiki/Jo-ha-ky%C5%AB) and The Storygrapher
-
-#### Questions
+## Questions for Analysis of [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
    * What stood out? What are the landmark moments?
    * What repeats? What feels groovy?
    * What feels slow? Or slowing down?
    * What feels fast? Or speeding up?
    * Where are the "pregnant pauses", "moments of suspense"?
-   * How many sections are there?
-   * How long is the beginning, middle, end?
+   * How many sections are there? Where do they begin/end? How long are they?
    * What is the narrative graph?
-   * What is the structure?
 
-#### Jo Ha Kyu
-   * Jo: Introduction | Resistance | Hop
-   * Ha: Exposition | Rupture | Skip
-   * Kyu: Denouement | Acceleration | Jump
-   * Examples: A rabbi, a lawyer and a priest walk into a bar...
-
-#### Sonata Form: ABA
-   * (Introduction)
-   * Exposition
-   * Development
-   * Recapitulation
-   * (Coda)
-   * Examples: Teletubbies, Mr. Rogers
-
-#### What other forms?
-* AB: Knock, knock jokes. Why did the chicken cross the road?
-* Haiku, Sonnet, Sestina
-* Chance operations
-* Sisyphus
-* [Graphs](https://www.google.com/search?q=Narrative+Arc&um=1&ie=UTF-8&hl=en&tbm=isch&source=og&sa=N&tab=wi&ei=QDwqUonUK5ei4APDgIHQCA&biw=1201&bih=882&sei=QjwqUo2XEKXD4APJuYDICQ)
+#### Links to Videos
 * [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
-* [Space Odyssey 2001](https://www.youtube.com/watch?v=e-QFj59PON4)
 * [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE)
-* [Little Children](https://www.youtube.com/watch?v=IiJLJd7cH1c)
-
-### Pick Something, Analyze It
-- e.g. Video, Movie Trailer, Song, Poem, Joke
-- Answer the questions from above.
-
-### Pick your storyboard topic for next week
-1. Question or Concept: What is your line of inquiry?
-1. Anchor or Subject: What is your source material?
-1. Structure: What is your form?
