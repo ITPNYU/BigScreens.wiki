@@ -87,5 +87,5 @@ The Residents! and Devin
    * What is the narrative graph?
 
 #### Links to Videos
-* [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI) | [Analysis](https://docs.google.com/spreadsheets/d/1962Blhz4DFFgRhBnF6-shHaEK6Zeb1YWPUtEOC-0fxk/edit?usp=sharing)
+* [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI) | [Time-code Analysis](https://docs.google.com/spreadsheets/d/1962Blhz4DFFgRhBnF6-shHaEK6Zeb1YWPUtEOC-0fxk/edit?usp=sharing) | [Graph](https://drive.google.com/file/d/0B_lnhZP0dCt8SFNWTDNvU0YxZ28/view?usp=sharing)
 * [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE)
