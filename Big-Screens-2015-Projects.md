@@ -1,5 +1,5 @@
 # Project Blogs
-   * [Team Name](linktomyblog)
+   * [Team Name + Link](linktomyblog)
 
 
 ***
