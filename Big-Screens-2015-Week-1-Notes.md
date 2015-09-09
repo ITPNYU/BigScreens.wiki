@@ -41,12 +41,12 @@ The Residents! and Devin
 *****
 
 ### Big Screens Creates Space
-* Monet's Water Lilies in The Orangerie 
-* Mark Rothko, Barnett Newman, Sol Lewitt, James Turrell, Olafur Eliasson, Richard Serra
+* Monet's Water Lilies in [The Orangerie](https://www.google.com/search?q=monet%27s+water+lilies&espv=2&biw=1423&bih=1035&site=webhp&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMIkraV0PfqxwIVhhc-Ch2H1wrz#tbm=isch&q=monet%27s+water+lilies+l%27orangerie) 
+* Mark Rothko, Barnett Newman, Sol Lewitt, [James Turrell](https://www.google.com/search?q=james+turrell&espv=2&biw=1423&bih=1035&site=webhp&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMIz8XPj_jqxwIVhh0-Ch1PpwPz#tbm=isch&q=james+turrell+guggenheim), [Olafur Eliasson](https://www.google.com/search?q=olafur+eliasson&espv=2&biw=1423&bih=1035&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMI_6vh7ffqxwIVCXM-Ch3x7g7z#tbm=isch&q=olafur+eliasson+the+weather+project), [Richard Serra](https://www.google.com/search?q=richard+serra&espv=2&biw=1423&bih=1035&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMIq8Gb4ffqxwIVCTs-Ch3bCAXy#tbm=isch&q=richard+serra+dia+beacon)
 * The Chicago Bean [Replica@2:50](https://vimeo.com/19007123) | [Caves of Wonder](https://vimeo.com/2542747)
 * [Ground Zero Memorial](https://www.zealnyc.com/wp-content/uploads/2014/06/9_11-memorial.jpg)
 * [Vietnam Memorial](https://landarqbox.files.wordpress.com/2013/04/vietnam-memorial.jpg) versus Washington Monument
-* Projects: [Giant Disco Ball @2:35](https://vimeo.com/82401176) | [The Pool@2:50](https://vimeo.com/40616469) | [Conditions@1:00](https://vimeo.com/34868514)
+* Projects: [Giant Disco Ball @2:35](https://vimeo.com/82401176) | [The Pool@2:50](https://vimeo.com/40180129) | [Conditions@1:00](https://vimeo.com/34868514)
 
 ### Big Screens Magnifies Subjects and Objects
 * [Mount Rushmore](https://upload.wikimedia.org/wikipedia/commons/f/f3/Dean_Franklin_-_06.04.03_Mount_Rushmore_Monument_(by-sa)-3_new.jpg)
