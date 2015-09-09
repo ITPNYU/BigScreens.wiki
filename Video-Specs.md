@@ -1,5 +1,5 @@
-## Rendering for OF
-* Download the [AfterEffects templates](https://www.dropbox.com/sh/z3gwp252bfqa2ak/AAD_UTx9gcaXOu7A4RQTOxwDa?dl=0)
+## Rendering for Cinder Video Player
+* New templates for AfterEffects, Final Cut Pro and Premier coming soon!
 * Resolution **11520x1080** pixels (remember only the top **973** pixels will be visible)
 * We think exporting with **PHOTO-JPG codec** works best.
 * However, playback can be choppy therefore, try 1/2 or 2/3rds resolution.
