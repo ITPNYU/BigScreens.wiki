@@ -1,5 +1,5 @@
 # Project Blogs
-   * [Team Name + Link](linktomyblog)
+   * [Joanna&Cici + http://lovecicijoannastuff.tumblr.com/](linktomyblog)
 
 
 ***
