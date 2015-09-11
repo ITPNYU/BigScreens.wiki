@@ -12,8 +12,8 @@ Prysm Screen
 
 *****
 ### Stages of the Project & Schedule
-- First 4 weeks: Brainstorming time! Weeks 3 and 4 @IAC.
-- Week 5: Technical workshops.
+- First 5 weeks: Brainstorming time! Weeks 3 and 5 @IAC.
+- Week 4: Technical workshops.
 - Week 6 : Hello Fullcreen! &  Project Proposals
 - Weeks 7 and 8: 2 opportunities at IAC before mid-terms
 - Weeks 9 and 10 are Mid-term Critique: Draft of your project.
@@ -46,7 +46,7 @@ The Residents! and Devin
 * The Chicago Bean [Replica@2:50](https://vimeo.com/19007123) | [Caves of Wonder](https://vimeo.com/2542747)
 * [Ground Zero Memorial](https://www.zealnyc.com/wp-content/uploads/2014/06/9_11-memorial.jpg)
 * [Vietnam Memorial](https://landarqbox.files.wordpress.com/2013/04/vietnam-memorial.jpg) versus Washington Monument
-* Projects: [Giant Disco Ball @2:35](https://vimeo.com/82401176) | [The Pool@2:50](https://vimeo.com/40180129) | [Conditions@1:00](https://vimeo.com/34868514)
+* Projects: [Hole in the Screen](http://hanbyul-here.tumblr.com/tagged/bigscreen) | [Giant Disco Ball @2:35](https://vimeo.com/82401176) | [The Pool@2:50](https://vimeo.com/40180129) | [Conditions@1:00](https://vimeo.com/34868514)
 
 ### Big Screens Magnifies Subjects and Objects
 * [Mount Rushmore](https://upload.wikimedia.org/wikipedia/commons/f/f3/Dean_Franklin_-_06.04.03_Mount_Rushmore_Monument_(by-sa)-3_new.jpg)
