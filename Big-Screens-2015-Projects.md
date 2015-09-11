@@ -6,6 +6,6 @@
    * Craig + Zhen
    * David + Yurika
    * Edson + Namira
-   * Sergio
+   * [Sergio] (http://itp.smorad.com/category/big-screens/)
 
 ***
