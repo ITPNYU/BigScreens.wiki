@@ -5,7 +5,7 @@
    * [Boram +  Changyeon + Minju] (http://bigscreens2015.tumblr.com/)
    * [Craig + Zhen](http://craig-pickard-ihd2.squarespace.com/itp-blog?category=Big+Screens)
    * [David + Yurika] (http://biiiigscreeen.tumblr.com/)
-   * Edson + Namira
+   * [Edson + Namira] (http://magicour.tumblr.com/)
    * [Sergio] (http://itp.smorad.com/category/big-screens/)
 
 ***
