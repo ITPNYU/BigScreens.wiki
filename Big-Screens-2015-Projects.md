@@ -1,6 +1,6 @@
 # Project Blogs
    * [Joanna&Cici](http://lovecicijoannastuff.tumblr.com/)
-   * [AV + Nick] (https://www.tumblr.com/blog/avnick)
+   * [AV + Nick] (http://avnick.tumblr.com/)
    * [Ava] (http://www.imavahuang.com/?cat=34)
    * Boram +  Changyeon + Minju
    * Craig + Zhen
