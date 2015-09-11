@@ -4,7 +4,7 @@
    * [Ava] (http://www.imavahuang.com/?cat=34)
    * Boram +  Changyeon + Minju
    * Craig + Zhen
-   * David + Yurika
+   * [David + Yurika] (http://biiiigscreeen.tumblr.com/)
    * Edson + Namira
    * [Sergio] (http://itp.smorad.com/category/big-screens/)
 
