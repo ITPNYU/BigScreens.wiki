@@ -1,4 +1,5 @@
 [Little Children Trailer](https://www.youtube.com/watch?v=IiJLJd7cH1c)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IiJLJd7cH1c" frameborder="0" allowfullscreen></iframe>
 
 ## 1. What is your "Line of Inquiry"?
 - Groups 1 + 2: What is it the first day of life?
