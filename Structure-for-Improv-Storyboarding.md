@@ -1,5 +1,3 @@
-[Little Children Trailer](https://www.youtube.com/watch?v=IiJLJd7cH1c)
-<iframe width="560" height="315" src="https://www.youtube.com/embed/IiJLJd7cH1c" frameborder="0" allowfullscreen></iframe>
 
 ## 1. What is your "Line of Inquiry"?
 - Groups 1 + 2: What is it the first day of life?
@@ -18,7 +16,8 @@
 - Group 4: ABC-Scramble
 
 ## 4. What is your narrative pacing structure?
-- Draw a graph
+- See [Little Children Trailer](https://www.youtube.com/watch?v=IiJLJd7cH1c)
+- Use the [StoryGrapher](https://drive.google.com/open?id=0B_lnhZP0dCt8cGVQZnRxWGJlYnc)
 
 #Instructions
 ### 1. 20 minutes to Collect Material into your Group's Google Drive folder.
