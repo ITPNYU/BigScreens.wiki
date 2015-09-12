@@ -1,0 +1,35 @@
+## 1. What is your "Line of Inquiry"?
+- Groups 1 + 2: What is it the first day of life?
+- Groups 3 + 4: What is the last day of life?
+
+## 2. What is your "Source Material"?
+
+## 3. What is your narrative content structure?
+
+## 4. What is your narrative pacing structure?
+
+#Instructions
+### 1. 20 minutes to Collect Material
+- Use a spreadsheet or text document to collect factoids.
+- Stick to images.
+- Draw stuff and take a picture of it.
+
+***
+
+Swap materials with another group.
+- Groups 1 + 2.
+- Groups 3 + 4.
+
+***
+
+### 2. 20 minutes to make aSstoryboard
+- Make a storyboard with Google Slides.
+
+***
+Swap storyboards with another group.
+- Groups 1 + 2.
+- Groups 3 + 4.
+***
+
+### 3. 15 minutes to make a 1-minute storygraph.
+- Use the [StoryGrapher](https://drive.google.com/open?id=0B_lnhZP0dCt8cGVQZnRxWGJlYnc)
