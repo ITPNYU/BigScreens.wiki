@@ -31,7 +31,7 @@ Swap folders with partner group.
 
 ***
 
-### 2. 20 minutes to make aSstoryboard
+### 2. 20 minutes to make a Storyboard
 - Make a storyboard with Google Slides.
 
 ***
