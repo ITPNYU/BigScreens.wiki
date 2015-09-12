@@ -42,5 +42,5 @@ Swap folders again with partner group.
 
 ***
 
-### 3. 15 minutes to make a 1-minute storygraph.
+### 3. 20 minutes to make a 1-minute storygraph.
 - Use the [StoryGrapher](https://drive.google.com/open?id=0B_lnhZP0dCt8cGVQZnRxWGJlYnc)
