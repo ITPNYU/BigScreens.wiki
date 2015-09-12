@@ -18,14 +18,14 @@
 - Draw a graph
 
 #Instructions
-### 1. 20 minutes to Collect Material
+### 1. 20 minutes to Collect Material into your Group's Google Drive folder.
 - Use a spreadsheet or text document to collect factoids.
 - Stick to images.
 - Draw stuff and take a picture of it.
 
 ***
 
-Swap materials with another group.
+Swap folders with partner group.
 - Groups 1 + 2.
 - Groups 3 + 4.
 
@@ -35,9 +35,11 @@ Swap materials with another group.
 - Make a storyboard with Google Slides.
 
 ***
-Swap storyboards with another group.
+
+Swap folders again with partner group.
 - Groups 1 + 2.
 - Groups 3 + 4.
+
 ***
 
 ### 3. 15 minutes to make a 1-minute storygraph.
