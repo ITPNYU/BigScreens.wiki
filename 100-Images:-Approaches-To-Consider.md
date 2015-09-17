@@ -4,6 +4,7 @@
 - Dimensions are 11520 x 1080 pixels.
 - Again, 2/3rds size and 1/2 size look fine.
 - Remember bottom 130-ish pixels are cut off.
+- [See Column Layout](http://itp.nyu.edu/varwiki/BigScreens/Columns)
 
 ### 1. Try the opposite of what you’re going for.
 - Because you never know.
