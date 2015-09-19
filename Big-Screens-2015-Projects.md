@@ -9,3 +9,21 @@
    * [Sergio] (http://itp.smorad.com/category/big-screens/)
 
 ***
+
+# Tutorials Fri Sep 25 @ITP
+### 12:30-2:00PM in Room A/B: Everyone
+   * Logging into the screens
+   * Photoshop template for images
+   * Video Player app
+   * Basic Processing/OF/Cinder examples
+
+## Sign up for the sessions that apply to you...
+
+### 2-3PM in Room A/B: After Effects
+   * Bert + Ernie
+
+### 3:20-4:30 in Room 50: Shooting Video
+   * Sam + Diane
+
+### 4:30-5:30 in Room 50: Rendering Tips and Templates
+   * Bennifer
