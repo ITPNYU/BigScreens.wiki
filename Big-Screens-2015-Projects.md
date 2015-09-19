@@ -14,8 +14,8 @@
 ### 12:30-2:00PM in Room A/B: Everyone
    * Logging into the screens
    * Photoshop template for images
-   * Video Player app
-   * Basic Processing/OF/Cinder examples
+   * Video Player App
+   * Basic Processing/OF/Cinder (for people doing real-time)
 
 ## Sign up for the sessions that apply to you...
 
