@@ -20,10 +20,10 @@
 ## Sign up for the sessions that apply to you...
 
 ### 2-3PM in Room 20: After Effects
-   * Bert + Ernie
+   * You + Your Partner
 
 ### 3:20-4:30 in Room 50: Shooting Video
-   * Sam + Diane
+   * You + Your Partner
 
 ### 4:30-5:30 in Room 50: Rendering Tips and Templates
-   * Bennifer
+   * You + Your Partner
