@@ -21,9 +21,10 @@
 
 ### 2-3PM in Room 20: After Effects
    * You + Your Partner
+   * Ava
 
 ### 3:20-4:30 in Room 50: Shooting Video
-   * You + Your Partner
+   * Ava
 
 ### 4:30-5:30 in Room 50: Rendering Tips and Templates
-   * You + Your Partner
+   * Ava
