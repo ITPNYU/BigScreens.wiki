@@ -24,11 +24,14 @@
    * Ava
    * Nick
    * Cici + Joanna
+   * BR + CY + MJ
 
 ### 3:20-4:30 in Room 50: Shooting Video
    * Ava
    * Cici + Joanna
+   * BR + CY + MJ
 
 ### 4:30-5:30 in Room 50: Rendering Tips and Templates
    * Ava
    * Cici + Joanna
+   * BR + CY + MJ
