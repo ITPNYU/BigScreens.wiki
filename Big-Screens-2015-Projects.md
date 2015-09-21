@@ -22,6 +22,7 @@
 ### 2-3PM in Room 20: After Effects
    * You + Your Partner
    * Ava
+   * Nick
 
 ### 3:20-4:30 in Room 50: Shooting Video
    * Ava
