@@ -23,9 +23,12 @@
    * You + Your Partner
    * Ava
    * Nick
+   * Cici + Joanna
 
 ### 3:20-4:30 in Room 50: Shooting Video
    * Ava
+   * Cici + Joanna
 
 ### 4:30-5:30 in Room 50: Rendering Tips and Templates
    * Ava
+   * Cici + Joanna
