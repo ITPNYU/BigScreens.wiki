@@ -30,8 +30,10 @@
    * Ava
    * Cici + Joanna
    * BR + CY + MJ
+   * David or Yurika
 
 ### 4:30-5:30 in Room 50: Rendering Tips and Templates
    * Ava
    * Cici + Joanna
    * BR + CY + MJ
+   * David + Yurika
