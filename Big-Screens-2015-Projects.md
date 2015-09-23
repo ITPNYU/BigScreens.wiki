@@ -25,7 +25,7 @@
    * Nick
    * Cici + Joanna
    * BR + CY + MJ
-   * Namira
+   * Edson
 
 ### 3:20-4:30 in Room 50: Shooting Video
    * Ava
