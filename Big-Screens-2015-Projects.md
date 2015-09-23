@@ -25,15 +25,18 @@
    * Nick
    * Cici + Joanna
    * BR + CY + MJ
+   * Namira
 
 ### 3:20-4:30 in Room 50: Shooting Video
    * Ava
    * Cici + Joanna
    * BR + CY + MJ
    * David or Yurika
+   * Edson + Namira
 
 ### 4:30-5:30 in Room 50: Rendering Tips and Templates
    * Ava
    * Cici + Joanna
    * BR + CY + MJ
    * David + Yurika
+   * Edson + Namira
