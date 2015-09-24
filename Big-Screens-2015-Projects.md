@@ -40,4 +40,4 @@
    * Cici + Joanna
    * BR + CY + MJ
    * David + Yurika
-   * Edson + Namira
+   * Namira
