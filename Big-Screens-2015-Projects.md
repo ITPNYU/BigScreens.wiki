@@ -12,7 +12,7 @@
 
 # Tutorials Fri Sep 25 @ITP
 ### 12:30-2:00PM in Room 20: Everyone
-   * Logging into the screens
+   * Logging into the screens | [Directions](http://itp.nyu.edu/varwiki/BigScreens/LoggingIntoScreens)
    * Photoshop template for images
    * Video Player App
    * Basic Processing/OF/Cinder (for people doing real-time)
