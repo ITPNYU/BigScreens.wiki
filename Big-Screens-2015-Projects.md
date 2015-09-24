@@ -14,7 +14,7 @@
 ### 12:30-2:00PM in Room 20: Everyone
    * [Big Screens Resources](https://www.dropbox.com/sh/jtz1u7xusqqgh8i/AADVtfi05gPY1uTJxscjpg6ca?dl=0)
    * Logging into the screens | [Directions](http://itp.nyu.edu/varwiki/BigScreens/LoggingIntoScreens)
-   * Photoshop template for images
+   * Photoshop template for images | Gallery app for viewing 100 images
    * Video Player App
    * Basic Processing/OF/Cinder (for people doing real-time)
 
