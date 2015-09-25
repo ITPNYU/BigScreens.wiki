@@ -1,5 +1,5 @@
 [Cinder] save frames out of your Cinder program to later compile in FCP: 
-
+```C++
     class YOURPROJECTNAME : public AppNative {
         void prepareSettings( Settings *settings );
     }
@@ -17,7 +17,7 @@
         ) ".png" ), copyWindowSurface() );
         cout << "Saved Frame: " << getElapsedFrames() << endl;
     }
-
+```
 
 [openFrameworks] save frames out of your oF program to later compile in FCP:
 
