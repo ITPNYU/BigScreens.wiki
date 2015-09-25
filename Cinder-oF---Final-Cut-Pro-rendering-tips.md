@@ -21,12 +21,13 @@
 
 [openFrameworks] save frames out of your oF program to later compile in FCP:
 
+```C++
     //this is the basis for saving images
     ofImage screenImg;
     screenImg.allocate(ofGetWidth(), ofGetHeight(), OF_IMAGE_COLOR);
     screenImg.grabScreen(0,0,ofGetWidth(),ofGetHeight());
     screenImg.saveImage("screenshot” + ofToString( ofGetFrameNum() ) + “.png");
-
+```
 [FCP] compile frames (PNGs), create compound clips and export:
 * Open FCP and go to File > New > Library; create a library (master) for Big Screens
 * A new event will automatically be created with the date; good for versioning
