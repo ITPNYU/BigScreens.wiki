@@ -1,5 +1,5 @@
 [Cinder] save frames out of your Cinder program to later compile in FCP: 
-``
+
     class YOURPROJECTNAME : public AppNative {
         void prepareSettings( Settings *settings );
     }
@@ -17,27 +17,25 @@
         ) ".png" ), copyWindowSurface() );
         cout << "Saved Frame: " << getElapsedFrames() << endl;
     }
-``
+
+
 [openFrameworks] save frames out of your oF program to later compile in FCP:
 
-``
     //this is the basis for saving images
-    ofImage screenImg;  
-    screenImg.allocate(ofGetWidth(), ofGetHeight(), OF_IMAGE_COLOR);  
-    screenImg.grabScreen(0,0,ofGetWidth(),ofGetHeight());  
+    ofImage screenImg;
+    screenImg.allocate(ofGetWidth(), ofGetHeight(), OF_IMAGE_COLOR);
+    screenImg.grabScreen(0,0,ofGetWidth(),ofGetHeight());
     screenImg.saveImage("screenshot” + ofToString( ofGetFrameNum() ) + “.png");
-``
-
 
 [FCP] compile frames (PNGs), create compound clips and export:
-Open FCP and go to File > New > Library; create a library (master) for Big Screens
-A new event will automatically be created with the date; good for versioning
-Inside the event create a new project (File > New > Project)
-Go to Final Cut Pro > Preferences; under “Still Images” set the duration to 0.01667 (1/60th of a second) for 60fps	
-Alternatively, you can import all your frames, select all, control + D (Modify > Change Duration) and include the total length of time you want that clip to be. For example, if you have one scene that you want to be 0:30, you’d render out 1,800 frames from your Cinder/oF program, add them all to the timeline together, select everything in the timeline, then change duration to 0:30 and every PNG’s duration will change accordingly.
-Add your sound to this Clip
-You shouldn’t have to do any further editing
-To export:
+* Open FCP and go to File > New > Library; create a library (master) for Big Screens
+* A new event will automatically be created with the date; good for versioning
+* Inside the event create a new project (File > New > Project)
+* Go to Final Cut Pro > Preferences; under “Still Images” set the duration to 0.01667 (1/60th of a second) for 60fps
+* Alternatively, you can import all your frames, select all, control + D (Modify > Change Duration) and include the total length of time you want that clip to be. For example, if you have one scene that you want to be 0:30, you’d render out 1,800 frames from your Cinder/oF program, add them all to the timeline together, select everything in the timeline, then change duration to 0:30 and every PNG’s duration will change accordingly.
+* Add your sound to this Clip
+* You shouldn’t have to do any further editing
+* To export:
 [Master File] File > Share (or the right-most icon above the timeline) > Master File (Cmd + E)
 In the settings:
 Format: Video and Audio
