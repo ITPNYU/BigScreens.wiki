@@ -2,7 +2,7 @@ INTRO TO PREMIERE TUTORIAL:
 
 CC 2015:
 https://www.youtube.com/watch?v=Bg8-83heFRM
-CS6
+CS6:
 https://www.youtube.com/watch?v=pRDAnYiN3EU
 
 -------
