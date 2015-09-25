@@ -39,7 +39,7 @@
 * To export:
 * [Master File] File > Share (or the right-most icon above the timeline) > Master File (Cmd + E)
 * In the settings:
-> Format: Video and Audio
+    * Format: Video and Audio
 * Video codec: Apple ProRes 422
 * Resolution: make sure it’s 11520 X 1080
 * When done: open with QuickTime or Compressor
