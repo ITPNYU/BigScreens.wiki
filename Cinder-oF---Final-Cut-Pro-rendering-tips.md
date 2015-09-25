@@ -37,21 +37,21 @@
 * Add your sound to this Clip
 * You shouldn’t have to do any further editing
 * To export:
-[Master File] File > Share (or the right-most icon above the timeline) > Master File (Cmd + E)
-In the settings:
-Format: Video and Audio
-Video codec: Apple ProRes 422
-Resolution: make sure it’s 11520 X 1080
-When done: open with QuickTime or Compressor
-Role as: Quicktime Movie
+* [Master File] File > Share (or the right-most icon above the timeline) > Master File (Cmd + E)
+* In the settings:
+> Format: Video and Audio
+* Video codec: Apple ProRes 422
+* Resolution: make sure it’s 11520 X 1080
+* When done: open with QuickTime or Compressor
+* Role as: Quicktime Movie
 
 [General Tips]
-Watchout size(14200 x 1200) / MPEPlayer(11520 x 1080) - note the size difference
-Your Cinder/oF program will need two states: testing and rendering. Organize like this:
-Testing: 
-reduce the resolution size to your screen size (so you can see everything!)
-reduce the number of particles so the program runs closer to 60FPS
-Rendering: 
+* Watchout size(14200 x 1200) / MPEPlayer(11520 x 1080) - note the size difference
+* Your Cinder/oF program will need two states: testing and rendering. Organize like this:
+* Testing: 
+* reduce the resolution size to your screen size (so you can see everything!)
+* reduce the number of particles so the program runs closer to 60FPS
+* Rendering: 
 do not reduce the resolution
 don’t worry about the FPS, if you’re rendering out of Cinder, it doesn’t matter if your frame rate is lagging, because you’ll compile in FCP later
 instead of getElapsedTime(), “getElapsedFrames()” 
