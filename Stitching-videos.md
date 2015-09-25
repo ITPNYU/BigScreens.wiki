@@ -1,0 +1,20 @@
+Softwares:
+http://www.video-stitch.com/download-360-video-stitching-software/
+
+1.1 Getting started with VideoStitch Studio
+https://www.youtube.com/watch?v=PSI5JQAJR_k
+
+Tutorial 1.6 Workflow Videostitch and PTgui
+https://www.youtube.com/watch?v=P0g_Sg0miwY
+
+Resources:
+
+CREATE 360° 4K PANORAMA VIDEO FOR YOUTUBE | VSN MOBIL V.360
+https://www.youtube.com/watch?v=S2BgbvnwoKk
+
+Shooting Stitching a Panoramic From Start to Finish ( stills):
+https://www.youtube.com/watch?v=m0xZT2P8W3w
+
+http://tv.adobe.com/watch/take-flight-into-the-adobe-creative-cloud/creating-a-panorama-from-a-video-file/
+
+http://www.lightcrafttech.com/support/doc/creating-backgrounds/stitching-multiple-4k-video-plates/
