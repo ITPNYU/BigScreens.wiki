@@ -17,6 +17,8 @@
    * Photoshop template for images | Gallery app for viewing 100 images
    * Video Player App
    * Basic Processing/OF/Cinder (for people doing real-time)
+      * Going fullscreen
+      * Scaling
 
 ## Sign up for the sessions that apply to you...
 
