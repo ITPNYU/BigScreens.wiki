@@ -20,11 +20,11 @@
 ``
 [openFrameworks] save frames out of your oF program to later compile in FCP:
 
-//this is the basis for saving images
+``//this is the basis for saving images
 ofImage screenImg;  
 screenImg.allocate(ofGetWidth(), ofGetHeight(), OF_IMAGE_COLOR);  
 screenImg.grabScreen(0,0,ofGetWidth(),ofGetHeight());  
-screenImg.saveImage("screenshot” + ofToString( ofGetFrameNum() ) + “.png");
+screenImg.saveImage("screenshot” + ofToString( ofGetFrameNum() ) + “.png");``
 
 
 [FCP] compile frames (PNGs), create compound clips and export:
