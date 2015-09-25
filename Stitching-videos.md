@@ -1,19 +1,19 @@
-1080p = 1920 * 1080 pixels.
+**1080p** = 1920 * 1080 pixels.
 
-4K = 4096 * 2160 pixels.
+**4K** = 4096 * 2160 pixels.
 
 What's 4K and what's 1080p:
 ![](http://4k.com/wp-content/uploads/2014/06/what-is-4k1.jpg)
 
 To stitch 11,520 pixels wide * 1080 pixel high video - you'll need:
 
-THREE 4K cameras
+**THREE 4K cameras**
 
 or
 
-SIX 5D cameras
+**SIX 5D cameras**
 
-Softwares:
+# Softwares:
 
 http://www.video-stitch.com/download-360-video-stitching-software/
 
@@ -25,7 +25,7 @@ Tutorial 1.6 Workflow Videostitch and PTgui
 
 https://www.youtube.com/watch?v=P0g_Sg0miwY
 
-Resources:
+# Resources:
 
 CREATE 360° 4K PANORAMA VIDEO FOR YOUTUBE | VSN MOBIL V.360
 
