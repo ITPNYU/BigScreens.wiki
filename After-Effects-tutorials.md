@@ -10,11 +10,12 @@ Do one of the following:
 
 **To install user preset:**
    * https://youtu.be/XSC4uCmuIkg?t=1m7s
-Media Encoder Photo Jpeg User preset link:
+   * Media Encoder Photo Jpeg User preset link:
 
 
 ####2. Choose File > Export > Add to Adobe Media Encoder Queue. 
-Press Command+Option+M (Mac OS) or Ctrl+Alt+M (Windows).
+   * Press Command+Option+M (Mac OS)
+   * Press Ctrl+Alt+M (Windows)
 
 ### Render Queue tutorial:
    * Beginners - https://www.youtube.com/watch?v=It0p8u9gmjQ
