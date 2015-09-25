@@ -20,6 +20,7 @@
       * Going fullscreen
       * Scaling
       * Compiling apps
+      * Local v. ITP v. IAC
 
 ## Sign up for the sessions that apply to you...
 
