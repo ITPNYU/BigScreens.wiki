@@ -1,22 +1,23 @@
 [Cinder] save frames out of your Cinder program to later compile in FCP: 
-
+``
     class YOURPROJECTNAME : public AppNative {
-    void prepareSettings( Settings *settings );
+        void prepareSettings( Settings *settings );
     }
 
-//Create a boolean called SAVE_IMAGE_ON (or something) so you can turn saveImage() on and off for testing vs. rendering purposes
-void YOURPROJECTNAME::prepareSettings( Settings *settings ) {
-if ( SAVE_IMAGE_ON ) settings->setResizable( false );
-}
+    //Create a boolean called SAVE_IMAGE_ON (or something) so you can turn saveImage() on and off for    
+    testing vs. rendering purposes
+    void YOURPROJECTNAME::prepareSettings( Settings *settings ) {
+        if ( SAVE_IMAGE_ON ) settings->setResizable( false );
+    }
 
-//Create a function with the following code. Call the function as the last line of draw():
-void YOURPROJECTNAME::saveImage(){
-// pull down the current window as a surface and pass it to writeImage
-writeImage( getHomeDirectory() / "_cinder" / "! yourFolderName" / ( toString( getElapsedFrames() ) 
-	".png" ), copyWindowSurface() );
-cout << "Saved Frame: " << getElapsedFrames() << endl;
-}
-
+    //Create a function with the following code. Call the function as the last line of draw():
+    void YOURPROJECTNAME::saveImage(){
+    // pull down the current window as a surface and pass it to writeImage
+        writeImage( getHomeDirectory() / "_cinder" / "! yourFolderName" / ( toString( getElapsedFrames()
+        ) ".png" ), copyWindowSurface() );
+        cout << "Saved Frame: " << getElapsedFrames() << endl;
+    }
+``
 [openFrameworks] save frames out of your oF program to later compile in FCP:
 
 //this is the basis for saving images
