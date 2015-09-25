@@ -1,3 +1,7 @@
+http://design.tutsplus.com/tutorials/three-short-tutorials-for-photographers-and-photography-lovers--psd-3969
+
+
+
 **1080p** = 1920 * 1080 pixels.
 
 **4K** = 4096 * 2160 pixels.
@@ -12,6 +16,9 @@ To stitch 11,520 pixels wide * 1080 pixel high video - you'll need:
 or
 
 **SIX 5D cameras**
+https://www.youtube.com/watch?v=8zO8v4OPrmo
+http://www.dailymotion.com/video/x2vfofa
+
 
 # Softwares:
 
