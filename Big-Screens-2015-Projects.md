@@ -19,6 +19,7 @@
    * Basic Processing/OF/Cinder (for people doing real-time)
       * Going fullscreen
       * Scaling
+      * Compiling apps
 
 ## Sign up for the sessions that apply to you...
 
