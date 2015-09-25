@@ -56,4 +56,4 @@
         * don’t worry about the FPS, if you’re rendering out of Cinder, it doesn’t matter if your frame rate is lagging, because you’ll compile in FCP later
         * instead of getElapsedTime(), “getElapsedFrames()” 
         * Make sure every time you render out you save to a new folder, otherwise your PNGs from previous renders will be overwritten!!
-If you’re rendering from a 3D graphics program like Maya or C4D, it may take up to 20 minutes to render out each frame at the full resolution. Consider using several computers to render and leaving extra time, OR reduce the resolution up to..half - but test the quality of the results on the IAC screen if you do. 
+        * If you’re rendering from a 3D graphics program like Maya or C4D, it may take up to 20 minutes to render out each frame at the full resolution. Consider using several computers to render and leaving extra time, OR reduce the resolution up to..half - but test the quality of the results on the IAC screen if you do. 
