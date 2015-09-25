@@ -22,7 +22,10 @@ Do one of the following:
    * Advanced - https://www.youtube.com/watch?v=WwVsH4rc7tc
 
 
+### Apple ProRes 422 Codec for After Effects:
 
+https://www.adobe.com/support/downloads/detail.jsp?ftpID=5851
+https://www.adobe.com/support/downloads/detail.jsp?ftpID=5851
 
 
 
