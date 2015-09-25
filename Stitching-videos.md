@@ -19,10 +19,19 @@ or
 https://www.youtube.com/watch?v=8zO8v4OPrmo
 http://www.dailymotion.com/video/x2vfofa
 
+Example camera rig:
+http://littlstar.com/videos/c5a13cf2
+
 
 # Softwares:
 
 http://www.video-stitch.com/download-360-video-stitching-software/
+http://www.kolor.com/
+
+[(Here is a short version of how to stitch videos with PTGui Pro:](https://www.reddit.com/r/oculus/comments/321ttb/has_anyone_used_videostitch_vr_video_editing/)
+
+
+
 
 1.1 Getting started with VideoStitch Studio
 
@@ -33,6 +42,9 @@ Tutorial 1.6 Workflow Videostitch and PTgui
 https://www.youtube.com/watch?v=P0g_Sg0miwY
 
 # Resources:
+
+https://www.facebook.com/groups/360.video.professionals/permalink/1617194638510783/
+
 
 CREATE 360° 4K PANORAMA VIDEO FOR YOUTUBE | VSN MOBIL V.360
 
