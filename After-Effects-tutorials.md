@@ -1,5 +1,11 @@
+INTRO TO AFTER EFFECTS:
+https://www.youtube.com/watch?v=P3EtB7ZDotU
 
-Export from After Effects:
+------
+
+
+
+EXPORT FROM AFTER EFFECTS:
 
 Do one of the following: 
 1. Choose Composition > Add To Adobe Media Encoder Queue ( only low rew files OR use photo jpeg preset) . 
@@ -16,6 +22,8 @@ Press Ctrl+Alt+M (Windows).
 Render Queue tutorial:
 Beginners - https://www.youtube.com/watch?v=It0p8u9gmjQ
 Advanced - https://www.youtube.com/watch?v=WwVsH4rc7tc
+
+
 
 
 
