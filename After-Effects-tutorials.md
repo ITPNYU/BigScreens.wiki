@@ -8,10 +8,10 @@ https://www.youtube.com/watch?v=P3EtB7ZDotU
 ### EXPORT FROM AFTER EFFECTS:
 
 Do one of the following: 
-1. Choose Composition > Add To Adobe Media Encoder Queue ( only low rew files OR use photo jpeg preset) . 
+1. Choose Composition > Add To Adobe Media Encoder Queue (only low res files OR use photo jpeg preset). 
 
 **To install user preset:**
-https://youtu.be/XSC4uCmuIkg?t=1m7s
+   * https://youtu.be/XSC4uCmuIkg?t=1m7s
 Media Encoder Photo Jpeg User preset link:
 
 
@@ -24,8 +24,8 @@ or
 Press Ctrl+Alt+M (Windows).
 
 ### Render Queue tutorial:
-Beginners - https://www.youtube.com/watch?v=It0p8u9gmjQ
-Advanced - https://www.youtube.com/watch?v=WwVsH4rc7tc
+   * Beginners - https://www.youtube.com/watch?v=It0p8u9gmjQ
+   * Advanced - https://www.youtube.com/watch?v=WwVsH4rc7tc
 
 
 
