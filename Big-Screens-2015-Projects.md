@@ -27,6 +27,7 @@
    * Cici + Joanna
    * BR + CY + MJ
    * Edson
+   * Sergio 
 
 ### 3:20-4:30 in Room 50: Shooting Video
    * Ava
@@ -34,6 +35,7 @@
    * BR + CY + MJ
    * David or Yurika
    * Edson + Namira
+   * Sergio
 
 ### 4:30-5:30 in Room 50: Rendering Tips and Templates
    * Ava
@@ -41,3 +43,4 @@
    * BR + CY + MJ
    * David + Yurika
    * Namira
+   * Sergio
