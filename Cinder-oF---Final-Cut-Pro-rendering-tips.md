@@ -1,8 +1,8 @@
 [Cinder] save frames out of your Cinder program to later compile in FCP: 
 
-`class YOURPROJECTNAME : public AppNative {
-void prepareSettings( Settings *settings );
-}`
+    class YOURPROJECTNAME : public AppNative {
+    void prepareSettings( Settings *settings );
+    }
 
 //Create a boolean called SAVE_IMAGE_ON (or something) so you can turn saveImage() on and off for testing vs. rendering purposes
 void YOURPROJECTNAME::prepareSettings( Settings *settings ) {
