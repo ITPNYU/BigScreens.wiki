@@ -20,7 +20,7 @@
 ### Fri Oct 2 
    * Noon-1:30PM:
    * 1:30-3PM:
-   * 3-4:30PM:
+   * 3-4:30PM: Ava
    * 4:30-6PM: David and Yurika
 
 # Tutorials Fri Sep 25 @ITP
