@@ -18,7 +18,7 @@
    * 2:30-4PM:
 
 ### Fri Oct 2 
-   * Noon-1:30PM:
+   * Noon-1:30PM: Namira + Edson
    * 1:30-3PM: CY + Minju + Boram
    * 3-4:30PM: Ava
    * 4:30-6PM: David and Yurika
