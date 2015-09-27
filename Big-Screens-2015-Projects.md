@@ -21,7 +21,7 @@
    * Noon-1:30PM:
    * 1:30-3PM:
    * 3-4:30PM:
-   * 4:30-6PM:
+   * 4:30-6PM: David and Yurika
 
 # Tutorials Fri Sep 25 @ITP
 ### 12:30-2:00PM in Room 20: Everyone
