@@ -15,7 +15,7 @@
    * 10AM-11:30: 
    * 11:30-1PM:
    * 1-2:30PM:
-   * 2:30-4PM:
+   * 2:30-4PM: Nick + AV
 
 ### Fri Oct 2 
    * Noon-1:30PM: Namira + Edson
