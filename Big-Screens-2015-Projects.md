@@ -11,25 +11,17 @@
 ***
 
 # 100 Images Thur Oct 1, Fri Oct 2 @IAC
-### Thurs Oct 1 10AM-Noon
-   * Team 1
-   * Team 2
+### Thurs Oct 1 
+   * 10AM-11:30: 
+   * 11:30-1PM:
+   * 1-2:30PM:
+   * 2:30-4PM:
 
-### Thurs Oct 1 10AM-Noon
-   * Team 1
-   * Team 2
-
-### Fri Oct 2 Noon-2PM
-   * Team 1
-   * Team 2
-
-### Fri Oct 2 2-4PM
-   * Team 1
-   * Team 2
-
-### Fri Oct 2 4-6PM
-   * Team 1
-   * Team 2
+### Fri Oct 2 
+   * Noon-1:30PM:
+   * 1:30-3PM:
+   * 3-4:30PM:
+   * 4:30-6PM:
 
 # Tutorials Fri Sep 25 @ITP
 ### 12:30-2:00PM in Room 20: Everyone
