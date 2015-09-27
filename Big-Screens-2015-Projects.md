@@ -10,6 +10,27 @@
 
 ***
 
+# 100 Images Thur Oct 1, Fri Oct 2 @IAC
+### Thurs Oct 1 10AM-Noon
+   * Team 1
+   * Team 2
+
+### Thurs Oct 1 10AM-Noon
+   * Team 1
+   * Team 2
+
+### Fri Oct 2 Noon-2PM
+   * Team 1
+   * Team 2
+
+### Fri Oct 2 2-4PM
+   * Team 1
+   * Team 2
+
+### Fri Oct 2 4-6PM
+   * Team 1
+   * Team 2
+
 # Tutorials Fri Sep 25 @ITP
 ### 12:30-2:00PM in Room 20: Everyone
    * [Big Screens Resources](https://www.dropbox.com/sh/jtz1u7xusqqgh8i/AADVtfi05gPY1uTJxscjpg6ca?dl=0)
