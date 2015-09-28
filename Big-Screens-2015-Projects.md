@@ -13,8 +13,8 @@
 # 100 Images Thur Oct 1, Fri Oct 2 @IAC
 ### Thurs Oct 1 
    * 10AM-11:30: 
-   * 11:30-1PM:
-   * 1-2:30PM:
+   * 11:30-1PM: Cici + Joanna
+   * 1-2:30PM: Sergio
    * 2:30-4PM: Nick + AV
 
 ### Fri Oct 2 
