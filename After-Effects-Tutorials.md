@@ -5,6 +5,8 @@
 
 ### EXPORT FROM AFTER EFFECTS:
 
+https://vimeo.com/140116848
+
 Do one of the following: 
 ####1. Choose Composition > Add To Adobe Media Encoder Queue (only low res files OR use photo jpeg preset). 
 
