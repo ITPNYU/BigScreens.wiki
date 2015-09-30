@@ -12,7 +12,7 @@
 
 # 100 Images Thur Oct 1, Fri Oct 2 @IAC
 ### Thurs Oct 1 
-   * 10AM-11:30: Zhen + Craig
+   * 10AM-11:30: Craig + Zhen
    * 11:30-1PM: Sergio
    * 1-2:30PM: Cici + Joanna
    * 2:30-4PM: Nick + AV
