@@ -17,6 +17,7 @@
    * 12:30-2:30PM: 
       * Bert + Ernie
       * Miss Piggy + Kermit
+
 ### Fri Oct 9 
    * 12-2PM
       * Bert + Ernie
