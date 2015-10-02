@@ -9,6 +9,21 @@
    * [Sergio] (http://itp.smorad.com/category/big-screens/)
 
 ***
+# First Draft Thur Oct 8, Fri Oct 9 @IAC
+### Thurs Oct 8 
+   * 10:30AM-12:30PM: 
+      * Bert + Ernie
+      * Miss Piggy + Kermit
+   * 12:30-2:30PM: 
+      * Bert + Ernie
+      * Miss Piggy + Kermit
+### Fri Oct 9 
+   * 12-2PM
+      * Bert + Ernie
+      * Miss Piggy + Kermit 
+   * 2-4PM
+      * Bert + Ernie
+      * Miss Piggy + Kermit
 
 # 100 Images Thur Oct 1, Fri Oct 2 @IAC
 ### Thurs Oct 1 
