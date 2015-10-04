@@ -13,13 +13,13 @@
    * 11-12:30PM
       * Bert + Ernie
       * Miss Piggy + Kermit
-   *12:30-2PM
+   * 12:30-2PM
       * Bert + Ernie
       * Miss Piggy + Kermit
    * 2-3:30PM
       * Bert + Ernie
       * Miss Piggy + Kermit
-   *3:30-5PM
+   * 3:30-5PM
       * Bert + Ernie
       * Miss Piggy + Kermit
 
