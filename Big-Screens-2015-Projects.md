@@ -22,6 +22,8 @@
    * 3:30-5PM
       * Bert + Ernie
       * Miss Piggy + Kermit
+Yurika + David
+
 
 # 100 Images Thur Oct 1, Fri Oct 2 @IAC
 ### Thurs Oct 1 
