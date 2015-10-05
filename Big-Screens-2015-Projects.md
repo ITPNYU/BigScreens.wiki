@@ -20,7 +20,7 @@
       * Bert + Ernie
       * Miss Piggy + Kermit
    * 3:30-5PM
-      * Bert + Ernie
+      * Craig + Zhen
       * 
 Yurika + David
 
