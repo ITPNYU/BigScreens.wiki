@@ -15,7 +15,7 @@
       * Miss Piggy + Kermit
    * 12:30-2PM
       * Boram + Changyeon + Minju
-      * Miss Piggy + Kermit
+      * Ava
    * 2-3:30PM
       * Cici + Joanna
       * Sergio
