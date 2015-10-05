@@ -17,12 +17,11 @@
       * Boram + Changyeon + Minju
       * Miss Piggy + Kermit
    * 2-3:30PM
-      * Bert + Ernie
-      * Miss Piggy + Kermit
+      * Cici + Joanna
+      * Sergio
    * 3:30-5PM
       * Craig + Zhen
-      * 
-Yurika + David
+      * Yurika + David
 
 
 # 100 Images Thur Oct 1, Fri Oct 2 @IAC
