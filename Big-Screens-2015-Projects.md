@@ -12,7 +12,7 @@
 # First Draft Sat Oct 10 @IAC
    * 11-12:30PM
       * Nick + AV
-      * Miss Piggy + Kermit
+      * Edson + Namira
    * 12:30-2PM
       * Boram + Changyeon + Minju
       * Ava
