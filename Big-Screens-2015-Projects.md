@@ -11,7 +11,7 @@
 ***
 # First Draft Sat Oct 10 @IAC
    * 11-12:30PM
-      * Bert + Ernie
+      * Nick + AV
       * Miss Piggy + Kermit
    * 12:30-2PM
       * Boram + Changyeon + Minju
