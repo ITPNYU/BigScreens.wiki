@@ -21,7 +21,7 @@
       * Miss Piggy + Kermit
    * 3:30-5PM
       * Bert + Ernie
-      * Miss Piggy + Kermit
+      * 
 Yurika + David
 
 
