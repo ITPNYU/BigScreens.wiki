@@ -14,7 +14,7 @@
       * Bert + Ernie
       * Miss Piggy + Kermit
    * 12:30-2PM
-      * Bert + Ernie
+      * Boram + Changyeon + Minju
       * Miss Piggy + Kermit
    * 2-3:30PM
       * Bert + Ernie
