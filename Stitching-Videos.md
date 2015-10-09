@@ -55,6 +55,7 @@ https://youtu.be/DNKf0QJYnzU?list=PLqPZ7zvLePxd_gdSXXITYSCNQYhvc28UJ
 ### Render settings:
 
 http://www.kolor.com/wiki-en/action/view/Autopano_Video_-_Rendering
+http://www.kolor.com/wiki-en/action/view/Autopano_Giga_-_Panorama_Editor_-_Render_tools#Output_size
 
 # Practice Files
 
