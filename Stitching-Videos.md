@@ -52,6 +52,10 @@ https://www.youtube.com/watch?v=lVG8fl81o5Y
 
 https://youtu.be/DNKf0QJYnzU?list=PLqPZ7zvLePxd_gdSXXITYSCNQYhvc28UJ
 
+### Render settings:
+
+http://www.kolor.com/wiki-en/action/view/Autopano_Video_-_Rendering
+
 # Practice Files
 
 [Link to Autopano practice footage](https://www.dropbox.com/home/BigScreens2013/Utils2015/Templates/Autopano%20Stitching%20practice%20files)
