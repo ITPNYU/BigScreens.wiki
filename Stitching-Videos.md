@@ -67,6 +67,9 @@ https://www.youtube.com/watch?v=P0g_Sg0miwY
 
 # Resources:
 
+### Tutorial for Photoshop and After Effects
+http://www.lynda.com/After-Effects-tutorials/Stitching-panoramas/160271/198346-4.html
+
 https://www.facebook.com/groups/360.video.professionals/permalink/1617194638510783/
 
 
