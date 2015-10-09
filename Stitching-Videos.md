@@ -30,10 +30,34 @@ http://www.kolor.com/
 
 [(Here is a short version of how to stitch videos with PTGui Pro:](https://www.reddit.com/r/oculus/comments/321ttb/has_anyone_used_videostitch_vr_video_editing/)
 
+# Kolor Tutorials:
 
 
+## How to create a 360 video in Autopano Video 2.2 - The full workflow
 
-1.1 Getting started with VideoStitch Studio
+https://www.youtube.com/watch?v=1Qmwkw7EGUQ
+
+
+## How to create a 360 video in Autopano Video 2 - The full workflow
+
+https://www.youtube.com/watch?v=XjKLcUIp9Pk
+
+
+## # Autopano Video 2.0 - Adaptive Stitching
+
+https://www.youtube.com/watch?v=lVG8fl81o5Y
+
+
+## # Advanced Stitching Methods
+
+https://youtu.be/DNKf0QJYnzU?list=PLqPZ7zvLePxd_gdSXXITYSCNQYhvc28UJ
+
+# Practice Files
+
+[Link to Autopano practice footage](https://www.dropbox.com/home/BigScreens2013/Utils2015/Templates/Autopano%20Stitching%20practice%20files)
+
+
+# 1.1 Getting started with VideoStitch Studio
 
 https://www.youtube.com/watch?v=PSI5JQAJR_k
 
@@ -46,7 +70,7 @@ https://www.youtube.com/watch?v=P0g_Sg0miwY
 https://www.facebook.com/groups/360.video.professionals/permalink/1617194638510783/
 
 
-CREATE 360° 4K PANORAMA VIDEO FOR YOUTUBE | VSN MOBIL V.360
+## CREATE 360° 4K PANORAMA VIDEO FOR YOUTUBE | VSN MOBIL V.360
 
 https://www.youtube.com/watch?v=S2BgbvnwoKk
 
