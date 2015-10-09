@@ -43,12 +43,12 @@ https://www.youtube.com/watch?v=1Qmwkw7EGUQ
 https://www.youtube.com/watch?v=XjKLcUIp9Pk
 
 
-## # Autopano Video 2.0 - Adaptive Stitching
+### Autopano Video 2.0 - Adaptive Stitching
 
 https://www.youtube.com/watch?v=lVG8fl81o5Y
 
 
-## # Advanced Stitching Methods
+### Advanced Stitching Methods
 
 https://youtu.be/DNKf0QJYnzU?list=PLqPZ7zvLePxd_gdSXXITYSCNQYhvc28UJ
 
@@ -57,11 +57,11 @@ https://youtu.be/DNKf0QJYnzU?list=PLqPZ7zvLePxd_gdSXXITYSCNQYhvc28UJ
 [Link to Autopano practice footage](https://www.dropbox.com/home/BigScreens2013/Utils2015/Templates/Autopano%20Stitching%20practice%20files)
 
 
-# 1.1 Getting started with VideoStitch Studio
+### 1.1 Getting started with VideoStitch Studio
 
 https://www.youtube.com/watch?v=PSI5JQAJR_k
 
-Tutorial 1.6 Workflow Videostitch and PTgui
+### Tutorial 1.6 Workflow Videostitch and PTgui
 
 https://www.youtube.com/watch?v=P0g_Sg0miwY
 
@@ -70,11 +70,11 @@ https://www.youtube.com/watch?v=P0g_Sg0miwY
 https://www.facebook.com/groups/360.video.professionals/permalink/1617194638510783/
 
 
-## CREATE 360° 4K PANORAMA VIDEO FOR YOUTUBE | VSN MOBIL V.360
+### CREATE 360° 4K PANORAMA VIDEO FOR YOUTUBE | VSN MOBIL V.360
 
 https://www.youtube.com/watch?v=S2BgbvnwoKk
 
-Shooting Stitching a Panoramic From Start to Finish ( stills):
+### Shooting Stitching a Panoramic From Start to Finish ( stills):
 https://www.youtube.com/watch?v=m0xZT2P8W3w
 
 http://tv.adobe.com/watch/take-flight-into-the-adobe-creative-cloud/creating-a-panorama-from-a-video-file/
