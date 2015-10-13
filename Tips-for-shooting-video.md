@@ -26,5 +26,6 @@ You can rent lenses from [Adorama](http://www.adorama.com/) for a reasonable pri
 
 Here are some good overviews of camera settings and shooting techniques:
 http://itp.nyu.edu/residents/video-documentation-doc-day-fall-2015/
+
 https://docs.google.com/presentation/d/1DN_H2_nalsawV-KlqxVSYgyjaKJT6loELcd9dHbXUrs/edit#slide=id.p 
 
