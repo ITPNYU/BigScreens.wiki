@@ -3,12 +3,12 @@ You'll need to rig the number of cameras needed in order to account for the 11,5
 Make sure the cameras are all fixed relative to one another and are on the same horizontal level.
 
 Camera settings: make sure your cameras have the same exact settings; it can be helpful to [clear all the settings](http://seventrumpet.com/wp-content/uploads/2015/04/canon-eos-reset-2.jpg) on each camera and start from scratch. The settings to manually set: 
--shutter speed
--aperture
--ISO
--white balance
--frame rate (fps) (24 is standard for video but if you'll be using software like Autopano to stitch later, shooting at a higher framerate (ie 60fps) gives it more data to work with)
--image quality (jpeg to the highest setting on the left (L with the smooth symbol next to it) will give you the best quality)
+-shutter speed\n
+-aperture\n
+-ISO\n
+-white balance\n
+-frame rate (fps) (24 is standard for video but if you'll be using software like Autopano to stitch later, shooting at a higher framerate (ie 60fps) gives it more data to work with)\n
+-image quality (jpeg to the highest setting on the left (L with the smooth symbol next to it) will give you the best quality)\n
 -movie recording size (have this at the highest available) + compression type (ALL-I is the highest quality compression)
 
 Lens choices:
