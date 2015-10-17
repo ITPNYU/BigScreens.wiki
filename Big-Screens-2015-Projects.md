@@ -9,6 +9,26 @@
    * [Sergio] (http://itp.smorad.com/category/big-screens/)
 
 ***
+# Work Thurs Oct 22 @IAC
+   * 11AM-1PM
+      * Team 1
+      * Team 2
+   * 1-3PM
+      * Team 1
+      * Team 2
+   * 3-5PM
+      * Team 1
+      * Team 2
+
+# Work Fri Oct 23 @IAC
+   * 10:30-11:30AM (1 team)
+      * Team 1
+   * 11:30-1:30PM
+      * Team 1
+      * Team 2
+
+# First Draft Sat Oct 10 @IAC
+
 # First Draft Sat Oct 10 @IAC
    * 11-12:30PM
       * Nick + AV
