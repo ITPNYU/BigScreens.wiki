@@ -22,7 +22,7 @@
 
 # Work Fri Oct 23 @IAC
    * 10:30-11:30AM (1 team)
-      * Team 1
+      * Ava
    * 11:30-1:30PM
       * Team 1
       * Av&Nick
