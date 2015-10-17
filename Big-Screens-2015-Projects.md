@@ -15,7 +15,7 @@
       * Cici + Joanna
    * 1-3PM
       * Edson + Namira
-      * Team 2
+      * David + Yurika
    * 3-5PM
       * Team 1
       * Team 2
