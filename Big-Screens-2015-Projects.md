@@ -14,7 +14,7 @@
       * Sergio
       * Cici + Joanna
    * 1-3PM
-      * Team 1
+      * Edson + Namira
       * Team 2
    * 3-5PM
       * Team 1
