@@ -25,7 +25,7 @@
       * Team 1
    * 11:30-1:30PM
       * Team 1
-      * Team 2
+      * Av&Nick
 
 # First Draft Sat Oct 10 @IAC
 
