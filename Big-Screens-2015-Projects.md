@@ -11,8 +11,8 @@
 ***
 # Work Thurs Oct 22 @IAC
    * 11AM-1PM
-      * Team 1
-      * Team 2
+      * Sergio
+      * Cici + Joanna
    * 1-3PM
       * Team 1
       * Team 2
