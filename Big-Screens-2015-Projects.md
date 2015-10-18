@@ -14,10 +14,10 @@
       * Sergio
       * Cici + Joanna
    * 1-3PM
-      * Edson + Namira
+      * Boram
       * David + Yurika
    * 3-5PM
-      * Team 1
+      * Edson + Namira
       * Team 2
 
 # Work Fri Oct 23 @IAC
