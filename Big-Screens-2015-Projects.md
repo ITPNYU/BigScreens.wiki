@@ -24,7 +24,7 @@
    * 10:30-11:30AM (1 team)
       * Ava
    * 11:30-1:30PM
-      * Craig&Zhen
+      * Craig + Zhen
       * Av&Nick
 
 # First Draft Sat Oct 10 @IAC
