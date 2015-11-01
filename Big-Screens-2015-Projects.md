@@ -19,9 +19,9 @@
       * Team 2
    * 1-2:30PM
       * Team 1
-      * Team 2
+      * Team 2 Changyeon + Minju
    * 2:30-3:15 (1 team)
-      * Team 1 CY
+      * Team 1 
 
 # Work Fri Nov 6 @IAC
    * Noon-1:30PM
