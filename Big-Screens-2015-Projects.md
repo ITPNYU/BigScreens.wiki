@@ -18,7 +18,7 @@
       * Team 1
       * Team 2
    * 1-2:30PM
-      * Team 1
+      * Team 1 Yurida
       * Team 2 Changyeon + Minju
    * 2:30-3:15 (1 team)
       * Nick + AV
