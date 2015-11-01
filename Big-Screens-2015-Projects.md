@@ -25,8 +25,8 @@
 
 # Work Fri Nov 6 @IAC
    * Noon-1:30PM
-      * Team 1
-      * Team 2
+      * Cici + Joanna
+      * Sergio
 
 # Work Thurs Oct 22 @IAC
    * 11AM-1PM
