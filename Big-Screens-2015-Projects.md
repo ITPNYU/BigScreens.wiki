@@ -9,6 +9,22 @@
    * [Sergio] (http://itp.smorad.com/category/big-screens/)
 
 ***
+
+# Work Thurs Nov 5 @IAC
+   * 11AM-1PM
+      * Team 1
+      * Team 2
+   * 1-3PM
+      * Team 1
+      * Team 2
+   * 3-4PM (1 team)
+      * Team 1
+
+# Work Fri Nov 6 @IAC
+   * Noon-2PM
+      * Team 1
+      * Team 2
+
 # Work Thurs Oct 22 @IAC
    * 11AM-1PM
       * Sergio
