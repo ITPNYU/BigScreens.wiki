@@ -11,17 +11,19 @@
 ***
 
 # Work Thurs Nov 5 @IAC
-   * 11AM-1PM
+   * 10AM-11:30AM
       * Team 1
       * Team 2
-   * 1-3PM
+   * 11:30-1PM
       * Team 1
       * Team 2
-   * 3-4PM (1 team)
+   * 1-2:30PM
       * Team 1
-
+      * Team 2
+   * 2:30-3:15 (1 team)
+      * Team 1
 # Work Fri Nov 6 @IAC
-   * Noon-2PM
+   * Noon-1:30PM
       * Team 1
       * Team 2
 
