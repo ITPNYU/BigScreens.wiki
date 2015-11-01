@@ -16,7 +16,7 @@
       * Team 2
    * 11:30-1PM
       * Team 1
-      * Team 2
+      * Team 2 Craig + Zhen
    * 1-2:30PM
       * Team 1 Yurida
       * Team 2 Changyeon + Minju
