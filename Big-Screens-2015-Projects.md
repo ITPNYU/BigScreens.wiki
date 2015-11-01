@@ -21,7 +21,7 @@
       * Team 1
       * Team 2
    * 2:30-3:15 (1 team)
-      * Team 1
+      * Team 1 CY
 
 # Work Fri Nov 6 @IAC
    * Noon-1:30PM
