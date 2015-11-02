@@ -13,7 +13,7 @@
 # Work Thurs Nov 5 @IAC
    * 10AM-11:30AM
       * Team 1
-      * Team 2
+      * Team 2 Edson + Namira
    * 11:30-1PM
       * Boram
       * Team 2 Craig + Zhen
