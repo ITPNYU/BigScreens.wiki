@@ -18,7 +18,7 @@
       * Boram 
       * Team 2 Craig + Zhen
    * 1-2:30PM
-      * Team 1 Yurida
+      * Team 1 Yurika + David
       * Team 2 Changyeon + Minju
    * 2:30-3:15 (1 team)
       * Nick + AV
