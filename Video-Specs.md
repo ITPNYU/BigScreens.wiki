@@ -1,6 +1,6 @@
 ## Rendering for Cinder Video Player
 * New templates for AfterEffects, Final Cut Pro and Premier coming soon!
-* Resolution **11520x1080** pixels (remember only the top **973** pixels will be visible)
+* Resolution **11520x1080** pixels (remember only the top **950ish** pixels will be visible)
 * We think exporting with **PHOTO-JPG codec** works best.
 * However, playback can be choppy therefore, try 1/2 or 2/3rds resolution.
 * If it's still choppy, try limiting the bitrate to 24000 kpbs
