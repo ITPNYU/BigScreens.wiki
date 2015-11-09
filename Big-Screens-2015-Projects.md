@@ -27,7 +27,7 @@
       * Cici + Joanna
    * 2:00-3:30PM
       * Namira Soares
-      *Nick + AV
+      * Nick + AV
 
 # Work Thurs Nov 5 @IAC
    * 10AM-11:30AM
