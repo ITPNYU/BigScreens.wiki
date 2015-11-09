@@ -21,7 +21,7 @@
 # Work Fri Nov 13 @IAC
    * 11-12:30PM
       * Angie, Bridget, Karina
-      * Team 2
+      * Ava
    * 12:30-2:00PM
       * Sergio
       * Cici + Joanna
