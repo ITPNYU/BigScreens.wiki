@@ -10,11 +10,30 @@
 
 ***
 
+# Work Thurs Nov 12 @IAC
+   * Noon-1:30PM
+      * Team 1
+      * Team 2
+   * 1:30-3PM
+      * Team 1 
+      * Team 2
+
+# Work Fri Nov 13 @IAC
+   * 11-12:30PM
+      * Angie, Bridget, Karina
+      * Team 2
+   * 12:30-2:00PM
+      * Team 1
+      * Team 2
+   * 2:00-3:30PM
+      * Team 1
+      * Team 2
+
 # Work Thurs Nov 5 @IAC
    * 10AM-11:30AM
       * Team 1 Ava
       * Team 2 Edson + Namira
-   * 11:30-1PM
+   * 1:30-3PM
       * Boram 
       * Team 2 Craig + Zhen
    * 1-2:30PM
