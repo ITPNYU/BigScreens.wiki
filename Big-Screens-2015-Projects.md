@@ -15,7 +15,7 @@
       * Team 1
       * Team 2
    * 1:30-3PM
-      * Team 1 
+      * Nick + AV
       * Team 2
 
 # Work Fri Nov 13 @IAC
