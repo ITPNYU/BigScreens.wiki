@@ -23,8 +23,8 @@
       * Angie, Bridget, Karina
       * Team 2
    * 12:30-2:00PM
-      * Team 1
-      * Team 2
+      * Sergio
+      * Cici + Joanna
    * 2:00-3:30PM
       * Namira Soares
       * Team 2
