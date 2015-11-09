@@ -12,7 +12,7 @@
 
 # Work Thurs Nov 12 @IAC
    * Noon-1:30PM
-      * Team 1
+      * David + Yurika
       * Team 2
    * 1:30-3PM
       * Team 1
