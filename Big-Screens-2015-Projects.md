@@ -26,7 +26,7 @@
       * Team 1
       * Team 2
    * 2:00-3:30PM
-      * Team 1
+      * Namira Soares
       * Team 2
 
 # Work Thurs Nov 5 @IAC
