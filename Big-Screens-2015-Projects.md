@@ -15,7 +15,7 @@
       * David + Yurika
       * Team 2
    * 1:30-3PM
-      * Team 1
+      * Boram
       * Team 2
 
 # Work Fri Nov 13 @IAC
