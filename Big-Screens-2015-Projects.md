@@ -16,7 +16,7 @@
       * Team 2
    * 1:30-3PM
       * Boram
-      * Team 2
+      * Craig + Zhen
 
 # Work Fri Nov 13 @IAC
    * 11-12:30PM
