@@ -15,7 +15,7 @@
       * Team 1
       * Team 2
    * 1:30-3PM
-      * Nick + AV
+      * Team 1
       * Team 2
 
 # Work Fri Nov 13 @IAC
@@ -27,7 +27,7 @@
       * Cici + Joanna
    * 2:00-3:30PM
       * Namira Soares
-      * Team 2
+      *Nick + AV
 
 # Work Thurs Nov 5 @IAC
    * 10AM-11:30AM
