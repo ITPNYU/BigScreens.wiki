@@ -13,7 +13,7 @@
 # Work Thurs Nov 12 @IAC
    * Noon-1:30PM
       * David + Yurika
-      * Team 2
+      * MJ + CY
    * 1:30-3PM
       * Boram
       * Craig + Zhen
