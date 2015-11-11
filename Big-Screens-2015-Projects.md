@@ -19,8 +19,7 @@
       * Craig + Zhen
 
 # Work Fri Nov 13 @IAC
-   * 11-12:30PM
-      * Angie, Bridget, Karina
+   * 11:45AM-12:30PM
       * Ava
    * 12:30-2:00PM
       * Sergio
