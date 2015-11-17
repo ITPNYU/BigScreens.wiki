@@ -25,7 +25,7 @@
       * Team 2
    * 5-6:30pm
       * Team 1
-      * Team 2
+      * Team 2 CY
 
 
 # Work Thurs Nov 12 @IAC
