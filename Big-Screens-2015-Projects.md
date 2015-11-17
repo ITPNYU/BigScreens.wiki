@@ -24,7 +24,7 @@
       * Team 1
       * Team 2
    * 5-6:30pm
-      * Team 1
+      * Edson Namira
       * Team 2 CY + MJ
 
 
