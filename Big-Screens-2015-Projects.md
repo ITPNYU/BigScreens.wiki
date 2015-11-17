@@ -19,7 +19,7 @@
       * Joanna+Cici
    * 2-3:30pm
       * Craig + Zhen
-      * Team 2
+      * David + Yurika
    * 3:30-5pm
       * nb/av
       * Boram
