@@ -11,19 +11,19 @@
 ***
 
 # Work & Dress Rehearsal @IAC
-   * 10-11:30am
+   * 11-12:30am
       * Angie, Bridget, Karina
       * Team 2
-   * 11:30-1pm
+   * 12:30-2pm
       * Team 1
       * Team 2
-   * 1-2:30pm
+   * 2-3:30pm
       * Team 1
       * Team 2
-   * 2:30-4pm
+   * 3:30-5pm
       * Team 1
       * Team 2
-   * 4-5:30pm
+   * 5-6:30pm
       * Team 1
       * Team 2
 
