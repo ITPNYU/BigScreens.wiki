@@ -13,7 +13,7 @@
 # Work & Dress Rehearsal @IAC
    * 11-12:30am
       * Angie, Bridget, Karina
-      * Team 2
+      * Ava
    * 12:30-2pm
       * Sergio
       * Joanna+Cici
