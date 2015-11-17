@@ -10,6 +10,24 @@
 
 ***
 
+# Work & Dress Rehearsal @IAC
+   * 10-11:30am
+      * Angie, Bridget, Karina
+      * Team 2
+   * 11:30-1pm
+      * Team 1
+      * Team 2
+   * 1-2:30pm
+      * Team 1
+      * Team 2
+   * 2:30-4pm
+      * Team 1
+      * Team 2
+   * 4-5:30pm
+      * Team 1
+      * Team 2
+
+
 # Work Thurs Nov 12 @IAC
    * Noon-1:30PM
       * David + Yurika
