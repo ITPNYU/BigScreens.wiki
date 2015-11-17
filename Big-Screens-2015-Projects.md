@@ -15,8 +15,8 @@
       * Angie, Bridget, Karina
       * Team 2
    * 12:30-2pm
-      * Team 1
-      * Team 2
+      * Sergio
+      * Joanna+Cici
    * 2-3:30pm
       * Team 1
       * Team 2
