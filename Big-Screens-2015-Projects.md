@@ -22,7 +22,7 @@
       * Team 2
    * 3:30-5pm
       * Team 1
-      * Team 2
+      * Craig + Zhen
    * 5-6:30pm
       * Edson Namira
       * Team 2 CY + MJ
