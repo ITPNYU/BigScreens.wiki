@@ -5,8 +5,11 @@
 - Codec: Photo JPEG
 - Rendering out to 50% resolution looks fine in highly textured / "photo-realistic" video 
 - **IMPORTANT** Render a 10s clip for testing before rendering your whole timeline
-- [After Effects Template]()
-- [Final Cut Pro Template]()
+- [Tips for Shooting Video](https://github.com/ITPNYU/BigScreens/wiki/Tips-for-shooting-video)
+- [Stitching Videos](https://github.com/ITPNYU/BigScreens/wiki/Stitching-Videos)
+- [After Effects](https://github.com/ITPNYU/BigScreens/wiki/After-Effects-Tutorials)
+- [Premier](https://github.com/ITPNYU/BigScreens/wiki/Premiere-Tutorials)
+- [Cinder + Final Cut Pro](https://github.com/ITPNYU/BigScreens/wiki/Cinder-or--oF-and--Final-Cut-Pro-rendering-tips)
 - [Cinder Video Player]()
    - Drop .mov file into assets folder.
    - Edit settings file in assets folder to point to correct file and specify dimensions, looping, fullscreen, etc.
