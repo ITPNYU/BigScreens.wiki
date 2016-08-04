@@ -38,6 +38,7 @@ The Residents! and ???
 *****
 ### Big Screens is a Medium and a Site
 * Floorplan
+* How do we _inhabit_ the site?
 * Prototyping Techniques
    * Flashmob
    * Collage
