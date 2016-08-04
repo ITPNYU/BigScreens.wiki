@@ -45,6 +45,17 @@ The Residents! and ???
    * Storyboarding
    * Storygraphing
 
+### Architecture of the Screen
+* Dimensions. Proportions. Column Layout. 
+* Defining Space
+* Orientation
+* Depth
+* Scale
+* Animation
+* Color (Light)
+
+> Big Screens is immersive. What does that mean?
+
 ### Big Screens Creates Space
 * Monet's Water Lilies in [The Orangerie](https://www.google.com/search?q=monet%27s+water+lilies&espv=2&biw=1423&bih=1035&site=webhp&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMIkraV0PfqxwIVhhc-Ch2H1wrz#tbm=isch&q=monet%27s+water+lilies+l%27orangerie) 
 * Mark Rothko, Barnett Newman, Sol Lewitt, [James Turrell](https://www.google.com/search?q=james+turrell&espv=2&biw=1423&bih=1035&site=webhp&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMIz8XPj_jqxwIVhh0-Ch1PpwPz#tbm=isch&q=james+turrell+guggenheim), [Olafur Eliasson](https://www.google.com/search?q=olafur+eliasson&espv=2&biw=1423&bih=1035&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMI_6vh7ffqxwIVCXM-Ch3x7g7z#tbm=isch&q=olafur+eliasson+the+weather+project), [Richard Serra](https://www.google.com/search?q=richard+serra&espv=2&biw=1423&bih=1035&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMIq8Gb4ffqxwIVCTs-Ch3bCAXy#tbm=isch&q=richard+serra+dia+beacon)
