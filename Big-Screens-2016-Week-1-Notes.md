@@ -92,16 +92,24 @@ The Residents! and ???
 
 ***
 ## Big Screens is 3 minutes long.
+* Joke
+* Commercial break
+* Movie trailer
+* Pop song
+* Sunrise/Sunset (~2 minutes)
+* Flash flood. Flash rain.
+* Fire
+* A trip to the bathroom
+* Bumping into someone on the street
+* Giving confession
+* Making coffee
+* Boiling 2 cups of water
+* Boiling an egg
+* Waiting at a red light.
+* Taking the elevator up to your floor
 
-## Questions for Analysis
-   * What stood out? What are the landmark moments?
-   * What repeats? What feels groovy?
-   * What feels slow? Or slowing down?
-   * What feels fast? Or speeding up?
-   * Where are the "pregnant pauses", "moments of suspense"?
-   * How many sections are there? Where do they begin/end? How long are they?
-   * What is the narrative graph?
+## Big Screens is a party!
+* Cocktail party?
+* Dance party?
+* Banquet?
 
-#### Links to Videos
-* [The Watch](https://www.youtube.com/watch?v=OVxl__61vKI) | [Time-code Analysis](https://docs.google.com/spreadsheets/d/1962Blhz4DFFgRhBnF6-shHaEK6Zeb1YWPUtEOC-0fxk/edit?usp=sharing) | [Graph](https://drive.google.com/file/d/0B_lnhZP0dCt8SFNWTDNvU0YxZ28/view?usp=sharing)
-* [The Shining](https://www.youtube.com/watch?v=HEew7zvpAWE)
