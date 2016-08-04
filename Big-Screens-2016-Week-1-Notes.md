@@ -54,7 +54,7 @@ The Residents! and ???
 * Animation
 * Color (Light)
 
-> Big Screens is immersive. What does that mean?
+## Big Screens is immersive. What does that mean?
 
 ### Big Screens Creates Space
 * Monet's Water Lilies in [The Orangerie](https://www.google.com/search?q=monet%27s+water+lilies&espv=2&biw=1423&bih=1035&site=webhp&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMIkraV0PfqxwIVhhc-Ch2H1wrz#tbm=isch&q=monet%27s+water+lilies+l%27orangerie) 
