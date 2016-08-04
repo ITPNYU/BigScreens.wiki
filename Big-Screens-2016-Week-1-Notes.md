@@ -2,9 +2,8 @@
 
 ### Basic Technical Specs on the space
 - 120 feet wide x 10 feet tall
-- Pixel Space: 11520 x 947-ish (1080)
+- Pixel Space: 11520 x 950-ish (1080)
 - 1 computer!
-- Or you can use IAC's Watchout system for pre-rendered stuff.
 
 Prysm Screen
 - Max resolution is actually 22,000 x 1920 - We're not using all of this.
@@ -12,31 +11,29 @@ Prysm Screen
 
 *****
 ### Stages of the Project & Schedule
-- First 5 weeks: Brainstorming time! Weeks 3 and 5 @IAC.
-- Week 4: Technical workshops.
-- Week 6 : Hello Fullcreen! &  Project Proposals
-- Weeks 7 and 8: 2 opportunities at IAC before mid-terms
-- Weeks 9 and 10 are Mid-term Critique: Draft of your project.
-- Weeks 11 and 12:  2 more opportunities before dress rehearsal
+- First 5 weeks: Brainstorming and Tutorials.
+- Week 5: Technical workshops & Project Proposal
+- Week 6 : Hello First Draft!
+- Weeks 7: Hello Second Draft
+- Weeks 8 and 9 are Mid-term Critique: Draft of your project.
+- Weeks 10 and 11:  2 more opportunities before dress rehearsal
+- THANKSGIVING
 - Week 12: Dress Rehearsal. You are DONE!
-- Week 13: Dec 4th SHOW!
+- Week 13: Dec 9th SHOW!
 
 *****
 ### What resources are available to you?
 - Floorplan and to-scale layout of the screen
 - AfterEffects and Final Cut Pro templates for video
 - Cinder Video Player
-- Basic examples for Processing, OF and Cinder
+- Basic examples for Processing (Java), OF and Cinder
 
 *****
 
 [Past Projects](http://itp.nyu.edu/varwiki/BigScreens/TheOthers)
 
 ****
-The Residents! and Devin
-* [Eozin, Julia, Moon: Pong](https://vimeo.com/121000684)
-* [Alon, Rosalie: Skin Deep](https://vimeo.com/117559663)
-* [Devin, Justin: Trials & Triangulations](https://vimeo.com/123984299)
+The Residents! and ???
 
 *****
 
