@@ -108,7 +108,7 @@ The Residents! and ???
 ***
 Break for Flashmob Exercise
 ***
-[100 Images Assignment](https://github.com/ITPNYU/BigScreens/wiki/100-Images:-Approaches-To-Consider)
+### 100 Images Assignment | [Guidelines](https://github.com/ITPNYU/BigScreens/wiki/100-Images:-Approaches-To-Consider)
 
 ### Architecture of the Screen
 * Dimensions. Proportions. [Column Layout.](http://itp.nyu.edu/varwiki/BigScreens/Columns)
