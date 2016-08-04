@@ -36,6 +36,13 @@ Prysm Screen
 The Residents! and ???
 
 *****
+### Big Screens is a Medium and a Site
+* Floorplan
+* Prototyping Techniques
+   * Flashmob
+   * Collage
+   * Storyboarding
+   * Storygraphing
 
 ### Big Screens Creates Space
 * Monet's Water Lilies in [The Orangerie](https://www.google.com/search?q=monet%27s+water+lilies&espv=2&biw=1423&bih=1035&site=webhp&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMIkraV0PfqxwIVhhc-Ch2H1wrz#tbm=isch&q=monet%27s+water+lilies+l%27orangerie) 
