@@ -46,7 +46,7 @@ The Residents! and ???
    * Storygraphing
 
 ### Architecture of the Screen
-* Dimensions. Proportions. Column Layout. 
+* Dimensions. Proportions. [Column Layout.](http://itp.nyu.edu/varwiki/BigScreens/Columns)
 * Defining Space
 * Orientation
 * Depth
