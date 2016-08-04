@@ -45,15 +45,6 @@ The Residents! and ???
    * Storyboarding
    * Storygraphing
 
-### Architecture of the Screen
-* Dimensions. Proportions. [Column Layout.](http://itp.nyu.edu/varwiki/BigScreens/Columns)
-* Defining Space
-* Orientation
-* Depth
-* Scale
-* Animation
-* Color (Light)
-
 ## Big Screens is immersive. What does that mean?
 
 ### Big Screens Creates Space
@@ -112,4 +103,19 @@ The Residents! and ???
 * Cocktail party?
 * Dance party?
 * Banquet?
+
+
+***
+Break for Flashmob Exercise
+***
+[100 Images Assignment](https://github.com/ITPNYU/BigScreens/wiki/100-Images:-Approaches-To-Consider)
+
+### Architecture of the Screen
+* Dimensions. Proportions. [Column Layout.](http://itp.nyu.edu/varwiki/BigScreens/Columns)
+* Defining Space
+* Orientation
+* Depth
+* Scale
+* Animation
+* Color (Light)
 
