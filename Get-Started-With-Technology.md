@@ -1,6 +1,6 @@
 ### Video
 - Dimensions: 11520x1080
-- Bottom 140 pixels are cut-off
+- Bottom 147 pixels are cut-off
 - File format: Quicktime (.mov)
 - Codec: Photo JPEG
 - Rendering out to 50% resolution looks fine in highly textured / "photo-realistic" video 
@@ -11,7 +11,7 @@
 - [After Effects + Premier Tutorial](https://github.com/ITPNYU/BigScreens/wiki/Premiere-Tutorials)
 - [Cinder + Final Cut Pro Tutorial](https://github.com/ITPNYU/BigScreens/wiki/Cinder-or--oF-and--Final-Cut-Pro-rendering-tips)
 - Rendering Templates: After Effects, Final Cut Pro
-- Apps: Cinder Video Player
+- Playing Video Fullscreen: Cinder Video Player
    - Drop .mov file into assets folder.
    - Edit settings file in assets folder to point to correct file and specify dimensions, looping, fullscreen, etc.
 
