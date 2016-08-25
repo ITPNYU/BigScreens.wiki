@@ -12,14 +12,15 @@ Prysm Screen
 *****
 ### Stages of the Project & Schedule
 - First 4 weeks: Brainstorming
-- Week 5: Technical workshops & Project Proposal
+- Week 5: Technical workshops
 - Week 6 : Hello First Draft!
 - Weeks 7: Hello Second Draft
-- Weeks 8 and 9 are Mid-term Critique: Draft of your project.
-- Weeks 10 and 11:  2 more opportunities before dress rehearsal
+- Weeks 8 and 10 are Mid-term Critique?? Draft of your project.
+- Week 9 and 11: Revisions
 - THANKSGIVING
 - Week 12: Dress Rehearsal. You are DONE!
 - Week 13: Dec 9th SHOW!
+- Week 14: Post-mortem
 
 *****
 ### What resources are available to you?
