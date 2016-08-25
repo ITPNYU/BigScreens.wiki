@@ -19,7 +19,7 @@
    - Drop .mov file into assets folder.
    - Edit settings file in assets folder to point to correct file and specify dimensions, looping, fullscreen, etc.
 
-### Processing - Like P5, but in Java
+### Processing - [Like P5, but in Java](https://github.com/processing/p5.js/wiki/Processing-transition)
 - [Download Processing](https://processing.org/download/)
 - [Sketch + OSC Messenger Example]()
 
