@@ -11,7 +11,7 @@ Prysm Screen
 
 *****
 ### Stages of the Project & Schedule
-- First 5 weeks: Brainstorming and Tutorials.
+- First 4 weeks: Brainstorming
 - Week 5: Technical workshops & Project Proposal
 - Week 6 : Hello First Draft!
 - Weeks 7: Hello Second Draft
