@@ -15,7 +15,8 @@
    - Drop .mov file into assets folder.
    - Edit settings file in assets folder to point to correct file and specify dimensions, looping, fullscreen, etc.
 
-### Processing
+### Processing - Like P5, but in Java
+- [Download Processing](https://processing.org/download/)
 - [Sketch + OSC Messenger Example]()
 
 ### Open Frameworks
@@ -26,6 +27,3 @@
 - [Sketch + OSC Messenger Example]()
 - Create "apps" folder in Cinder folder
 - Drop examples into "apps" folder
-
-### Web
-- Use Firefox and WebGL
