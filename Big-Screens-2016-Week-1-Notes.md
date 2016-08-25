@@ -24,17 +24,12 @@ Prysm Screen
 
 *****
 ### What resources are available to you?
-- Floorplan and to-scale layout of the screen
-- AfterEffects and Final Cut Pro templates for video
-- Cinder Video Player
-- Basic examples for Processing (Java), OF and Cinder
+- Google Drive >> Utils2016
+- [Getting Started](https://github.com/ITPNYU/BigScreens/wiki/Get-Started-With-Technology)
 
 *****
 
 [Past Projects](http://itp.nyu.edu/varwiki/BigScreens/TheOthers)
-
-****
-The Residents! and ???
 
 *****
 ### Big Screens is a Medium and a Site
