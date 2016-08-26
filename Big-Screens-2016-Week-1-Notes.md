@@ -100,18 +100,11 @@ Prysm Screen
 * Dance party?
 * Banquet?
 
-
 ***
 Break for Flashmob Exercise
 ***
+
 ### 100 Images Assignment | [Guidelines](https://github.com/ITPNYU/BigScreens/wiki/100-Images:-Approaches-To-Consider)
-
-### Architecture of the Screen
-* Dimensions. Proportions. [Column Layout.](http://itp.nyu.edu/varwiki/BigScreens/Columns)
-* Defining Space
-* Orientation
-* Depth
-* Scale
-* Animation
-* Color (Light)
-
+- [Column Layout](http://itp.nyu.edu/varwiki/BigScreens/Columns)
+- man_on_screen.psd in Utils2016>>Layouts
+- gallery.pde in Utils2016>>Tools>>gallery
