@@ -1,10 +1,13 @@
 ## Tech specs for testing images:
 - In your dropbox folder, organize 100 images into 10 folders of 10 images each.
 - Formats: PNGs, JPGS, GIFs are fine. No TIFs.
-- Dimensions are 11520 x 1080 pixels.
+- Dimensions are 11520 x 1080 pixels, 947 of which are visible.
 - Again, 2/3rds size and 1/2 size look fine.
-- Remember bottom 130-ish pixels are cut off.
-- [See Column Layout](http://itp.nyu.edu/varwiki/BigScreens/Columns)
+
+## Resources
+- [Column Layout](http://itp.nyu.edu/varwiki/BigScreens/Columns)
+- Layout images using *man_on_screen.psd* in _Utils2016>>Layouts_
+- Test images using *gallery.pde* in _Utils2016>>Tools>>gallery_
 
 ### 1. Try the opposite of what you’re going for.
 - Because you never know.
