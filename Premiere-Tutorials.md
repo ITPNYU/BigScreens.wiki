@@ -1,5 +1,7 @@
 ### INTRO TO PREMIERE TUTORIAL:
 
+####Note: Maximum Resolution for Premiere Pro is 10,240 × 8,192.
+
 ####CC 2015:
    * https://www.youtube.com/watch?v=Bg8-83heFRM
 
