@@ -11,12 +11,14 @@
 - H.264 does not support the resolution we need!
 - Rendering out to 50% resolution looks fine in highly textured / "photo-realistic" video 
 - **IMPORTANT** Render a 10s clip for testing before rendering your whole timeline
+
 ####Tutorials
 - [Tips for Shooting Video](https://github.com/ITPNYU/BigScreens/wiki/Tips-for-shooting-video)
 - [Stitching Videos Tutorial](https://github.com/ITPNYU/BigScreens/wiki/Stitching-Videos)
 - [After Effects Tutorial](https://github.com/ITPNYU/BigScreens/wiki/After-Effects-Tutorials)
 - [After Effects + Premier Tutorial](https://github.com/ITPNYU/BigScreens/wiki/Premiere-Tutorials)
 - [Cinder + Final Cut Pro Tutorial](https://github.com/ITPNYU/BigScreens/wiki/Cinder-or--oF-and--Final-Cut-Pro-rendering-tips)
+
 ####Rendering + Playing
 - After Effects Rendering Template in _Utils2016>>Templates>>Adobe After Effects_
 - App for Playing Video in _Utils2016>>MoviePlayer_
