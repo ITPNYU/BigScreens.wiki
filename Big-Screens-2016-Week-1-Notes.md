@@ -62,7 +62,7 @@ Prysm Screen
 * Fur, leather, skin, vomit
 * Granite, marble, wood, chrome, gold
 * Computer Graphics, Inks, Oil painting, Photorealistic
-* Projects: [Inkscapes](https://vimeo.com/63057579)
+* Projects: [Inkscapes](https://vimeo.com/63057579) | [Trials & Triangulations](https://vimeo.com/123984299)
 
 ### Big Screens Magnifies Time
 * Bill Viola: [The Greeting](https://www.youtube.com/watch?v=Dg0IyGUVXaQ&list=PLWVIGsyLCc9UFP-UP5biC6BOilF0VLzd8) | [Emergence](https://www.youtube.com/watch?v=RTPf6mHKYD0)
