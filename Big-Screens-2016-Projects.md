@@ -6,7 +6,7 @@
    * 10:30-11:30AM:
    * 11:30-12:30PM: 
    * 12:30-1:30PM: 
-   * 1:30-2:30PM: 
+   * 1:30-2:30PM: Marcela & Jonnie
    * 2:30-3:30PM: 
    * 3:30-4:30PM: Peiyu & Yiting
    * 4:30-5:30PM: Franklin & Phil
