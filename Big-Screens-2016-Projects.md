@@ -1,4 +1,5 @@
 # Project Blogs
+   * Your team: [Link to blog]()
 
 # 100 Images @IAC
 ### Fri Sep 16
