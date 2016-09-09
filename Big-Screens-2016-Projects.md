@@ -3,7 +3,7 @@
 # 100 Images @IAC
 ### Fri Sep 16
    * 9:30-10:30AM: 
-   * 10:30-11:30AM:
+   * 10:30-11:30AM:Xiwei&Dhruv
    * 11:30-12:30PM: Lisa & Aaron
    * 12:30-1:30PM: Katie & KC
    * 1:30-2:30PM: Marcela & Jonnie
