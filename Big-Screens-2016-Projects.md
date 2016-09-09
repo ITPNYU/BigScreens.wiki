@@ -5,7 +5,7 @@
    * 9:30-10:30AM: 
    * 10:30-11:30AM:
    * 11:30-12:30PM: Lisa & Aaron
-   * 12:30-1:30PM: 
+   * 12:30-1:30PM: Katie & KC
    * 1:30-2:30PM: Marcela & Jonnie
    * 2:30-3:30PM: 
    * 3:30-4:30PM: Peiyu & Yiting
