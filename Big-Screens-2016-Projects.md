@@ -5,7 +5,7 @@
 ### Fri Sep 16
    * 9:30-10:30AM:Lisa & Aaron 
    * 10:30-11:30AM:Xiwei&Dhruv
-   * 11:30-12:30PM: 
+   * 11:30-12:30PM: FY&Quest
    * 12:30-1:30PM: Katie & KC
    * 1:30-2:30PM: Marcela & Jonnie
    * 2:30-3:30PM: Yao & Carrie
