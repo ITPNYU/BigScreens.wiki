@@ -1,5 +1,7 @@
 # Project Blogs
    * Your team: [Link to blog]()
+   * Aaron and Lisa: [Aaron & Lisa](http://lmj.io/category/fall2016/big-screens/)
+
 
 # 100 Images @IAC
 ### Fri Sep 16
