@@ -4,7 +4,7 @@
    * FY and Quest: [FY & Quest](http://http://www.questkennelly.com/index.php/big-screens/)
    * Katie and KC: [KT & KC] (http://kclathrop.com/category/big-screens/)
 
-# 100 Images @IAC
+# Fri Sep 16 100 Images @IAC
 ### Fri Sep 16
    * 9:30-10:30AM:Lisa & Aaron 
    * 10:30-11:30AM:Xiwei&Dhruv
