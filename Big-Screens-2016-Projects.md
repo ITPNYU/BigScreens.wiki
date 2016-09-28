@@ -5,9 +5,9 @@
    * Katie and KC: [KT & KC] (http://kclathrop.com/category/big-screens/)
 
 # Fri Sep 30 Tutorials @ITP
-   * 3:20-4:20PM: Everyone required to attend.
-   * 4:30 - 5:30PM: After Effects with Tanya
+   * 3:20 - 4:30PM: After Effects with Tanya
       * Sign-up your team here
+   * 4:30 - 5:30PM: For everyone!
    * 5:30 - 6:30PM: Cinema 4D with Craig 
       * Sign-up your team here
 
