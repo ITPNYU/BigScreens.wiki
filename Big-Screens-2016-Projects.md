@@ -9,7 +9,7 @@
       * Sign-up your team here
    * 4:30 - 5:30PM: For everyone!
    * 5:30 - 6:30PM: Cinema 4D with Craig 
-      * Sign-up your team here
+      * Jonnie
 
 # Fri Sep 16 100 Images @IAC
 ### Fri Sep 16
