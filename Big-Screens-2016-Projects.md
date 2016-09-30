@@ -7,11 +7,13 @@
 # Fri Sep 30 Tutorials @ITP
    * 3:20 - 4:30PM: After Effects with Tanya
       * Yiting & Peiyu
+      * Yao @ Yue
    * 4:30 - 5:30PM: For everyone!
    * 5:30 - 6:30PM: Cinema 4D with Craig 
       * Jonnie, Dhruv
       * Aaron, Lisa
       * Yiting & Peiyu
+      * Yao & Yue
 
 
 # Fri Sep 16 100 Images @IAC
