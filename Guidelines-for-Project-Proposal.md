@@ -10,10 +10,6 @@
 ### Raw Emotion Keywords
 - What feelings do you want to provoke / evoke in the audience?
 
-### Rough Storyboard
-- Give us a sketch of the beginning, middle end.
-- Draw the storygraph with approximate timings.
-
 ### Rough Storygraph
 * Here is an example Storygraph Analysis of "The Watch" from Pulp Fiction. [Analysis](https://docs.google.com/spreadsheets/u/1/d/1962Blhz4DFFgRhBnF6-shHaEK6Zeb1YWPUtEOC-0fxk/htmlview?pli=1) | [Video of The Watch](https://www.youtube.com/watch?v=OVxl__61vKI)
 * What is the overall shape of your rollercoaster ride? Include a graph of your rollercoaster.
