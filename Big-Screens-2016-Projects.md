@@ -18,7 +18,7 @@
          * Team 2 phil&frankline
       * 2-4PM
          * Marcela & Jonnie
-         * Team 2
+         * Lisa & Aaron
 
 # Fri Sep 30 Tutorials @ITP
    * 3:20 - 4:30PM: After Effects with Tanya
