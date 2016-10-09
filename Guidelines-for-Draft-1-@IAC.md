@@ -9,6 +9,7 @@ For example if you haven’t decided whether to use video, animation or a combin
 
 If you’re most concerned about narrative and story, take 2-3 storyboard versions and set each to a timeline so you can experience a few different versions of your project in real-time.
 
+### Logistical Details
    * Upload your content to your Google Drive folder.
    * Bring your content on an external USB drive as a back-up.
    * Bring your laptop/charger - oftentimes you can make changes and test new iterations on the spot.
