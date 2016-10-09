@@ -14,8 +14,8 @@
          * Team 2
    * Friday Oct 14
       * Noon-2PM
-         * Team 1
-         * Team 2
+         * Team 1 drhuv&xiwei
+         * Team 2 phil&frankline
       * 2-4PM
          * Marcela & Jonnie
          * Team 2
