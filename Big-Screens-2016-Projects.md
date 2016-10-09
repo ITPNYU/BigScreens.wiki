@@ -17,7 +17,7 @@
          * Team 1
          * Team 2
       * 2-4PM
-         * Team 1
+         * Marcela & Jonnie
          * Team 2
 
 # Fri Sep 30 Tutorials @ITP
