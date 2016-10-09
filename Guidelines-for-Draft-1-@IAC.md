@@ -2,7 +2,7 @@
 
 Make something fullscreen.
 
-##### Brainstorm 20 questions you have about your project. Pick the #1 question that’s keeping you up at night, the #1 question that’s preventing you from moving forward with your project and use that to guide what you make to test at IAC this week.
+#### Brainstorm 20 questions you have about your project. Pick the #1 question that’s keeping you up at night, the #1 question that’s preventing you from moving forward with your project and use that to guide what you make to test at IAC this week.
 
 ### 2 Examples
 For example if you haven’t decided whether to use video, animation or a combination of both, mock-up a few key scenes (5-10 seconds) from your storyboard in each style.
