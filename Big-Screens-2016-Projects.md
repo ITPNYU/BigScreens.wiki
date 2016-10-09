@@ -4,6 +4,22 @@
    * FY and Quest: [FY & Quest](http://www.questkennelly.com/index.php/big-screens/)
    * Katie and KC: [KT & KC] (http://kclathrop.com/category/big-screens/)
 
+# Thu/Fri Sep Oct 13/14 @IAC
+   * Thursday Oct 13
+      * Noon-2PM
+         * Team 1
+         * Team 2
+      * 2-4PM
+         * Team 1
+         * Team 2
+   * Friday Oct 14
+      * Noon-2PM
+         * Team 1
+         * Team 2
+      * 2-4PM
+         * Team 1
+         * Team 2
+
 # Fri Sep 30 Tutorials @ITP
    * 3:20 - 4:30PM: After Effects with Tanya
       * Yiting & Peiyu
