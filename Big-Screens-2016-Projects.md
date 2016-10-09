@@ -7,7 +7,7 @@
 # Thu/Fri Sep Oct 13/14 @IAC
    * Thursday Oct 13
       * Noon-2PM
-         * Team 1
+         * Team 1 KC & KT
          * Team 2
       * 2-4PM
          * Team 1
