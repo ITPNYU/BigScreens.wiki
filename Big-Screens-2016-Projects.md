@@ -10,7 +10,7 @@
          * Team 1 KC & KT
          * Team 2 Yao & Carrie
       * 2-4PM
-         * Team 1
+         * Team 1 Peiyu & Yiting
          * Team 2
    * Friday Oct 14
       * Noon-2PM
