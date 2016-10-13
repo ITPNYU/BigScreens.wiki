@@ -11,7 +11,7 @@
          * Team 2 Yao & Carrie
       * 2-4PM
          * Team 1 Peiyu & Yiting
-         * Team 2
+         * Team 2 Quest and FY
    * Friday Oct 14
       * Noon-2PM
          * Team 1 drhuv&xiwei
