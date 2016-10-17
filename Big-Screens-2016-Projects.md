@@ -9,8 +9,8 @@
       * Team 1: Aaron & Lisa
       * Team 2
    * 12-1:30PM
-      * Team 1
-      * Team 2
+      * Peiyu & Yiting
+      * Yao & Carrie
    * 1:30-3PM
       * Phil & Franklin
       * Xiwei & Dhruv
