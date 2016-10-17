@@ -6,7 +6,7 @@
 
 # Fri Oct 21 @IAC
    * 10:30-12PM
-      * Team 1
+      * Team 1: Aaron & Lisa
       * Team 2
    * 12-1:30PM
       * Team 1
