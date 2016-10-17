@@ -5,16 +5,16 @@
    * Katie and KC: [KT & KC] (http://kclathrop.com/category/big-screens/)
 
 # Fri Oct 21 @IAC
-   * 11-12:30PM
+   * 10:30-12PM
       * Team 1
       * Team 2
-   * 12:30-1:00PM
+   * 12-1:30PM
       * Team 1
       * Team 2
-   * 1-2:30PM
+   * 1:30-3PM
       * Team 1
       * Team 2
-   * 2:30-4:00PM
+   * 3-4:30PM
       * Team 1
       * Team 2
 
