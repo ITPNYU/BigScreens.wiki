@@ -13,7 +13,7 @@
       * Team 2
    * 1:30-3PM
       * Phil & Franklin
-      * Team 2
+      * Xiwei & Dhruv
    * 3-4:30PM
       * KT & KC
       * Team 2
