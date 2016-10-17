@@ -15,7 +15,7 @@
       * Team 1
       * Team 2
    * 3-4:30PM
-      * Team 1
+      * KT & KC
       * Team 2
 
 # Thu/Fri Oct 13/14 @IAC
