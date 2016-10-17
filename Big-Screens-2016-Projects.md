@@ -16,7 +16,7 @@
       * Xiwei & Dhruv
    * 3-4:30PM
       * KT & KC
-      * Team 2
+      * Marcela & Jonnie
 
 # Thu/Fri Oct 13/14 @IAC
    * Thursday Oct 13
