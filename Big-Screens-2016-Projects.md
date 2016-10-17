@@ -12,7 +12,7 @@
       * Team 1
       * Team 2
    * 1:30-3PM
-      * Team 1
+      * Phil & Franklin
       * Team 2
    * 3-4:30PM
       * KT & KC
