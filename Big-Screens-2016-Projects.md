@@ -5,18 +5,18 @@
    * Katie and KC: [KT & KC] (http://kclathrop.com/category/big-screens/)
 
 # Fri Oct 21 @IAC
-   * 9:15-10:45AM
+   * 10:45-12:15PM
       * Team 1: Aaron & Lisa
       * Team 2: Dhruv & Xiwei
-   * 10:45-12:15PM
+   * 12:15-1:45PM
       * Peiyu & Yiting
       * Yao & Carrie
-   * 12:15-1:45PM
-      * Phil & Franklin
-      * 
    * 3:15-4:45PM
       * KT & KC
       * Marcela & Jonnie
+   * 4:45-6:15PM
+      * Phil & Franklin
+      * Team 2
 
 # Thu/Fri Oct 13/14 @IAC
    * Thursday Oct 13
