@@ -7,13 +7,13 @@
 # Fri Oct 21 @IAC
    * 10:30-12PM
       * Team 1: Aaron & Lisa
-      * Team 2
+      * Team 2: Dhruv & Xiwei
    * 12-1:30PM
       * Peiyu & Yiting
       * Yao & Carrie
    * 1:30-3PM
       * Phil & Franklin
-      * Xiwei & Dhruv
+      * 
    * 3-4:30PM
       * KT & KC
       * Marcela & Jonnie
