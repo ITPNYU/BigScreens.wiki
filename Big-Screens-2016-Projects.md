@@ -17,6 +17,9 @@
    * 3-4:30PM
       * KT & KC
       * Marcela & Jonnie
+   * 4:30-6PM
+      * Team 1
+      * Team 2
 
 # Thu/Fri Oct 13/14 @IAC
    * Thursday Oct 13
