@@ -16,7 +16,7 @@
       * Marcela & Jonnie
    * 4:45-6:15PM
       * Phil & Franklin
-      * Team 2
+      * Quest & FY
 
 # Thu/Fri Oct 13/14 @IAC
    * Thursday Oct 13
