@@ -4,6 +4,20 @@
    * FY and Quest: [FY & Quest](http://www.questkennelly.com/index.php/big-screens/)
    * Katie and KC: [KT & KC] (http://kclathrop.com/category/big-screens/)
 
+# Fri Oct 28 @IAC
+   * 10:45-12:15PM
+      * Team 1: 
+      * Team 2: 
+   * 12:15-1:45PM
+      * Team 1: 
+      * Team 2: 
+   * 1:45-3:15PM
+      * Team 1: 
+      * Team 2: 
+   * 3:15-4:45PM
+      * Team 1: 
+      * Team 2: 
+
 # Fri Oct 21 @IAC
    * 10:45-12:15PM
       * Team 1: Aaron & Lisa
