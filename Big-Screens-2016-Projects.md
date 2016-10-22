@@ -15,7 +15,7 @@
       * Team 1: Peiyu & Yiting
       * Team 2: 
    * 3:15-4:45PM
-      * Team 1: 
+      * Team 1: Lisa & Aaron
       * Team 2: 
 
 # Fri Oct 21 @IAC
