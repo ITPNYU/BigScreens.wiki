@@ -6,7 +6,7 @@
 
 # Fri Oct 28 @IAC
    * 10:45-12:15PM
-      * Team 1: 
+      * Team 1: xiwei drhuv
       * Team 2: 
    * 12:15-1:45PM
       * Team 1: 
