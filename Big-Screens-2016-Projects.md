@@ -9,8 +9,8 @@
       * Team 1: xiwei drhuv
       * Team 2: 
    * 12:15-1:45PM
-      * Team 1: 
-      * Team 2: 
+      * Team 1: Katie & KC
+      * Team 2: Carrie & Yao
    * 1:45-3:15PM
       * Team 1: Peiyu & Yiting
       * Team 2: 
