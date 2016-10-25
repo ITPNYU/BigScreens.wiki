@@ -13,7 +13,7 @@
       * Team 2: Carrie & Yao
    * 1:45-3:15PM
       * Team 1: Peiyu & Yiting
-      * Team 2: 
+      * Team 2: Franklin & Phil
    * 3:15-4:45PM
       * Team 1: Lisa & Aaron
       * Team 2: 
