@@ -7,7 +7,7 @@
 # Fri Oct 28 @IAC
    * 10:45-12:15PM
       * Team 1: xiwei drhuv
-      * Team 2: 
+      * Team 2: FY & Q
    * 12:15-1:45PM
       * Team 1: Katie & KC
       * Team 2: Carrie & Yao
