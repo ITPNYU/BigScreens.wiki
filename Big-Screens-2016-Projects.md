@@ -16,7 +16,7 @@
       * Team 2: Franklin & Phil
    * 3:15-4:45PM
       * Team 1: Lisa & Aaron
-      * Team 2: 
+      * Team 2: Jonnie & Marcela
 
 # Fri Oct 21 @IAC
    * 10:45-12:15PM
