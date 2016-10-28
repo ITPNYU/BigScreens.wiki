@@ -12,8 +12,8 @@
       * Team 1: 
       * Team 2: 
    * 1:45-3:15PM
-      * Team 1: 
-      * Team 2: 
+      * Team 1: KC & KT 
+      * Team 2: Carrie & Yao
    * 3:15-4:45PM
       * Team 1: 
       * Team 2: 
