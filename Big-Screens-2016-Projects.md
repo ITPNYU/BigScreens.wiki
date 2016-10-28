@@ -15,7 +15,7 @@
       * Team 1: KC & KT 
       * Team 2: Carrie & Yao
    * 3:15-4:45PM
-      * Team 1: 
+      * Team 1: Lisa & Aaron
       * Team 2: 
 
 # Fri Oct 28 @IAC
