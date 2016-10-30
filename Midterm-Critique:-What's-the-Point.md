@@ -1,5 +1,5 @@
 # Goal
-### Full 3 minutes. All 3 screens.
+### Fullscreen for 3 minutes.
 A rough draft of your piece (beginning-middle-end) for our guests critics to react to and provide feedback on. 
 
 # Show versus Tell
