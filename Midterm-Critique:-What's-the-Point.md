@@ -9,7 +9,10 @@ You won't be presenting your idea to the critics. If you have big gaps in your p
 - The concept: What's the point of it?
 - If there's interaction, why are people going to interact? What's the incentive? What's the pay-off? 
 - If there's a performance, act it out even if your performers aren't going to be at the critique.
-- Emotional arc.
+- Visual style.
+- Narrative content and arc.
+- Emotional content and arc.
+- Timing and pacing.
 
 # Get Answers To Your Burning Questions
 If you have questions about specific aspects of your piece, try it one way and get feedback.
