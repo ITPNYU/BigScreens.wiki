@@ -16,7 +16,7 @@
       * Team 2: Carrie & Yao
    * 3:15-4:45PM
       * Team 1: Lisa & Aaron
-      * Team 2: 
+      * Team 2: xiwei & dhruv
 
 # Fri Oct 28 @IAC
    * 10:45-12:15PM
