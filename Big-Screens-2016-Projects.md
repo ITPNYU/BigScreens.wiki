@@ -10,7 +10,7 @@
       * Team 2: 
    * 12:15-1:45PM
       * Team 1: Perry & Yiting
-      * Team 2: 
+      * Team 2: Marcela & Jonnie
    * 1:45-3:15PM
       * Team 1: KC & KT 
       * Team 2: Carrie & Yao
