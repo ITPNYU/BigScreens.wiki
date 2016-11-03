@@ -5,9 +5,6 @@
    * Katie and KC: [KT & KC] (http://kclathrop.com/category/big-screens/)
 
 # Thur Nov 3 @IAC
-   * 10:45-12:15PM
-      * Team 1: 
-      * Team 2: 
    * 12:15-1:45PM
       * Team 1: Perry & Yiting
       * Team 2: Marcela & Jonnie
