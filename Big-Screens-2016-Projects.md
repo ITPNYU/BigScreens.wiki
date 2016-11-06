@@ -15,7 +15,7 @@
       * Team 1: 
       * Team 2: 
    * 3:15-4:45PM
-      * Team 1: 
+      * Team 1: Aaron and Lisa
       * Team 2: 
 
 # Thur Nov 3 @IAC
