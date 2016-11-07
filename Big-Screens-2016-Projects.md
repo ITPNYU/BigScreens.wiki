@@ -6,7 +6,7 @@
 
 # Fri Nov 11 @IAC
    * 10:45-12:15PM
-      * Team 1: 
+      * Team 1: X & D
       * Team 2: 
    * 12:15-1:45PM
       * Team 1: 
