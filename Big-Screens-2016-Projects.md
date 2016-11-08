@@ -12,7 +12,7 @@
       * Team 1: 
       * Team 2: 
    * 1:45-3:15PM
-      * Team 1: 
+      * Team 1: Peiyu & Yiting
       * Team 2: 
    * 3:15-4:45PM
       * Team 1: Aaron and Lisa
