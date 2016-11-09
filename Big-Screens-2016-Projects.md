@@ -9,11 +9,11 @@
       * Team 1: X & D
       * Team 2: 
    * 12:15-1:45PM
-      * Team 1: P & F
+      * Team 1:
       * Team 2: 
    * 1:45-3:15PM
       * Team 1: Peiyu & Yiting
-      * Team 2: 
+      * Team 2: P & F
    * 3:15-4:45PM
       * Team 1: Aaron and Lisa
       * Team 2: 
