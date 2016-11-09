@@ -9,7 +9,7 @@
       * Team 1: X & D
       * Team 2: 
    * 12:15-1:45PM
-      * Team 1: 
+      * Team 1: P & F
       * Team 2: 
    * 1:45-3:15PM
       * Team 1: Peiyu & Yiting
