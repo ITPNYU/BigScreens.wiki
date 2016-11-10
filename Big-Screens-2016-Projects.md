@@ -16,7 +16,7 @@
       * Team 2: P & F
    * 3:15-4:45PM
       * Team 1: Aaron and Lisa
-      * Team 2: 
+      * Team 2: FY and Quest
 
 # Thur Nov 3 @IAC
    * 12:15-1:45PM
