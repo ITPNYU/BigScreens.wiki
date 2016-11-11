@@ -7,7 +7,7 @@
 # Fri Nov 11 @IAC
    * 10:45-12:15PM
       * Team 1: X & D
-      * Team 2: 
+      * Team 2: M & J
    * 12:15-1:45PM
       * Team 1:KT & KC
       * Team 2: Carrie and yao
