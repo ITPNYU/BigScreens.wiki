@@ -4,6 +4,23 @@
    * FY and Quest: [FY & Quest](http://www.questkennelly.com/index.php/big-screens/)
    * Katie and KC: [KT & KC] (http://kclathrop.com/category/big-screens/)
 
+# Fri Nov 18 @IAC
+
+   * 12:30-2PM
+      * Sign up here
+      * Sign up here
+   * 2-3:30PM
+      * Sign up here
+      * Sign up here
+   * 3:30-5PM
+      * Sign up here
+      * Sign up here
+   * 5PM Load-in time for all other projects
+      * Sign up here
+      * Sign up here
+      * Sign up here
+      * Sign up here
+
 # Fri Nov 11 @IAC
    * 10:45-12:15PM
       * Team 1: X & D
