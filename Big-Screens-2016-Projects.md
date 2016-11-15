@@ -11,7 +11,7 @@
       * Sign up here
    * 2-3:30PM
       * Lisa & Aaron
-      * Sign up here
+      * Y&Y
    * 3:30-5PM
       * KT & KC
       * Dhruv & Xiwei
