@@ -10,7 +10,7 @@
       * Sign up here
       * Sign up here
    * 2-3:30PM
-      * Sign up here
+      * Lisa & Aaron
       * Sign up here
    * 3:30-5PM
       * KT & KC
