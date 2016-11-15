@@ -14,7 +14,7 @@
       * Sign up here
    * 3:30-5PM
       * KT & KC
-      * Sign up here
+      * Dhruv & Xiwei
    * 5PM Load-in time for all other projects
       * Marcela & Jonnie
       * Sign up here
