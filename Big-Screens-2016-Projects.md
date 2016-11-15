@@ -13,7 +13,7 @@
       * Sign up here
       * Sign up here
    * 3:30-5PM
-      * Sign up here
+      * KT & KC
       * Sign up here
    * 5PM Load-in time for all other projects
       * Marcela & Jonnie
