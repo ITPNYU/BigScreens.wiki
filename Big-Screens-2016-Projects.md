@@ -8,7 +8,7 @@
 
    * 12:30-2PM
       * Sign up here
-      * Sign up here
+      * P & F
    * 2-3:30PM
       * Lisa & Aaron
       * Y&Y
