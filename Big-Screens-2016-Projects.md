@@ -16,7 +16,7 @@
       * Sign up here
       * Sign up here
    * 5PM Load-in time for all other projects
-      * Sign up here
+      * Marcela & Jonnie
       * Sign up here
       * Sign up here
       * Sign up here
