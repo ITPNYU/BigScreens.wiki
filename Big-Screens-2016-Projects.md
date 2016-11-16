@@ -17,7 +17,7 @@
       * Dhruv & Xiwei
    * 5PM Load-in time for all other projects
       * Marcela & Jonnie
-      * Sign up here
+      * Yiting & Peiyu
       * Sign up here
       * Sign up here
 
