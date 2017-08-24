@@ -1,0 +1,12 @@
+# Project Blogs
+   * Your team: [Link to blog]()
+
+# Fri Sep 22 100 Images @IAC
+   * 9-10AM:
+   * 10-11AM:
+   * 11-12PM:
+   * 12-1PM:
+   * 1-2PM:
+   * 2-3PM:
+   * 3-4PM:
+   * 4-5PM:
