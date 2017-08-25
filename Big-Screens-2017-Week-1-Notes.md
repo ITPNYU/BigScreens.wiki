@@ -14,13 +14,12 @@ Prysm Screen
 - First 5 weeks: Brainstorming
 - Week 5: Technical workshops
 - Week 6 : Hello First Draft!
-- Weeks 7: Hello Second Draft
-- Weeks 8 and 10 are Mid-term Critique?? Draft of your project.
-- Week 9 and 11: Revisions
+- Weeks 7: Mid-term Critique
+- Weeks 8-11: Execute!
 - Week 11: Dress Rehearsal
 - THANKSGIVING
-- Week 12: Field Trip to IFP
-- Week 13: Dec 9th SHOW!
+- Week 12: Final Sanity Check! (Thursday)
+- Week 13: Dec 8th SHOW!
 - Week 14: Post-mortem
 
 *****
