@@ -24,7 +24,7 @@ Prysm Screen
 
 *****
 ### What resources are available to you?
-- Google Drive >> Utils2016
+- Google Drive >> Utils2017
 - [Getting Started](https://github.com/ITPNYU/BigScreens/wiki/Get-Started-With-Technology)
 
 *****
