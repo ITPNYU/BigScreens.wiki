@@ -102,7 +102,11 @@ Prysm Screen
 * Banquet?
 
 ***
-Break for Flashmob Exercise
+## An Exercise in Abstract Storytelling
+   * Walk the space
+   * Hear the space
+   * Feel the time
+   * Flashmob Prototyping
 ***
 
 ### 100 Images Assignment | [Guidelines](https://github.com/ITPNYU/BigScreens/wiki/100-Images:-Approaches-To-Consider)
