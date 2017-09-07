@@ -99,7 +99,7 @@ Prysm Screen
 * Banquet?
 
 ***
-### Question to think about when watching past projects: What do you actually remember?
+### What do you actually remember? What do you want people to remember?
 1. Feelings?
 1. Images?
 1. Moments?
@@ -107,19 +107,58 @@ Prysm Screen
 1. Shock?
 1. Boredom?
 
-#### What do you want people to remember about your piece?
-
 ***
-### Big Screens = Time-Space Continuum
+### Big Screens and the Time-Space Continuum || Architecture as a Time-based Medium
+
+> Because you can't see everything there is no such thing as simultaneous in this space.
+
+> Space means time.
+
 * An opportunity to play with time expressed through space: Parthenon Frieze of [The 12 Labors of Hercules](https://upload.wikimedia.org/wikipedia/commons/4/48/Twelve_Labours_Altemps_Inv8642.jpg) | [Rauschenberg](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png) | [Breathe Life In](https://vimeo.com/37045155)
 
-#### Architecture as a Time-based Medium
+#### What does time feel like in this space?
 
-***
-### Embodying the Space-Time Continuum: What does time feel like in this space?
-   * Walk the space
-   * Hear the space
-   * Feel the time
+##### Ex: Feel the time.
+1. Everyone set the stopwatch on your phone.
+1. Lay down close your eyes. 
+1. Sit up when you think it's been 3 minutes. 
+1. Write down the actual time. 
+1. Be quiet. 
+
+##### Ex: Walk the space.
+* How many steps does it take to cross the space?
+* How many steps does it take to go from the back of the space to the screen? At the shallowest point? At the deepest point?
+* How many steps around the perimeter?
+
+##### Ex: Time the space.
+* How much time does it take to walk the space?
+* How slow would you need to go to cross the space in 3 minutes? A. 2 feet every 3 seconds.
+* What feels fast, what feels slow?
+
+Everyone stand in the middle/center of the space.
+
+3 volunteers:
+1. Run as fast as you can.
+1. Walk normally. 
+1. Crawl on your hands and knees like you're dying. 
+
+Everyone else, estimate the amount of time it will take for each person to cross the space on your index card. Read it out loud for the group. 
+
+What's the real time? (Keep timing the crawler.) 
+
+Try R-front and then L-back for Run and Walk. 
+Crawler keep crawling. 
+
+Everyone move to right where the crawler is. 
+
+Does it feel slower or faster?
+
+How does it feel for the movers? As where the people are changes?
+
+Is it different? Having the 3 simultaneously?
+
+Does the crawler feel slower alone or with the others?
+
 
 ***
 ### Big Screens is an Exercise in Abstract Storytelling
