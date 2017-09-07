@@ -114,23 +114,84 @@ Prysm Screen
 
 > Space means time.
 
-* An opportunity to play with time expressed through space: Parthenon Frieze of [The 12 Labors of Hercules](https://upload.wikimedia.org/wikipedia/commons/4/48/Twelve_Labours_Altemps_Inv8642.jpg) | [Rauschenberg](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png) | [Breathe Life In](https://vimeo.com/37045155)
+##### Playing with time expressed through space.
+   * Parthenon Frieze of [The 12 Labors of Hercules](https://upload.wikimedia.org/wikipedia/commons/4/48/Twelve_Labours_Altemps_Inv8642.jpg)
+   * [Rauschenberg](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png) 
+   * Project: [Breathe Life In](https://vimeo.com/37045155)
+
+But you can think of any immersive, architectural space as a narrative that unfolds over time because architecture is meant to be walked through. The line of sight is the arc of reveal. At any one moment, what can you see? What can't you see? What emerges over time? What disappears over time? Even a piece of architecture as basic as a hallway as a narrative arc.
+
+##### The Epic of Gilgamesh | [Wikipedia](https://en.m.wikipedia.org/wiki/Epic_of_Gilgamesh?wprov=sfti1)
+   * Earliest work of literature still read today.
+   * Babylonian text engraved on 12 stone tablets in the 18thC B.C.
+   * Hero-Epic about a King Gilgamesh and his friendship with Enkidu, the yin to his yang.
+   * Enkidu has just died, sentenced to death by the Gods as punishment for a crime they committed together.
+   * Gilgamesh's next heroic task is to pass through Mount Mashu before the sun comes out and fries him like an egg.
+   * The mountain pass is 12 leagues or 36 miles! He cannot stop. He does not have squeezy gels to keep him going.
+
+> Along the Road of the Sun he journeyed—
+> one league he traveled …,
+> dense was the darkness, light there was none.
+> Neither what lies ahead nor behind does it allow him to see. 
+>
+> Two leagues he traveled …,
+> dense was the darkness, light there was none,
+> neither what lies ahead nor behind does it allow him to see.
+>
+> Three leagues he traveled …,
+> dense was the darkness, light there was none,
+> neither what lies ahead nor behind does it allow him to see.
+>
+> Four leagues he traveled …,
+> dense was the darkness, light there was none,
+> neither what lies ahead nor behind does it allow him to see.
+>
+> Five leagues he traveled …,
+> dense was the darkness, light there was none,
+> neither what lies ahead nor behind does it allow him to see.
+>
+> Six leagues he traveled …,
+> dense was the darkness, light there was none,
+> neither what lies ahead nor behind does it allow him to see.
+>
+> Seven leagues he traveled …,
+> dense was the darkness, light there was none,
+> neither what lies ahead nor behind does it allow him to see.
+>
+> Eight leagues he traveled …,
+> dense was the darkness, light there was none,
+> neither what lies ahead nor behind does it allow him to see.
+>
+> Nine leagues he traveled …,
+> dense was the darkness, light there was none,
+> neither what lies ahead nor behind does it allow him to see.
+>
+> Ten leagues he traveled …,
+> dense was the darkness, light there was none,
+> neither what lies ahead nor behind does it allow him to see.
+>
+> Eleven leagues he traveled and came out before the sun(rise)
+>
+> Twelve leagues he traveled and it grew brilliant. 
+
+* Dramatic hallway.
+* Showing not telling.
 
 #### What does time feel like in this space?
 
-##### Ex: Feel the time.
+##### Exercise: Feel the time.
 1. Everyone set the stopwatch on your phone.
 1. Lay down close your eyes. 
 1. Sit up when you think it's been 3 minutes. 
 1. Write down the actual time. 
 1. Be quiet. 
 
-##### Ex: Walk the space.
+##### Exercise: Walk the space.
 * How many steps does it take to cross the space?
 * How many steps does it take to go from the back of the space to the screen? At the shallowest point? At the deepest point?
 * How many steps around the perimeter?
 
-##### Ex: Time the space.
+##### Exercise: Time the space.
 * Questions:
    * How much time does it take to walk the space?
    * How slow would you need to go to cross the space in 3 minutes? A. 2 feet every 3 seconds.
