@@ -124,7 +124,7 @@ But you can think of any immersive, architectural space as a narrative that unfo
 ##### The Epic of Gilgamesh | [Wikipedia](https://en.m.wikipedia.org/wiki/Epic_of_Gilgamesh?wprov=sfti1)
    * Earliest work of literature still read today.
    * Babylonian text engraved on 12 stone tablets in the 18thC B.C.
-   * Hero-Epic about a King Gilgamesh and his friendship with Enkidu, the yin to his yang.
+   * Hero-Epic about a King Gilgamesh and his friendship with Enkidu, his antithesis, the yin to his yang.
    * Enkidu has just died, sentenced to death by the Gods as punishment for a crime they committed together.
    * Gilgamesh's next heroic task is to pass through Mount Mashu before the sun comes out and fries him like an egg.
    * The mountain pass is 12 leagues or 36 miles! He cannot stop. He does not have squeezy gels to keep him going.
