@@ -68,9 +68,6 @@ Prysm Screen
 * Bill Viola: [The Greeting](https://www.youtube.com/watch?v=Dg0IyGUVXaQ&list=PLWVIGsyLCc9UFP-UP5biC6BOilF0VLzd8) | [Emergence](https://www.youtube.com/watch?v=RTPf6mHKYD0)
 * Projects: [Pinball 1973](http://itp.fengyizhu.com/Pinball1973/)
 
-### Big Screens = Time-Space Continuum
-* An opportunity to play with time expressed through space: Parthenon Frieze of [The 12 Labors of Hercules](https://upload.wikimedia.org/wikipedia/commons/4/48/Twelve_Labours_Altemps_Inv8642.jpg) | [Rauschenberg](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png) | [Breathe Life In](https://vimeo.com/37045155)
-
 ### Interaction & Audience Participation
 * [Claptime](https://vimeo.com/2542561)
 * [Splat!](https://vimeo.com/61396508)
@@ -102,14 +99,65 @@ Prysm Screen
 * Banquet?
 
 ***
-## An Exercise in Abstract Storytelling
+### Question to think about when watching past projects: What do you actually remember?
+1. Feelings?
+1. Images?
+1. Moments?
+1. Sounds?
+1. Shock?
+1. Boredom?
+
+#### What do you want people to remember about your piece?
+
+***
+### Big Screens = Time-Space Continuum
+* An opportunity to play with time expressed through space: Parthenon Frieze of [The 12 Labors of Hercules](https://upload.wikimedia.org/wikipedia/commons/4/48/Twelve_Labours_Altemps_Inv8642.jpg) | [Rauschenberg](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png) | [Breathe Life In](https://vimeo.com/37045155)
+
+#### Architecture as a Time-based Medium
+
+***
+### Embodying the Space-Time Continuum: What does time feel like in this space?
    * Walk the space
    * Hear the space
    * Feel the time
-   * Flashmob Prototyping
-***
 
-### 100 Images Assignment | [Guidelines](https://github.com/ITPNYU/BigScreens/wiki/100-Images:-Approaches-To-Consider)
+***
+### Big Screens is an Exercise in Abstract Storytelling
+> Because the scale distorts both time and space, you don't see things for what they are but what they represent. 
+
+#### Warmup: Get comfortable moving. 
+* Divide in 2 groups and line up along the 2 side edges of the space. 
+* Find a way to move to the center of the space, ending up in a straight line down the center. Take as direct or circuitous path as you want.
+* Now design a pathway in your mind ahead of time and move to the opposite side.
+
+#### Exercise: Flashmob Prototyping
+Design visuals and motion on the screen in the abstract. 
+
+##### Assumptions
+   * Depth on the floor is camera depth.
+   * Think about height.
+
+##### Sample Storyline: ZOMBIES!!!
+1. Spread out in the space and lie down. 
+1. Get up and stagger around. // Zombies rise from the dead!
+1. Rush towards the center back. // Zoom in on one zombie.
+1. Disintegrate into a pile. // Zombie disintegrating into dust. 
+1. Peel off running left. // Wind blowing dust away. 
+
+##### Now you do it!
+* Brainstorm layouts
+   * Every person come up with 1 idea.
+   * Write it down 2x. 
+* Sequence layouts: Something dramatic happens
+   * Create 4 groups of 4/5.
+* Vote to pick 1 to perform: Which is most dramatic?
+
+***
+## Upcoming Assignments
+
+1. Go on a fieldtrip with your partner(s) to an immersive environment. 
+1. Collect assets for in-class collage storyboarding exercise. Anything and everything applies. Images, videos, sounds, garbage, food, hair...
+1. Collect 100 Images to test at IAC [Guidelines](https://github.com/ITPNYU/BigScreens/wiki/100-Images:-Approaches-To-Consider)
 - [Column Layout](http://itp.nyu.edu/varwiki/BigScreens/Columns)
 - man_on_screen.psd in Utils2017>>Layouts
 - gallery.pde in Utils2017>>Tools>>gallery
