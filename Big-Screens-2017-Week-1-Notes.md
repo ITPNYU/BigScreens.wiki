@@ -131,36 +131,22 @@ Prysm Screen
 * How many steps around the perimeter?
 
 ##### Ex: Time the space.
-* How much time does it take to walk the space?
-* How slow would you need to go to cross the space in 3 minutes? A. 2 feet every 3 seconds.
-* What feels fast, what feels slow?
-
-Everyone stand in the middle/center of the space.
-
-3 volunteers:
-1. Run as fast as you can.
-1. Walk normally. 
-1. Crawl on your hands and knees like you're dying. 
-
-Everyone else, estimate the amount of time it will take for each person to cross the space on your index card. Read it out loud for the group. 
-
-What's the real time? (Keep timing the crawler.) 
-
-Try R-front and then L-back for Run and Walk. 
-Crawler keep crawling. 
-
-Everyone move to right where the crawler is. 
-
-Does it feel slower or faster?
-
-How does it feel for the movers? As where the people are changes?
-
-Is it different? Having the 3 simultaneously?
-
-Does the crawler feel slower alone or with the others?
-
+* Questions:
+   * How much time does it take to walk the space?
+   * How slow would you need to go to cross the space in 3 minutes? A. 2 feet every 3 seconds.
+   * What feels fast, what feels slow?
+* 3 volunteers:
+   1. Run as fast as you can.
+   1. Walk normally. 
+   1. Crawl on your hands and knees like you're dying. 
+* Everyone else, experience each of the 3 motions from 3 different positions.
+   * Middle/center of the space. Movers coming from the left.
+   * R-front. Movers coming from the right.
+   * L-back. Movers coming from the right.
+* How does your position in the space affect your perception of speed?
 
 ***
+
 ### Big Screens is an Exercise in Abstract Storytelling
 > Because the scale distorts both time and space, you don't see things for what they are but what they represent. 
 
