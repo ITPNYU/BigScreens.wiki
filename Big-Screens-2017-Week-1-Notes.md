@@ -248,7 +248,7 @@ Design visuals and motion on the screen in the abstract.
       * Go to Ground Zero.
       * [Floyd Benett Airfield](http://www.nydailynews.com/new-york/brooklyn/floyd-bennett-field-brooklyn-glorious-airfield-dilapidated-federal-park-article-1.189426).
       * Take Metro-North to [DIA Beacon](https://www.diaart.org/visit/visit/diabeacon-beacon-united-states). 
-1. **NEXT WEEK:** Collect assets for in-class collage storyboarding exercise. Anything and everything applies. Images, videos, sounds, garbage, food, hair...
+1. **NEXT WEEK:** Collect at least 20 assets for in-class collage storyboarding exercise. Anything and everything applies. Images, videos, sounds, garbage, food, hair...
 1. **IN 2 WEEKS:** Collect 100 Images to test @IAC [Guidelines](https://github.com/ITPNYU/BigScreens/wiki/100-Images:-Approaches-To-Consider)
    * [Column Layout](http://itp.nyu.edu/varwiki/BigScreens/Columns)
    * man_on_screen.psd in Utils2017>>Layouts
