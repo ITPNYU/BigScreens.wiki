@@ -76,7 +76,7 @@ Prysm Screen
 * What about the element of time-delay? Coordinated wave? [Avner The Eccentric](https://www.youtube.com/watch?v=hEuUPLEqfbw)
 
 ***
-## Big Screens is 3 minutes long.
+## What's 3 minutes long?
 * Joke
 * Commercial break
 * Movie trailer
@@ -180,16 +180,19 @@ But you can think of any immersive, architectural space as a narrative that unfo
 #### What does time feel like in this space?
 
 ##### Exercise: Feel the time.
-1. Everyone set the stopwatch on your phone.
 1. Lay down close your eyes. 
 1. Sit up when you think it's been 3 minutes. 
 1. Write down the actual time. 
 1. Be quiet. 
 
+* Did it feel long or short?
+* Did it feel boring or tense?
+* Did your feeling change over the course of the 3 minutes?
+
 ##### Exercise: Walk the space.
-* How many steps does it take to cross the space?
-* How many steps does it take to go from the back of the space to the screen? At the shallowest point? At the deepest point?
-* How many steps around the perimeter?
+* [WALK] How many steps does it take to cross the space?
+* [WALK] How many steps does it take to go from the back of the space to the screen? At the shallowest point? At the deepest point?
+* [ESTIMATE] How many steps around the perimeter?
 
 ##### Exercise: Time the space.
 * Questions:
@@ -205,6 +208,7 @@ But you can think of any immersive, architectural space as a narrative that unfo
    * R-front. Movers coming from the right.
    * L-back. Movers coming from the right.
 * How does your position in the space affect your perception of speed?
+   * The %age change in distance between you and the mover is very different.
 
 ***
 
