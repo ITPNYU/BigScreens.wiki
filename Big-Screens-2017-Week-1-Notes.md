@@ -62,18 +62,21 @@ Prysm Screen
 * Fur, leather, skin, vomit
 * Granite, marble, wood, chrome, gold
 * Computer Graphics, Inks, Oil painting, Photorealistic
+* [Jeff Koons: Play Doh](http://transformingtheordinary.com/photos/playdoh/playdoh6.jpg)
+* [Louis Kahn & Concrete](https://www.google.com/search?as_st=y&tbm=isch&hl=en&as_q=louis+kahn+concrete&as_epq=&as_oq=&as_eq=&cr=&as_sitesearch=&safe=images&tbs=isz:l#imgrc=WBCanDbabCSZcM:)
+* [Eva Hesse & Skin](https://www.google.com/search?q=eva+hesse+contingent&as_st=y&hl=en&tbm=isch&source=lnt&tbs=isz:l&sa=X&ved=0ahUKEwj967C64pXWAhVn44MKHbq2DCUQpwUIHg&biw=1190&bih=924&dpr=2#imgrc=_)
 * Projects: [Inkscapes](https://vimeo.com/63057579) | [Trials & Triangulations](https://vimeo.com/123984299)
 
 ### Big Screens Magnifies Time
 * Bill Viola: [The Greeting](https://www.youtube.com/watch?v=Dg0IyGUVXaQ&list=PLWVIGsyLCc9UFP-UP5biC6BOilF0VLzd8) | [Emergence](https://www.youtube.com/watch?v=RTPf6mHKYD0)
 * Projects: [Pinball 1973](http://itp.fengyizhu.com/Pinball1973/)
 
-### Interaction & Audience Participation
+### Big Screens is a Party, a Performance, a Game.
 * [Claptime](https://vimeo.com/2542561)
+   * [Avner The Eccentric](https://www.youtube.com/watch?v=hEuUPLEqfbw)
 * [Splat!](https://vimeo.com/61396508)
-* [Grinch](http://juyoungp.com/2014/02/18/live-web-game-grinch-vs-who/)
-* Group graffiti? Magnetic poetry? Improv sketch? Giant Chuck Close portrait?
-* What about the element of time-delay? Coordinated wave? [Avner The Eccentric](https://www.youtube.com/watch?v=hEuUPLEqfbw)
+* [Threads](https://vimeo.com/196676035)
+* Group graffiti? Magnetic poetry? Improv sketch?
 
 ***
 ## What's 3 minutes long?
@@ -92,11 +95,6 @@ Prysm Screen
 * Boiling an egg
 * Waiting at a red light.
 * Taking the elevator up to your floor
-
-## Big Screens is a party!
-* Cocktail party?
-* Dance party?
-* Banquet?
 
 ***
 ### What do you actually remember? What do you want people to remember?
