@@ -52,14 +52,14 @@ Prysm Screen
 * The Chicago Bean [Outside](http://11460-presscdn-0-8.pagely.netdna-cdn.com/wp-content/uploads/2013/07/Cloud-Gate-in-Millennium-Park-1024x768.jpg) | [Inside](https://www.google.com/search?q=Chicago+Bean&espv=2&biw=1111&bih=893&tbm=isch&source=lnms&sa=X&ved=0ahUKEwjIl6CVrIDPAhVMox4KHWi6CucQ_AUIBigB&dpr=2#q=Chicago+Bean+inside&tbm=isch&tbs=isz:l&imgrc=_) | [Replica@2:50](https://vimeo.com/19007123) | [Caves of Wonder](https://vimeo.com/2542747)
 * [Ground Zero Memorial](https://www.zealnyc.com/wp-content/uploads/2014/06/9_11-memorial.jpg)
 * [Vietnam Memorial](https://landarqbox.files.wordpress.com/2013/04/vietnam-memorial.jpg) versus [Washington Monument](https://upload.wikimedia.org/wikipedia/commons/1/16/Washington_Monument_Panorama.jpg)
-* Projects: [Hole in the Screen](http://hanbyul-here.tumblr.com/tagged/bigscreen) | [Giant Disco Ball @2:35](https://vimeo.com/82401176) | [The Pool@2:50](https://vimeo.com/40180129) | [Conditions@1:00](https://vimeo.com/34868514)
+* Projects: [Hole in the Screen](http://hanbyul-here.tumblr.com/tagged/bigscreen) | [Giant Disco Ball @2:35](https://vimeo.com/82401176) | [The Pool@2:50](https://vimeo.com/40180129)
 
 ### Big Screens Magnifies Subjects and Objects
 * [Mount Rushmore](https://upload.wikimedia.org/wikipedia/commons/f/f3/Dean_Franklin_-_06.04.03_Mount_Rushmore_Monument_(by-sa)-3_new.jpg)
 * [Roy Lichtenstein](http://www.artfinding.com/images/svv/1/664/roy_lichtenstein_roy_lichtenstein_19231997_crying_girl_1963-268-1.jpg)
 * [Richard Avedon](http://3.bp.blogspot.com/-gOJ_Hj4q4lA/UAWasNPvJ6I/AAAAAAAAAwI/Lz5pDjctWGM/s1600/DSC_0794.jpg)
 * [Jeff Koons: Play Doh](http://transformingtheordinary.com/photos/playdoh/playdoh6.jpg)
-* Projects: [M1X3D 51GN4L5](https://vimeo.com/74660385) | [Flowering](https://vimeo.com/3004704)
+* Projects: [M1X3D 51GN4L5](https://vimeo.com/74660385) | [Giant Cursor - Conditions@1:00](https://vimeo.com/34868514) | [Flowering](https://vimeo.com/3004704)
 
 ### Big Screens Magnifies Textures
 * Fur, leather, skin, vomit
