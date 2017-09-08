@@ -194,8 +194,9 @@ But you can think of any immersive, architectural space as a narrative that unfo
 
 ##### Exercise: Time the space.
 * Questions:
-   * How much time does it take to walk the space?
-   * How slow would you need to go to cross the space in 3 minutes? A. 2 feet every 3 seconds.
+   * How much time does it take to run the space?
+   * How much time does it take to walk it?
+   * What does it feel like to take 3 minutes to cross it?
    * What feels fast, what feels slow?
 * 3 volunteers:
    1. Run as fast as you can.
