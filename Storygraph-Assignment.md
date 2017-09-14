@@ -11,7 +11,7 @@
 #### Task
    * Time code every "cut" or "significant events"
       * Include action on screen, camera work, dialogue, sound, anything relevant.
-      * Identify storytelling techniques (e.g. foreshadowing, echo, repetition, metaphor)
+      * Identify storytelling techniques (e.g. foreshadowing, echo, repetition, metaphor, parallelism, cognitive dissonance, layering)
    * Graph the "action"
    * Graph the "tension" 
 
