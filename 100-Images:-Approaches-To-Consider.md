@@ -6,8 +6,8 @@
 
 ## Resources
 - [Column Layout](http://itp.nyu.edu/varwiki/BigScreens/Columns)
-- Layout images using *man_on_screen.psd* in _Utils2016>>Layouts_
-- Test images using *gallery.pde* in _Utils2016>>Tools>>gallery_
+- Layout images using *man_on_screen.psd* in _Utils2017>>Layouts_
+- Test images using *ImagePreview* in _Utils2017>>Tools>>_
 
 ### 1. Try the opposite of what you’re going for.
 - Because you never know.
