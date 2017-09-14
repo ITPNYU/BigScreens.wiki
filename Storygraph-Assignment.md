@@ -1,7 +1,4 @@
 ### Analyze a time-based work that lasts at least 90 seconds.
-   * Time code every "cut" or "significant events"
-   * Graph the action
-   * Graph the "tension" 
 
 #### Some guiding questions
 1. How many cuts are there?
@@ -10,6 +7,13 @@
 1. What's the repeating theme?
 1. Where's the climax?
 1. How many sections are there? How long is each section?
+
+#### Task
+   * Time code every "cut" or "significant events"
+      * Include action on screen, camera work, dialogue, sound, anything relevant.
+      * Identify storytelling techniques (e.g. foreshadowing, echo, repetition, metaphor)
+   * Graph the "action"
+   * Graph the "tension" 
 
 [See examples analyses.](https://drive.google.com/open?id=102yHlvdmOhhEuVEShVgfhLGGkJWGkwmeAsRHvQEZM-o)
 
