@@ -3,7 +3,7 @@
 
 # Fri Sep 22 100 Images @IAC
    * 9-10AM:
-   * 10-11AM:
+   * 10-11AM:Siman & Yanlin
    * 11-12PM:
    * 12-1PM:
    * 1-2PM:
