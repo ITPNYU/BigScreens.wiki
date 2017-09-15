@@ -2,6 +2,7 @@
 - In your dropbox folder, organize 100 images into 10 folders of 10 images each.
 - Formats: PNGs, JPGS, GIFs are fine. No TIFs.
 - Dimensions are 11520 x 1080 pixels, remember there's about 100 pixels cut off at the bottom.
+- Ratio: 10.67 : 1 (width:height)
 - Again, 2/3rds size and 1/2 size look fine.
 
 ## Resources
