@@ -7,6 +7,6 @@
    * 11-12PM:
    * 12-1PM:
    * 1-2PM:
-   * 2-3PM:
+   * 2-3PM:Ran/Stanlyn
    * 3-4PM:Michael/Yeseul
    * 4-5PM:Jeff/Danni/Yasmin
