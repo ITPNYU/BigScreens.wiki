@@ -1,5 +1,6 @@
 ### Analyze at least 2 time-based works that lasts at least 90 seconds.
    * Pick 2 that are **very** "different" from each other.
+   * Like [this](https://www.youtube.com/watch?v=OVxl__61vKI) and [this](https://www.youtube.com/watch?v=uz2-D4lY2qg).
 
 #### Some guiding questions
 1. How many cuts are there?
