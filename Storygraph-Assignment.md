@@ -1,4 +1,5 @@
-### Analyze a time-based work that lasts at least 90 seconds.
+### Analyze at least 2 time-based works that lasts at least 90 seconds.
+   * Pick 2 that are **very** "different" from each other.
 
 #### Some guiding questions
 1. How many cuts are there?
@@ -17,7 +18,7 @@
 
 [See examples analyses.](https://drive.google.com/open?id=102yHlvdmOhhEuVEShVgfhLGGkJWGkwmeAsRHvQEZM-o)
 
-### Use the piece you analyze as a template to create a "storygraph" of your project at full resolution.
+### Use the pieces you analyze as a template to create at least 2 "storygraphs" of your project at full resolution.
    * Represent each cut with a still image.
    * Time how long each cut will stay up on the screen.
    * Rehearse walking through the storygraph.
