@@ -2,7 +2,7 @@
    * Your team: [Link to blog]()
 
 # Fri Sep 22 100 Images @IAC
-   * 9-10AM:
+   * 9-10AM: Mayukh, Mindy and Utsav
    * 10-11AM:Siman & Yanlin
    * 11-12PM:
    * 12-1PM:
