@@ -8,5 +8,5 @@
    * 12-1PM:
    * 1-2PM:
    * 2-3PM:
-   * 3-4PM:
+   * 3-4PM:Michael/Yeseul
    * 4-5PM:Jeff/Danni/Yasmin
