@@ -18,7 +18,6 @@
       * Include action on screen, camera work, dialogue, sound, anything relevant.
       * Identify storytelling techniques (e.g. foreshadowing, echo, repetition, metaphor, parallelism, cognitive dissonance, layering)
    * Graph the "action"
-   * Graph the "tension" 
 
 [See examples analyses.](https://drive.google.com/open?id=0B_lnhZP0dCt8TldERUFyUEF6dU0)
 
@@ -29,4 +28,6 @@
    * Rehearse narrating over the storygraph.
 
 You will be presenting your storygraphs to each other @IAC in small groups.
+
+### You should see this assignment as the first draft of your project proposal. If you think you might have interaction, include it. If you think you’ll have live performance, pace it out.
    
