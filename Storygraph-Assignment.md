@@ -29,5 +29,5 @@
 
 You will be presenting your storygraphs to each other @IAC in small groups.
 
-### You should see this assignment as the first draft of your project proposal. If you think you might have interaction, include it. If you think you’ll have live performance, pace it out.
+### You should see this assignment as the first draft of your project proposal. If you think you might have interaction, include it. If you think you’ll have live performance, pace it out. Make some arbitrary decisions and see what happens!
    
