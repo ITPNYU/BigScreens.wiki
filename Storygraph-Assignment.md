@@ -1,3 +1,5 @@
+### Produce your images as compressed images (.png or .jpg) at half-resolution 5760 x 540.
+
 ### Analyze at least 2 time-based works that lasts at least 90 seconds.
    * Pick 2 that are **very** "different" from each other.
    * Like [this](https://www.youtube.com/watch?v=OVxl__61vKI) and [this](https://www.youtube.com/watch?v=uz2-D4lY2qg).
@@ -9,6 +11,7 @@
 1. What's the repeating theme?
 1. Where's the climax?
 1. How many sections are there? How long is each section?
+   * What makes something a section?
 
 #### Task
    * Time code every "cut" or "significant events"
