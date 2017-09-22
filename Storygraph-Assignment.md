@@ -20,7 +20,7 @@
    * Graph the "action"
    * Graph the "tension" 
 
-[See examples analyses.](https://drive.google.com/open?id=102yHlvdmOhhEuVEShVgfhLGGkJWGkwmeAsRHvQEZM-o)
+[See examples analyses.](https://drive.google.com/open?id=0B_lnhZP0dCt8TldERUFyUEF6dU0)
 
 ### Use the pieces you analyze as a template to create at least 2 "storygraphs" of your project at full resolution.
    * Represent each cut with a still image.
