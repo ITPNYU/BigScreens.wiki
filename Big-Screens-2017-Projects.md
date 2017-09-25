@@ -9,7 +9,7 @@
       * Danni,Jeff and Yasmin
       * Team 2
    * 2:30-4
-      * Team 1
+      * Bryan, Chloe and Yuqiao
       * Team 2
    * 4-5:30
       * Mayukh, Mindy and Utsav
