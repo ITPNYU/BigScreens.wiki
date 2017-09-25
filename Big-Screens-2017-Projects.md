@@ -3,7 +3,7 @@
 
 # Fri Sep 29 Storygraphs
    * 10:30-1PM
-      * Team 1
+      * Siman & Yanlin
       * Team 2
    * 1-2:30
       * Danni,Jeff and Yasmin
