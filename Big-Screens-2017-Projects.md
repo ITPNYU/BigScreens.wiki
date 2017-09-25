@@ -6,7 +6,7 @@
       * Team 1
       * Team 2
    * 1-2:30
-      * Team 1
+      * Danni,Jeff and Yasmin
       * Team 2
    * 2:30-4
       * Team 1
