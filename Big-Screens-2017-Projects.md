@@ -2,17 +2,17 @@
    * Your team: [Link to blog]()
 
 # Fri Sep 29 Storygraphs
-   * 10:30-12PM
-      * Team 1
+   * 11:00-12:30PM
+      * Siman & Yanlin
       * Team 2
-   * 12-1:30
-      * Team 1
+   * 12:30-2:00
+      * Danni,Jeff and Yasmin
       * Team 2
+   * 2:00-3:30
+      * Bryan, Chloe and Yuqiao
+      * Dale, Dongchan, Younho and Yun
    * 3:30-5:00
-      * Team 1
-      * Team 2
-   * 5-6:30
-      * Team 1
+      * Mayukh, Mindy and Utsav
       * Team 2
 
 # Fri Sep 22 100 Images @IAC
