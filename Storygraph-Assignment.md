@@ -18,6 +18,7 @@
       * Include action on screen, camera work, dialogue, sound, anything relevant.
       * Identify storytelling techniques (e.g. foreshadowing, echo, repetition, metaphor, parallelism, cognitive dissonance, layering)
    * Graph the "action"
+   * Be prepared to talk about the timing and pacing of your sections.
 
 [See examples analyses.](https://drive.google.com/open?id=0B_lnhZP0dCt8TldERUFyUEF6dU0)
 
