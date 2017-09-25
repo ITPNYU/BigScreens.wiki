@@ -7,7 +7,7 @@
       * Team 2
    * 1-2:30
       * Danni,Jeff and Yasmin
-      * Team 2
+      * Ran & Stanlyn
    * 2:30-4
       * Bryan, Chloe and Yuqiao
       * Dale, Dongchan, Younho and Yun
