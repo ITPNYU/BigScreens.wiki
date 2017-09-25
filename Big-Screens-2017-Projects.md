@@ -7,7 +7,7 @@
       * Team 2
    * 12:30-2:00
       * Danni,Jeff and Yasmin
-      * Team 2
+      * Michael, Yeseul
    * 2:00-3:30
       * Bryan, Chloe and Yuqiao
       * Dale, Dongchan, Younho and Yun
