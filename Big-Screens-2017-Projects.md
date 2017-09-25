@@ -10,7 +10,7 @@
       * Team 2
    * 2:30-4
       * Bryan, Chloe and Yuqiao
-      * Team 2
+      * Dale, Dongchan, Younho, Yun
    * 4-5:30
       * Mayukh, Mindy and Utsav
       * Team 2
