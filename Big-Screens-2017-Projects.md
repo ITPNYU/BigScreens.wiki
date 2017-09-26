@@ -13,7 +13,7 @@
       * Dale, Dongchan, Younho and Yun
    * 3:30-5:00
       * Mayukh, Mindy and Utsav
-      * Team 2
+      * Elizabeth, Akmyrat
 
 # Fri Sep 22 100 Images @IAC
    * 10-11AM: Siman & Yanlin
