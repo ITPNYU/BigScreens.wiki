@@ -1,5 +1,6 @@
 # Project Blogs
    * Your team: [Link to blog]()
+   * Siman: [blog](https://www.siman.li/blog)
 
 # Fri Sep 29 Storygraphs
    * 11:00-12:30PM
