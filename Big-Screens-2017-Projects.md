@@ -1,6 +1,8 @@
 # Project Blogs
    * Your team: [Link to blog]()
    * Siman: [blog](https://www.siman.li/blog/?category=big+screen)
+   * Yeseul: [blog](http://yeseul-itp.tumblr.com/tagged/bigscreens)
+
 
 # Fri Sep 29 Storygraphs
    * 11:00-12:30PM
