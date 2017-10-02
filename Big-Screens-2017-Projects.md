@@ -1,7 +1,13 @@
 # Project Blogs
    * Your team: [Link to blog]()
-   * Siman: [blog](https://www.siman.li/blog/?category=big+screen)
-   * Yeseul: [blog](http://yeseul-itp.tumblr.com/tagged/bigscreens)
+   * Siman & Yanlin: [blog](https://www.siman.li/blog/?category=big+screen)
+   * Yeseul & Michael: [blog](http://yeseul-itp.tumblr.com/tagged/bigscreens)
+   * Chloe, Qiao, Bryan
+   * Utsav, Mayukh, Mindy
+   * Elizabeth & Akmyrat
+   * Danni, Jeff, Yasmin
+   * Ran & Stanlyn
+   * Yun, Younho, Dale & Dongchan
 
 
 # Fri Sep 29 Storygraphs
