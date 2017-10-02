@@ -7,7 +7,7 @@
    * Elizabeth & Akmyrat
    * Danni, Jeff, Yasmin
    * Ran & Stanlyn
-   * Yun, Younho, Dale & Dongchan
+   * Yun, Younho, Dale & Dongchan: [blog](http://www.seetheunseen.xyz/category/fall2017/bigscreens)
 
 
 # Fri Sep 29 Storygraphs
@@ -19,7 +19,7 @@
       * Michael, Yeseul
    * 2:00-3:30
       * Bryan, Chloe and Yuqiao
-      * Dale, Dongchan, Younho and Yun
+      * Dale, Dongchan, Younho and Yun 
    * 3:30-5:00
       * Mayukh, Mindy and Utsav
       * Elizabeth, Akmyrat
