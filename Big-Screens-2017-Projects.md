@@ -3,7 +3,7 @@
    * Siman & Yanlin: [blog](https://www.siman.li/blog/?category=big+screen)
    * Yeseul & Michael: [blog](http://yeseul-itp.tumblr.com/tagged/bigscreens)
    * Chloe, Qiao, Bryan
-   * Utsav, Mayukh, Mindy
+   * Utsav, Mayukh, Mindy : [Class blog](https://mayukhutsavmindy.blogspot.com/)
    * Elizabeth & Akmyrat
    * Danni, Jeff, Yasmin
    * Ran & Stanlyn
