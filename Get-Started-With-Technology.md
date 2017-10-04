@@ -1,7 +1,7 @@
 ### Format
 - Dimensions: 11520x1080 (972 of which are viewable)
 - Bottom 108 pixels are cut-off
-- "Audience Center" is ~44% of the width and 44% of the height
+- "Audience Center" is ~44% of the width and ~45% of the height
 - See [Column Layout](http://itp.nyu.edu/varwiki/BigScreens/Columns)
 - See [Man on Screen Photoshop Template]()
 
