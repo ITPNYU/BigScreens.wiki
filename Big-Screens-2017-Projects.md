@@ -5,7 +5,7 @@
    * Chloe, Qiao, Bryan
    * Utsav, Mayukh, Mindy : [Class blog](https://mayukhutsavmindy.blogspot.com/)
    * Elizabeth & Akmyrat
-   * Danni, Jeff, Yasmin
+   * Danni, Jeff, Yasmin: [blog](https://jeff-park.com/blog/2017/10/02/Big-Screens-so-far/)
    * Ran & Stanlyn
    * Yun, Younho, Dale & Dongchan: [blog](http://www.seetheunseen.xyz/category/fall2017/bigscreens)
 
