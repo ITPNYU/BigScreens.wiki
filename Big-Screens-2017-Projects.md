@@ -21,7 +21,7 @@
       * Team 2
    * 3:45-5:30PM
       * Yeseul & Michael
-      * Team 2
+      * Bryan, Chloe, Yuqiao
 
 # Fri Sep 29 Storygraphs
    * 11:00-12:30PM
