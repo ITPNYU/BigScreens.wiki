@@ -11,7 +11,7 @@
 
 # Thu Oct 12 Hello World @IAC
    * 10:30-12:15PM
-      * Team 1
+      * Siman & Yanlin
       * Team 2
    * 12:15-2:00PM
       * Team 1
