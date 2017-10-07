@@ -14,7 +14,7 @@
       * Siman & Yanlin
       * Team 2
    * 12:15-2:00PM
-      * Team 1
+      * Dongchan & Dale & Younho & Yun
       * Team 2
    * 2:00-3:45PM
       * Team 1
