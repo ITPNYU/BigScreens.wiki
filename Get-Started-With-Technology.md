@@ -1,6 +1,6 @@
 ### Format
 - Dimensions: 11520x1080 (972 of which are viewable)
-- Bottom 108 pixels are cut-off
+- Bottom 108-ish pixels are cut-off
 - "Audience Center" is ~44% of the width and ~45% of the height
 - See [Column Layout](http://itp.nyu.edu/varwiki/BigScreens/Columns)
 - See [Man on Screen Photoshop Template]()
@@ -20,20 +20,25 @@
 - [Cinder + Final Cut Pro Tutorial](https://github.com/ITPNYU/BigScreens/wiki/Cinder-or--oF-and--Final-Cut-Pro-rendering-tips)
 
 #### Rendering + Playing
-- After Effects Rendering Template in _Utils2016>>Templates>>Adobe After Effects_
-- App for Playing Video in _Utils2016>>MoviePlayer_
+- After Effects Rendering Template in _Utils2017>>Templates>>Adobe After Effects_
+- App for Playing Video in _Utils2017>>MoviePlayer_
    - Drop .mov file into assets folder.
    - Edit settings file in assets folder to point to correct file and specify dimensions, looping, fullscreen, etc.
+   - You may need to _chmod 777_ (change permissions) on the MoviePlayer's executable file in order for it to run.
+      * Open the Terminal app
+      * Type _chmod 777 _
+      * Right click on the MoviePlayer app and select "Show Package Contents"
+      * Navigate to Contents >> MacOS >> MoviePlayer
+      * Drop the MoviePlayer app into the Terminal window after _chmod 777 _
+      * Hit enter.
 
 ### Processing - [Like P5, but in Java](https://github.com/processing/p5.js/wiki/Processing-transition)
 - [Download Processing](https://processing.org/download/)
-- Processing OSC Messenger Example in _Utils2016>>Processing_
+- Processing OSC Messenger Example in _Utils2017>>Processing_
 
 ### Open Frameworks
-- OF OSC Messenger Example in _Utils2016>>OF_
-- Drop examples into "OF/apps/myApps" folder
+- OF OSC Messenger Example in _Utils2017>>OF_
+- Please compile your app to get it onto the trashcan.
 
 ### Cinder
-- Cinder OSC Messenger Example in _Utils2016>>Cinder_
-- Create "apps" folder in Cinder folder
-- Drop examples into "apps" folder
+- Cinder OSC Messenger Example in _Utils2017>>Cinder_
