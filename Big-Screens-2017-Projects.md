@@ -12,7 +12,7 @@
 # Thu Oct 12 Hello World @IAC
    * 10:30-12:15PM
       * Siman & Yanlin
-      * Team 2
+      * Danni & Jeff
    * 12:15-2:00PM
       * Dongchan & Dale & Younho & Yun
       * Bryan, Chloe, Yuqiao
