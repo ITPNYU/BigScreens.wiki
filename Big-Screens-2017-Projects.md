@@ -17,7 +17,7 @@
       * Dongchan & Dale & Younho & Yun
       * Bryan, Chloe, Yuqiao
    * 2:00-3:45PM
-      * Team 1
+      * Ran & Stanlyn
       * Team 2
    * 3:45-5:30PM
       * Yeseul & Michael
