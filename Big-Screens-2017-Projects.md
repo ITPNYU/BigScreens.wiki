@@ -15,13 +15,13 @@
       * Team 2
    * 12:15-2:00PM
       * Dongchan & Dale & Younho & Yun
-      * Team 2
+      * Bryan, Chloe, Yuqiao
    * 2:00-3:45PM
       * Team 1
       * Team 2
    * 3:45-5:30PM
       * Yeseul & Michael
-      * Bryan, Chloe, Yuqiao
+      * Team 2
 
 # Fri Sep 29 Storygraphs
    * 11:00-12:30PM
