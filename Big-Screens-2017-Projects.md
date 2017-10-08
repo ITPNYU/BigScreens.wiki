@@ -18,9 +18,9 @@
       * Bryan, Chloe, Yuqiao
    * 2:00-3:45PM
       * Ran & Stanlyn
-      * Team 2
-   * 3:45-5:30PM
       * Yeseul & Michael
+   * 3:45-5:30PM
+      * Team 1
       * Team 2
 
 # Fri Sep 29 Storygraphs
