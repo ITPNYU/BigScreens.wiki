@@ -20,7 +20,7 @@
       * Ran & Stanlyn
       * Yeseul & Michael
    * 3:45-5:30PM
-      * Team 1
+      * Elizabeth and Akmyrat
       * Team 2
 
 # Fri Sep 29 Storygraphs
