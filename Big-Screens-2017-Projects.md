@@ -11,7 +11,7 @@
 
 # Thu Oct 12 Hello World @IAC
    * 10:30-12:15PM
-      * Siman & Yanlin
+      * 
       * Danni, Jeff
    * 12:15-2:00PM
       * Dongchan & Dale & Younho & Yun
@@ -21,7 +21,7 @@
       * Yeseul & Michael
    * 3:45-5:30PM
       * Elizabeth and Akmyrat
-      * Team 2
+      * Siman & Yanlin
 
 # Fri Sep 29 Storygraphs
    * 11:00-12:30PM
