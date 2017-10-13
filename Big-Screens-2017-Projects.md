@@ -9,6 +9,20 @@
    * Ran & Stanlyn: [blog](http://www.tianrandesign.com/category/big-screens/)
    * Yun, Younho, Dale & Dongchan: [blog](http://www.seetheunseen.xyz/category/fall2017/bigscreens)
 
+# Thu Oct 19 Test for Mid-terms @IAC
+   * 10:30-12:15PM
+      * Team 1
+      * Team 2
+   * 12:15-2:00PM
+      * Elizabeth and Akmyrat
+      * Team 2
+   * 2:00-3:45PM
+      * Team 1
+      * Team 2
+   * 3:45-5:30PM
+      * Team 1
+      * Team 2
+
 # Thu Oct 12 Hello World @IAC
    * 10:30-12:15PM
       * 
