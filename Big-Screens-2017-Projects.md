@@ -12,7 +12,7 @@
 # Thu Oct 19 Test for Mid-terms @IAC
    * 10:30-12:15PM
       * Dongchan, Dale, Yunho, Yun
-      * Team 2
+      * Ran & Stanlyn
    * 12:15-2:00PM
       * Elizabeth and Akmyrat
       * Bryan, Chloe, Yuqiao
