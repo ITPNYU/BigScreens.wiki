@@ -20,7 +20,7 @@
       * michael and yeseul
       * Team 2
    * 3:45-5:30PM
-      * Team 1
+      * Siman & Yanlin
       * Team 2
 
 # Thu Oct 12 Hello World @IAC
