@@ -21,7 +21,7 @@
       * Danni and Jeff
    * 3:45-5:30PM
       * Siman & Yanlin
-      * Team 2
+      * Utsav, Mindy, Mayukh
 
 # Thu Oct 12 Hello World @IAC
    * 10:30-12:15PM
