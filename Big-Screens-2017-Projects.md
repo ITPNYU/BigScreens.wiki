@@ -18,7 +18,7 @@
       * Bryan, Chloe, Yuqiao
    * 2:00-3:45PM
       * michael and yeseul
-      * Team 2
+      * Danni and Jeff
    * 3:45-5:30PM
       * Siman & Yanlin
       * Team 2
