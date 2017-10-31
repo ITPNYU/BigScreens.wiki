@@ -9,7 +9,7 @@
    * Ran & Stanlyn: [blog](http://www.tianrandesign.com/category/big-screens/)
    * Yun, Younho, Dale & Dongchan: [blog](http://www.seetheunseen.xyz/category/fall2017/bigscreens)
 
-# Thu Nov 2 Test for Mid-terms @IAC
+# Thu Nov 2 Test for Mid-terms @ITP
    * 10:00AM:
    * 10:30AM:
    * 11:00AM:
