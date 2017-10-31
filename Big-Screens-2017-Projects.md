@@ -22,9 +22,9 @@
    * 2:30PM: Jeff and Danni
    * 3:00PM:
    * 3:30PM:
-   * 4:00PM:
-   * 4:30PM:
-   * 5:00PM:
+   * 4:00PM: Chloe, Qiao, Bryan
+   * 4:30PM: Chloe, Qiao, Bryan
+   * 5:00PM: 
    * 5:30PM: Yanlin &Siman
    * 6:00PM:
    * 6:30PM: michael and yeseul
