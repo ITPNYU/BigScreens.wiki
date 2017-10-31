@@ -18,7 +18,7 @@
    * 12:30PM:
    * 1:00PM: 
    * 1:30PM:
-   * 2:00PM:
+   * 2:00PM: Dale Dongchan Younho Yun
    * 2:30PM: Jeff and Danni
    * 3:00PM:
    * 3:30PM:
