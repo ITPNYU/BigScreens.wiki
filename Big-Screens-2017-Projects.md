@@ -28,8 +28,6 @@
    * 5:30PM:
    * 6:00PM:
    * 6:30PM:
-   * 7:00PM:
-   * 7:30PM:
 
 # Thu Oct 19 Test for Mid-terms @IAC
    * 10:30-12:15PM
