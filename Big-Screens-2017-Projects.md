@@ -16,10 +16,10 @@
    * 11:30AM:
    * 12:00PM:
    * 12:30PM:
-   * 1:00PM: Jeff Park & Danni Huang
+   * 1:00PM: 
    * 1:30PM:
    * 2:00PM:
-   * 2:30PM:
+   * 2:30PM: Jeff and Danni
    * 3:00PM:
    * 3:30PM:
    * 4:00PM:
