@@ -12,7 +12,7 @@
 # Thu Nov 2 Test for Mid-terms @IAC
    * 10:00AM:
    * 10:30AM:
-   * 11:00AM:
+   * 11:00AM:Jeff Park & Danni Huang
    * 11:30AM:
    * 12:00PM:
    * 12:30PM:
