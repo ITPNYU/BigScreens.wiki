@@ -25,7 +25,7 @@
    * 4:00PM:
    * 4:30PM:
    * 5:00PM:
-   * 5:30PM:
+   * 5:30PM: Yanlin &Siman
    * 6:00PM:
    * 6:30PM: michael and yeseul
 
