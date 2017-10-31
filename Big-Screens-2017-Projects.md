@@ -27,7 +27,7 @@
    * 5:00PM:
    * 5:30PM:
    * 6:00PM:
-   * 6:30PM:
+   * 6:30PM: michael and yeseul
 
 # Thu Oct 19 Test for Mid-terms @IAC
    * 10:30-12:15PM
