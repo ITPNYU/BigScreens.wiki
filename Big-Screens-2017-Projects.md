@@ -24,7 +24,7 @@
    * 3:30PM:
    * 4:00PM: Chloe, Qiao, Bryan
    * 4:30PM: Chloe, Qiao, Bryan
-   * 5:00PM: 
+   * 5:00PM: Utsav, Mayukh, Mindy
    * 5:30PM: Yanlin &Siman
    * 6:00PM: Ran and Stanlyn 
    * 6:30PM: michael and yeseul
