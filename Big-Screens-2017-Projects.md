@@ -23,7 +23,7 @@
    * 3:00PM:
    * 3:30PM:
    * 4:00PM: 
-   * 4:30PM: 
+   * 4:30PM: Elizabeth and Akmyrat
    * 5:00PM: Utsav, Mayukh, Mindy
    * 5:30PM: Yanlin &Siman
    * 6:00PM: Ran and Stanlyn 
