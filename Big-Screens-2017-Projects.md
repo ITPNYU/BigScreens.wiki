@@ -15,15 +15,15 @@
    * 11:00AM:
    * 11:30AM:
    * 12:00PM:
-   * 12:30PM:
-   * 1:00PM: 
-   * 1:30PM:
+   * 12:30PM:Chloe, Qiao, Bryan
+   * 1:00PM: Chloe, Qiao, Bryan
+   * 1:30PM: 
    * 2:00PM: Dale Dongchan Younho Yun
    * 2:30PM: Jeff and Danni
    * 3:00PM:
    * 3:30PM:
-   * 4:00PM: Chloe, Qiao, Bryan
-   * 4:30PM: Chloe, Qiao, Bryan
+   * 4:00PM: 
+   * 4:30PM: 
    * 5:00PM: Utsav, Mayukh, Mindy
    * 5:30PM: Yanlin &Siman
    * 6:00PM: Ran and Stanlyn 
