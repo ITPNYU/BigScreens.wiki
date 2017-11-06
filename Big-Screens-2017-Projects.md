@@ -15,7 +15,7 @@
       * Team 2
    * 12:30-2PM
       * Team 1
-      * Team 2
+      * michael and yeseul
    * 2-3:30PM
       * Dale, Dongchan, Younho, Yun
       * Jeff/Danni
