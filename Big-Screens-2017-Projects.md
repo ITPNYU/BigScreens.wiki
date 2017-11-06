@@ -9,6 +9,20 @@
    * Ran & Stanlyn: [blog](http://www.tianrandesign.com/category/big-screens/)
    * Yun, Younho, Dale & Dongchan: [blog](http://www.seetheunseen.xyz/category/fall2017/bigscreens)
 
+# Fri Nov 9 Testing for Dress Rehearsal @IAC
+   * 11AM-12:30PM
+      * Team 1
+      * Team 2
+   * 12:30-2PM
+      * Team 1
+      * Team 2
+   * 2-3:30PM
+      * Team 1
+      * Team 2
+   * 3:30-5PM
+      * Utsav, Mayukh, Mindy
+      * Team 2
+
 # Thu Nov 2 Test for Mid-terms @ITP
    * 10:00AM:
    * 10:30AM:
