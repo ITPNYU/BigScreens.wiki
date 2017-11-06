@@ -18,7 +18,7 @@
       * Team 2
    * 2-3:30PM
       * Team 1
-      * Team 2
+      * Jeff/Danni
    * 3:30-5PM
       * Utsav, Mayukh, Mindy
       * Siman & Yanlin
