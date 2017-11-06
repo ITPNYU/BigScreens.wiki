@@ -12,7 +12,7 @@
 # Fri Nov 9 Testing for Dress Rehearsal @IAC
    * 11AM-12:30PM
       * Team 1
-      * Team 2
+      * Akmyrat, Elizabeth
    * 12:30-2PM
       * bryan, chloe, yuqiao
       * michael and yeseul
