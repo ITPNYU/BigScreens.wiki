@@ -21,7 +21,7 @@
       * Team 2
    * 3:30-5PM
       * Utsav, Mayukh, Mindy
-      * Team 2
+      * Siman & Yanlin
 
 # Thu Nov 2 Test for Mid-terms @ITP
    * 10:00AM:
