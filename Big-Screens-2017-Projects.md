@@ -14,10 +14,10 @@
       * Team 1
       * Akmyrat, Elizabeth
    * 12:30-2PM
-      * bryan, chloe, yuqiao
+      * Dale, Dongchan, Younho, Yun
       * michael and yeseul
    * 2-3:30PM
-      * Dale, Dongchan, Younho, Yun
+      * bryan, chloe, yuqiao
       * Jeff/Danni
    * 3:30-5PM
       * Utsav, Mayukh, Mindy
