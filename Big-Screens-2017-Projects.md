@@ -11,7 +11,7 @@
 
 # Fri Nov 9 Testing for Dress Rehearsal @IAC
    * 11AM-12:30PM
-      * Team 1
+      * Ran & Stanlyn
       * Akmyrat, Elizabeth
    * 12:30-2PM
       * Dale, Dongchan, Younho, Yun
