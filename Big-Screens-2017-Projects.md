@@ -14,7 +14,7 @@ bigscreens)
 # Fri Nov 17 Testing for Dress Rehearsal @IAC
    * 1PM: Testing Credits
    * 2-3:30PM
-      * Team 1
+      * Team 1 Elizabeth, Akmyrat
       * Team 2 bryan, chloe, qiao
    * 3:30-5PM
       * Team 1 michael and yeseul
