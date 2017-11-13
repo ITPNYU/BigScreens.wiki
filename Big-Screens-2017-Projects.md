@@ -15,7 +15,7 @@ bigscreens)
    * 1PM: Testing Credits
    * 2-3:30PM
       * Team 1
-      * Team 2
+      * Team 2 bryan, chloe, qiao
    * 3:30-5PM
       * Team 1 michael and yeseul
       * Team 2 Utsav, Mayukh, Mindy
