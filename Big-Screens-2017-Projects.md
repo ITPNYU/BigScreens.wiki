@@ -11,7 +11,7 @@
 
 bigscreens)
 
-# Tentative Fri Nov 17 Testing for Dress Rehearsal @IAC: Don't sign up yet.
+# Fri Nov 17 Testing for Dress Rehearsal @IAC
    * 1PM: Testing Credits
    * 2-3:30PM
       * Team 1
