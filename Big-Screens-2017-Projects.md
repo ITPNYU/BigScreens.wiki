@@ -7,9 +7,22 @@
    * Elizabeth & Akmyrat
    * Danni, Jeff, Yasmin: [blog](https://jeff-park.com/blog/2017/10/02/Big-Screens-so-far/)
    * Ran & Stanlyn: [blog](http://www.tianrandesign.com/category/big-screens/)
-   * Yun, Younho, Dale & Dongchan: [blog](http://www.seetheunseen.xyz/category/fall2017/bigscreens)
+   * Yun, Younho, Dale & Dongchan: [blog](http://www.seetheunseen.xyz/category/fall2017/
 
-# Fri Nov 9 Testing for Dress Rehearsal @IAC
+bigscreens)
+
+# Fri Nov 17 Testing for Dress Rehearsal @
+   * 2-3:30PM
+      * Team 1
+      * Team 2
+   * 3:30-5PM
+      * Team 1
+      * Team 2
+   * 5PM Everyone else loads projects
+      * Projects loading at 5PM must be tested at ITP first
+   * 6PM Dress Rehearsal!
+
+# Fri Nov 10 Testing for Dress Rehearsal @IAC
    * 11AM-12:30PM
       * Ran & Stanlyn
       * Akmyrat, Elizabeth
@@ -94,4 +107,3 @@
    * 3-4PM: Elizabeth/Akmyrat
    * 4-5PM: Jeff/Danni/Yasmin
    * 5-6PM: Mayukh, Mindy and Utsav
-
