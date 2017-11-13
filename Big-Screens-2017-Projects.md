@@ -21,6 +21,10 @@ bigscreens)
       * Team 2
    * 5PM Everyone else loads projects
       * Projects loading at 5PM must be tested at ITP first
+      * Team 1
+      * Team 2
+      * Team 3
+      * Team 4
    * 6PM Dress Rehearsal!
 
 # Fri Nov 10 Testing for Dress Rehearsal @IAC
