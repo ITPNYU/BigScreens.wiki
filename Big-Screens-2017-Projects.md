@@ -11,7 +11,7 @@
 
 bigscreens)
 
-# Fri Nov 17 Testing for Dress Rehearsal @
+# Fri Nov 17 Testing for Dress Rehearsal @IAC
    * 2-3:30PM
       * Team 1
       * Team 2
