@@ -23,7 +23,7 @@ bigscreens)
       * Projects loading at 5PM must be tested at ITP first
       * Jeff and Danni
       * Team 2
-      * Team 3
+      * Ran & Stanlyn
       * Team 4
    * 6PM Dress Rehearsal!
 
