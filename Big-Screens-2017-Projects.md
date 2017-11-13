@@ -18,7 +18,7 @@ bigscreens)
       * Team 2
    * 3:30-5PM
       * Team 1 michael and yeseul
-      * Team 2
+      * Team 2 Utsav, Mayukh, Mindy
    * 5PM Everyone else loads projects
       * Projects loading at 5PM must be tested at ITP first
       * Team 1
