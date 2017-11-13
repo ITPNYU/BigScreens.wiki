@@ -12,13 +12,13 @@
 bigscreens)
 
 # Tentative Fri Nov 17 Testing for Dress Rehearsal @IAC: Don't sign up yet.
-   * 1:30-3PM
+   * 1PM: Testing Credits
+   * 2-3:30PM
       * Team 1
       * Team 2
-   * 3:00-4:30PM
+   * 3:30-5PM
       * Team 1
       * Team 2
-   * 4:30-5PM Testing Credits
    * 5PM Everyone else loads projects
       * Projects loading at 5PM must be tested at ITP first
    * 6PM Dress Rehearsal!
