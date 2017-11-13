@@ -24,7 +24,7 @@ bigscreens)
       * Jeff and Danni
       * Team 2
       * Ran & Stanlyn
-      * Team 4
+      * Yanlin & Siman
    * 6PM Dress Rehearsal!
 
 # Fri Nov 10 Testing for Dress Rehearsal @IAC
