@@ -22,7 +22,7 @@ bigscreens)
    * 5PM Everyone else loads projects
       * Projects loading at 5PM must be tested at ITP first
       * Jeff and Danni
-      * Team 2
+      * Dongchan & Dale & Younho & Yun
       * Ran & Stanlyn
       * Yanlin & Siman
    * 6PM Dress Rehearsal!
