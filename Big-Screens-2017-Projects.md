@@ -13,12 +13,14 @@ bigscreens)
 
 # Fri Nov 17 Testing for Dress Rehearsal @IAC
    * 1PM: Testing Credits
+   * 1:45PM
+      * Yunho, Younho, Dale, Dongchan
    * 2-3:30PM
-      * Team 1 Elizabeth, Akmyrat
       * Team 2 bryan, chloe, qiao
    * 3:30-5PM
       * Team 1 michael and yeseul
-      * Team 2 Utsav, Mayukh, Mindy
+      * Team 2 Elizabeth, Akmyrat
+      * Team 3 Utsav, Mayukh, Mindy
    * 5PM Everyone else loads projects
       * Projects loading at 5PM must be tested at ITP first
       * Jeff and Danni
