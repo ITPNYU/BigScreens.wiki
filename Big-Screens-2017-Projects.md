@@ -16,7 +16,7 @@ bigscreens)
       * Team 1 
       * Team 2
    * 1:30-3PM:
-      * Team 1
+      * Danni and Jeff
       * Bryan, Qiao, Chloe
 
 #### If you only need to take a look at what you've done.
