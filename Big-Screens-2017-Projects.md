@@ -27,7 +27,7 @@ bigscreens)
    * 4-4:30PM
       * Team 1 
    * 4:30-5PM
-      * Team 1 
+      * Ran & Stanlyn
 
 # Fri Nov 17 Testing for Dress Rehearsal @IAC
    * 1PM: Testing Credits
