@@ -13,11 +13,11 @@ bigscreens)
 # Thurs Nov 30 FINAL TESTING @IAC
 #### If you need to test + work + test + work...
    * Noon-1:30PM: 
-      * Team 1 
+      * Bryan, Qiao, Chloe
       * Team 2
    * 1:30-3PM:
       * Danni and Jeff
-      * Bryan, Qiao, Chloe
+      * Team 2
 
 #### If you only need to take a look at what you've done.
    * 3-3:30PM
