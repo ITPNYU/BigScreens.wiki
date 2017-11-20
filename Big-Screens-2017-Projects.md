@@ -21,7 +21,7 @@ bigscreens)
 
 #### If you only need to take a look at what you've done.
    * 3-3:30PM
-      * Team 1
+      * Yanlin & Siman
    * 3:30-4PM
       * Team 1
    * 4-4:30PM
