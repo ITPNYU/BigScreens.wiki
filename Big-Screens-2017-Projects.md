@@ -17,7 +17,7 @@ bigscreens)
       * Team 2 DDYY
    * 1:30-3PM:
       * Danni and Jeff
-      * Team 2
+      * michael and yeseul 
 
 #### If you only need to take a look at what you've done.
    * 3-3:30PM
@@ -27,7 +27,7 @@ bigscreens)
    * 4-4:30PM
       * Team 1 
    * 4:30-5PM
-      * Team 1 michael and yeseul 
+      * Team 1 
 
 # Fri Nov 17 Testing for Dress Rehearsal @IAC
    * 1PM: Testing Credits
