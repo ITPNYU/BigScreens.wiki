@@ -1,5 +1,6 @@
 ### Format
-- Dimensions: 11520x1080 (972 of which are viewable)
+- Full Dimensions: 11520 x 1080 (972 of which are viewable)
+- 2/3rds Dimensions: 7680 x 720 (648 of which are viewable)
 - Bottom 108-ish pixels are cut-off
 - "Audience Center" is ~44% of the width and ~45% of the height
 - See [Column Layout](http://itp.nyu.edu/varwiki/BigScreens/Columns)
@@ -11,6 +12,10 @@
 - H.264 does not support the resolution we need!
 - Rendering out to 50% resolution looks fine in highly textured / "photo-realistic" video 
 - **IMPORTANT** Render a 10s clip for testing before rendering your whole timeline
+
+### Sound
+- Export as Mono
+- Play the **entire** soundtrack and watch the levels to make sure it doesn't go into the red.
 
 #### Tutorials
 - [Tips for Shooting Video](https://github.com/ITPNYU/BigScreens/wiki/Tips-for-shooting-video)
