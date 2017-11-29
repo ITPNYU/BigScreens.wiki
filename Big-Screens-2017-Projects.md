@@ -23,7 +23,7 @@ bigscreens)
    * 3-3:30PM
       * Yanlin & Siman
    * 3:30-4PM
-      * Team 1
+      * Akmyrat and Elizabeth
    * 4-4:30PM
       * Team 1 
    * 4:30-5PM
