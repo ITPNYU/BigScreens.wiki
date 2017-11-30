@@ -25,7 +25,7 @@ bigscreens)
    * 3:30-4PM
       * Akmyrat and Elizabeth
    * 4-4:30PM
-      * Team 1 
+      * Mayukh, Utsav and Mindy 
    * 4:30-5PM
       * Ran & Stanlyn
 
