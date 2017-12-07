@@ -10,6 +10,20 @@
    * Yun, Younho, Dale & Dongchan: [blog](http://www.seetheunseen.xyz/category/fall2017/)
 
 bigscreens)
+
+# Fri Dec 8 Show Load-in!
+   * 12PM
+      * Team 1
+      * Team 2
+      * Team 3
+      * Team 4
+   * 12:30PM
+      * Team 1
+      * Team 2
+      * Team 3
+      * Team 4
+
+
 # Thurs Nov 30 FINAL TESTING @IAC
 #### If you need to test + work + test + work...
    * Noon-1:30PM: 
