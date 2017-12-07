@@ -18,7 +18,7 @@ bigscreens)
       * Team 3
       * Team 4
    * 12:30PM
-      * Team 1
+      * Danni and Jeff
       * Team 2
       * Team 3
       * Team 4
