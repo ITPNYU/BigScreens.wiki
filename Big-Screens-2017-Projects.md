@@ -20,7 +20,7 @@ bigscreens)
    * 12:30PM
       * Danni and Jeff
       * Bryan, Chloe and Yuqiao
-      * Team 3
+      * michael and yeseul
       * Team 4
 
 
