@@ -13,13 +13,13 @@ bigscreens)
 
 # Fri Dec 8 Show Load-in!
    * 12PM
-      * Team 1
+      * Yanlin and Siman
       * Team 2
       * Team 3
       * Team 4
    * 12:30PM
       * Danni and Jeff
-      * Team 2
+      * Bryan, Chloe and Yuqiao
       * Team 3
       * Team 4
 
