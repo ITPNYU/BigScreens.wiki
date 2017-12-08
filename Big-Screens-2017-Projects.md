@@ -14,7 +14,7 @@ bigscreens)
 # Fri Dec 8 Show Load-in!
    * 12PM
       * Yanlin and Siman
-      * Team 2
+      * DDYY
       * Team 3
       * Team 4
    * 12:30PM
