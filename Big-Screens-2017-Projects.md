@@ -15,7 +15,7 @@ bigscreens)
    * 12PM
       * Yanlin and Siman
       * DDYY
-      * Team 3
+      * Ran & Stanlyn 
       * Team 4
    * 12:30PM
       * Danni and Jeff
