@@ -1,7 +1,8 @@
 # Resolutions
    * Native Resolution: 24000x2160
    * Aspect Ratio: 11.11111 x 1
-   * Our Resolution: 10240 x 921.5
+
+## Our Resolution: 10240 x 921.5
 
 # Going Fullscreen
    * [Processing](https://processing.org/reference/fullScreen_.html)
