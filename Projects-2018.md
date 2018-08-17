@@ -10,3 +10,29 @@
    * 2-4PM
       * Team 5
       * Team 6
+
+### Week 3: Friday Sept 22
+   * Team 1
+      * Direction 1 (Title + 3 sentence description.)
+      * Direction 2 (Title + 3 sentence description.)
+      * Direction 3 (Title + 3 sentence description.)
+   * Team 2
+      * Direction 1 (Title + 3 sentence description.)
+      * Direction 2 (Title + 3 sentence description.)
+      * Direction 3 (Title + 3 sentence description.)
+   * Team 3
+      * Direction 1 (Title + 3 sentence description.)
+      * Direction 2 (Title + 3 sentence description.)
+      * Direction 3 (Title + 3 sentence description.)
+   * Team 4
+      * Direction 1 (Title + 3 sentence description.)
+      * Direction 2 (Title + 3 sentence description.)
+      * Direction 3 (Title + 3 sentence description.)
+   * Team 5
+      * Direction 1 (Title + 3 sentence description.)
+      * Direction 2 (Title + 3 sentence description.)
+      * Direction 3 (Title + 3 sentence description.)
+   * Team 6
+      * Direction 1 (Title + 3 sentence description.)
+      * Direction 2 (Title + 3 sentence description.)
+      * Direction 3 (Title + 3 sentence description.)
