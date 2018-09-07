@@ -3,7 +3,7 @@
 ### Basic Technical Specs on the space
 - 120 feet wide x 10.8 feet tall
 - Pixel Space: 10240 x 921.6 of 1440
-- 1 maxed out Dell Alienware Area-51 PC computer with 2 NVIDIA GTX 1080Ti graphics cards and an SLI Bridge.
+- 1 maxed out [Dell Alienware Area-51 PC](https://www.dell.com/en-us/shop/cty/pdp/spd/alienware-area51-r5) computer with 2 [NVIDIA GTX 1080Ti](https://www.nvidia.com/en-us/geforce/products/10series/geforce-gtx-1080-ti/) graphics cards and an SLI Bridge.
 
 LED Screen
 - Max resolution is actually 24,000 x 2160 - We're not using all of this but you can if you want to do pre-rendered content through their Watchout system.
