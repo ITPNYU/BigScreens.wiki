@@ -1,7 +1,7 @@
 **WORK IN PROGRESS**
 
 ### Basic Technical Specs
-- Raio is 11.11111 : 1
+- Ratio is 11.11111 : 1
 - 120 feet wide x 10.8 feet tall
 - Pixel Space: 10240 x 921.6 of 1440
 - 1 maxed out [Dell Alienware Area-51 PC](https://www.dell.com/en-us/shop/cty/pdp/spd/alienware-area51-r5) computer with 2 [NVIDIA GTX 1080Ti](https://www.nvidia.com/en-us/geforce/products/10series/geforce-gtx-1080-ti/) graphics cards and an SLI Bridge.
