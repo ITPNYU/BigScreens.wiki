@@ -86,6 +86,8 @@ LED Screen
 
 You can think of any immersive, architectural space as a narrative that unfolds over time because architecture is meant to be experienced over time. The line of sight is the arc of reveal. At any one moment, what can you see? What can't you see? What emerges over time? What disappears over time? Even a piece of architecture as basic as a hallway as a narrative arc.
 
+### Big Screens is an Exercise in Abstract Storytelling
+Because the scale distorts both time and space, you don't see things for what they are but what they represent. 
 
 
 ### Big Screens is a Party, a Performance, a Game.
