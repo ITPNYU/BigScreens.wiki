@@ -54,7 +54,7 @@ Christie LED Screen | [Christie Website](https://www.christiedigital.com/en-us/d
 ### Big Screens Magnifies Subjects and Objects
 * [Mount Rushmore](https://upload.wikimedia.org/wikipedia/commons/f/f3/Dean_Franklin_-_06.04.03_Mount_Rushmore_Monument_(by-sa)-3_new.jpg) v. [Roy Lichtenstein](http://www.artfinding.com/images/svv/1/664/roy_lichtenstein_roy_lichtenstein_19231997_crying_girl_1963-268-1.jpg) v.
  [Richard Avedon](http://3.bp.blogspot.com/-gOJ_Hj4q4lA/UAWasNPvJ6I/AAAAAAAAAwI/Lz5pDjctWGM/s1600/DSC_0794.jpg)
-* [Jeff Koons: Play Doh](http://transformingtheordinary.com/photos/playdoh/playdoh6.jpg)
+* [Jeff Koons: Play Doh](http://cdn.artobserved.com/2014/07/Play-doh-by-Jeff-Koons-at-The-Whitney.jpg)
 * Projects: [M1X3D 51GN4L5](https://vimeo.com/74660385) | [Giant Cursor - Conditions@1:00](https://vimeo.com/34868514) | [Flowering](https://vimeo.com/3004704)
 
 ### Big Screens Magnifies Textures
