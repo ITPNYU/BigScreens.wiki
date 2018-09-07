@@ -79,6 +79,7 @@ LED Screen
 
 #### Playing with time expressed through space.
    * Parthenon Frieze of [The 12 Labors of Hercules](https://upload.wikimedia.org/wikipedia/commons/4/48/Twelve_Labours_Altemps_Inv8642.jpg)
+   * What is the narrative arc of the [Guggenheim spiral?](https://www.expedia.com/Solomon-R-Guggenheim-Museum-Manhattan.d502070.Vacation-Attraction)
    * [Rauschenberg](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png) 
    * Project: [Breathe Life In](https://vimeo.com/37045155)
 
