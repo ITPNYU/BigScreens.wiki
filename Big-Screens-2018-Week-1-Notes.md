@@ -72,7 +72,9 @@ LED Screen
 * Bill Viola: [The Greeting](https://www.youtube.com/watch?v=Dg0IyGUVXaQ&list=PLWVIGsyLCc9UFP-UP5biC6BOilF0VLzd8) | [Emergence](https://www.youtube.com/watch?v=RTPf6mHKYD0)
 * Projects: [Pinball 1973](http://itp.fengyizhu.com/Pinball1973/)
 
-### Big Screens is The Space-Time Continuum
+***
+
+## Big Screens exists in The Space-Time Continuum
 > Because you can't see everything there is no such thing as simultaneous in this space.
 
 > Space means time.
@@ -86,11 +88,14 @@ LED Screen
 
 You can think of any immersive, architectural space as a narrative that unfolds over time because architecture is meant to be experienced over time. The line of sight is the arc of reveal. At any one moment, what can you see? What can't you see? What emerges over time? What disappears over time? Even a piece of architecture as basic as a hallway as a narrative arc.
 
-### Big Screens is an Exercise in Abstract Storytelling
+***
+
+## Big Screens is an Exercise in Abstract Storytelling
 Because the scale distorts both time and space, you don't see things for what they are but what they represent. 
 
+***
 
-### Big Screens is a Party, a Performance, a Game.
+## Big Screens is a Party, a Performance, a Game.
 * [Claptime](https://vimeo.com/2542561)
    * [Avner The Eccentric](https://www.youtube.com/watch?v=hEuUPLEqfbw)
 * [Splat!](https://vimeo.com/61396508)
