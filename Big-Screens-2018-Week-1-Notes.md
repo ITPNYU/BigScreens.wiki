@@ -1,6 +1,6 @@
 **WORK IN PROGRESS**
 
-### Basic Technical Specs on the space
+### Basic Technical Specs
 - Raio is 11.11111 : 1
 - 120 feet wide x 10.8 feet tall
 - Pixel Space: 10240 x 921.6 of 1440
