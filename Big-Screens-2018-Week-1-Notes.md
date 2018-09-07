@@ -79,7 +79,7 @@ LED Screen
 
 #### Playing with time expressed through space.
    * Parthenon Frieze of [The 12 Labors of Hercules](https://upload.wikimedia.org/wikipedia/commons/4/48/Twelve_Labours_Altemps_Inv8642.jpg)
-   * [Rauschenberg](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png) 
+   * Robert Rauschenberg's [Tireprint](http://classconnection.s3.amazonaws.com/788/flashcards/412788/png/automobile_tire_print1317492522782.png) 
    * What is the narrative arc of Frank Lloyd Wright's [Guggenheim spiral?](https://www.expedia.com/Solomon-R-Guggenheim-Museum-Manhattan.d502070.Vacation-Attraction)
    * Compared to Louis Kahn's [Bangladeshi Parliament](https://www.google.com/search?q=bangladesh+parliament+louis+kahn&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjw07yjiqndAhWMTd8KHf0IBFUQ_AUICigB&biw=1352&bih=960#imgdii=mP8gp0GJdAiM2M:&imgrc=invOAKF5lm9ybM:)
    * Project: [Breathe Life In](https://vimeo.com/37045155)
