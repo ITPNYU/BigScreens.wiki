@@ -1,14 +1,14 @@
 ## Tech specs for testing images:
-- In your dropbox folder, organize 100 images into 10 folders of 10 images each.
+- In your Google Drive folder, organize 100 images.
 - Formats: PNGs, JPGS, GIFs are fine. No TIFs.
-- Dimensions are 11520 x 1080 pixels, remember there's about 100 pixels cut off at the bottom.
-- Ratio: 10.67 : 1 (width:height)
+- Dimensions are 10240 x 922 pixels.
+- Ratio: 11.111 : 1 (width:height)
 - Again, 2/3rds size and 1/2 size look fine.
 
 ## Resources
 - [Column Layout](http://itp.nyu.edu/varwiki/BigScreens/Columns)
-- Layout images using *man_on_screen.psd* in _Utils2017>>Layouts_
-- Test images using *ImagePreview* in _Utils2017>>Tools>>_
+- Layout images using *person_on_screen.psd* in _Utils2018
+- Test images using Windows Photos
 
 ### 1. Try the opposite of what you’re going for.
 - Because you never know.
