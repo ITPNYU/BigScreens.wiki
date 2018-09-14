@@ -8,7 +8,7 @@
       * Team 3
       * Team 4
    * 2-4PM
-      * Team 5
+      * Team 5 (Kim, Fanni, Esther, Manuela)
       * Team 6
 
 ### Week 3: Friday Sept 22
