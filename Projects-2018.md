@@ -9,7 +9,7 @@
       * Team 4
    * 2-4PM
       * Team 5 (Kim, Fanni, Esther, Manuela)
-      * Team 6 (0 ideas)
+      * Team 6 (0 ideas(Yang, Ivy, Sarah, Nini))
 
 ### Week 3: Friday Sept 22
    * Team 1
