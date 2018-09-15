@@ -8,5 +8,5 @@
       * Jeff, Chian, Lu
       * Jarone, Nico, Annabel, Jack
    * 3-5PM
-      * Team 5 (Kim, Fanni, Esther, Manuela)
+      * Kim, Fanni, Esther, Manuela
       * Team 6 (0 ideas(Yang, Ivy, Sarah, Nini))
