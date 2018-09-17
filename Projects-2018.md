@@ -3,7 +3,7 @@
 ### Week 3: Friday Sept 21
    * 11-1PM
       * Alice, Chaery, Yu-Hsuan
-      * Team 4
+      * Hafi, Haiyi, Brandon, Ella
    * 1-3PM
       * Jeff, Chian, Lu
       * Jarone, Nico, Annabel, Jack
