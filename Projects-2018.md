@@ -9,4 +9,4 @@
       * Jarone, Nico, Annabel, Jack
    * 3-5PM
       * Kim, Fanni, Esther, Manuela
-      * Team 6 (0 ideas(Yang, Ivy, Sarah))
+      * Yang, Ivy, Sarah
