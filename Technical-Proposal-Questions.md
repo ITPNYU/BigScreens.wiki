@@ -1,4 +1,3 @@
-
    * What will you use to display content on the screen?
       * Pre-rendered video or animation.
       * Browser
@@ -11,6 +10,10 @@
       * From cameras
       * From your laptop
       * From audience phones
+   * Will you introduce other audio or visual elements to the space?
+      * Speakers?
+      * Projectors?
+      * ???
    * Will there be audience participation?
       * How will you collect data from audience?
    * Will you have performers in the space? How many?
