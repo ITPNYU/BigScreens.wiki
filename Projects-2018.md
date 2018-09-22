@@ -8,7 +8,7 @@
       * Ella, Haiyi, Brandon, Hafi
       * Team 2
    * 3-5PM
-      * Team 2
+      * Alice, Chaery, Yu-Hsuan
       * 0Ideas - Sarah, Ivy, Yang.
 
 ### Week 3: Friday Sept 21
