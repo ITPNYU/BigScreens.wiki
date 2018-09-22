@@ -19,5 +19,5 @@
       * Jeff, Chian, Lu
       * Jarone, Nico, Annabel, Jack
    * 3-5PM
-      * Team 1
+      * Kim, Fanni, Esther, Manuela
       * Yang, Ivy, Sarah
