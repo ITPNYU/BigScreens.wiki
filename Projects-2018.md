@@ -5,7 +5,7 @@
       * Kim, Fanni, Esther, Manuela
       * Team 1
    * 1-3PM
-      * Team 1
+      * Ella, Haiyi, Brandon, Hafi
       * Team 2
    * 3-5PM
       * Team 2
