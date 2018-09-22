@@ -1,5 +1,16 @@
 # Scheduling Time @IAC
 
+### Week 3: Friday Sept 28
+   * 11-1PM
+      * Team 1
+      * Team 1
+   * 1-3PM
+      * Team 1
+      * Team 2
+   * 3-5PM
+      * Jarone, Nico, Annabel, Jack
+      * Team 2
+
 ### Week 3: Friday Sept 21
    * 11-1PM
       * Alice, Chaery, Yu-Hsuan
