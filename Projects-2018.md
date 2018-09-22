@@ -6,7 +6,7 @@
       * Team 1
    * 1-3PM
       * Ella, Haiyi, Brandon, Hafi
-      * Team 2
+      * Chian, Lu, Jeff, Nini
    * 3-5PM
       * Alice, Chaery, Yu-Hsuan
       * 0Ideas - Sarah, Ivy, Yang.
