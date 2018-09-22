@@ -9,7 +9,7 @@
       * Team 2
    * 3-5PM
       * Team 2
-      * Team 1
+      * 0Ideas - Sarah, Ivy, Yang.
 
 ### Week 3: Friday Sept 21
    * 11-1PM
