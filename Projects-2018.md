@@ -8,8 +8,8 @@
       * Team 1
       * Team 2
    * 3-5PM
-      * Jarone, Nico, Annabel, Jack
-      * Kim, Fanni, Manuela, Esther
+      * Team 2
+      * Team 1
 
 ### Week 3: Friday Sept 21
    * 11-1PM
