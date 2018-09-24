@@ -10,5 +10,14 @@
    * Unity: [Screen.SetResolution](https://docs.unity3d.com/ScriptReference/Screen.SetResolution.html)
    * Unreal: [Set window size in Unreal](https://answers.unrealengine.com/questions/402265/new-version-doesnt-pay-attention-to-window-size.html)
 
+# Adobe After Effects
+   * 10240x922
+   * Mono Sound
+   * [Adobe Tutorials](https://helpx.adobe.com/after-effects/tutorials.html)
+
+# Video
+   * [Shooting Video](https://github.com/ITPNYU/BigScreens/wiki/Tips-for-shooting-video) https://github.com/ITPNYU/BigScreens/wiki/Tips-for-shooting-video
+   * [Stitching Video](https://github.com/ITPNYU/BigScreens/wiki/Stitching-Videos)
+   * [Premiere Tutorials](https://github.com/ITPNYU/BigScreens/wiki/Premiere-Tutorials)
 
 
