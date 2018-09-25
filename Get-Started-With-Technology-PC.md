@@ -20,7 +20,8 @@
 # Video
    * [Premiere Tutorials](https://github.com/ITPNYU/BigScreens/wiki/Premiere-Tutorials)
    * [Ultra-Panoramic Video](https://vimeo.com/161275976) | [Rig](http://zenslider.com/ultra-panoramic-timelapse-with-zenslider/)
-   * [Tips for Shooting Video](https://github.com/ITPNYU/BigScreens/wiki/Tips-for-shooting-video) 
+   * [Tips for Shooting Panoramic Video](https://github.com/ITPNYU/BigScreens/wiki/Tips-for-shooting-video) 
    * [Stitching Video](https://github.com/ITPNYU/BigScreens/wiki/Stitching-Videos)
+   * [360 Video Tutorial](https://itp.nyu.edu/residents/360-video-workshop/)
 
 
