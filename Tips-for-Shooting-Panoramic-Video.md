@@ -26,6 +26,7 @@ It depends on what you're shooting and the specs of your shooting space. I'd rec
 You can rent lenses from [Adorama](http://www.adorama.com/) for a reasonable price.
 
 Here are some good overviews of camera settings and shooting techniques:
-   * http://itp.nyu.edu/residents/video-documentation-doc-day-fall-2015/
+   * [Doc Day 2018](https://itp.nyu.edu/residents/itp-doc-day-2018/)
+   * [Doc Day 2015](http://itp.nyu.edu/residents/video-documentation-doc-day-fall-2015/)
    * https://docs.google.com/presentation/d/1DN_H2_nalsawV-KlqxVSYgyjaKJT6loELcd9dHbXUrs/edit#slide=id.p 
 
