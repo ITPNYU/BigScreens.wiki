@@ -18,8 +18,9 @@
    * [Adobe Tutorials](https://helpx.adobe.com/after-effects/tutorials.html)
 
 # Video
+   * [Premiere Tutorials](https://github.com/ITPNYU/BigScreens/wiki/Premiere-Tutorials)
+   * [Ultra-Panoramic Video](https://vimeo.com/161275976) | [Rig](http://zenslider.com/ultra-panoramic-timelapse-with-zenslider/)
    * [Shooting Video](https://github.com/ITPNYU/BigScreens/wiki/Tips-for-shooting-video) https://github.com/ITPNYU/BigScreens/wiki/Tips-for-shooting-video
    * [Stitching Video](https://github.com/ITPNYU/BigScreens/wiki/Stitching-Videos)
-   * [Premiere Tutorials](https://github.com/ITPNYU/BigScreens/wiki/Premiere-Tutorials)
 
 
