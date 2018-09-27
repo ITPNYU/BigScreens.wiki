@@ -2,17 +2,24 @@
    * Native Resolution: 24000x2160
    * Aspect Ratio: 11.11111 x 1
 
-## Our Resolution: 10240 x 921.5
+## Our Resolution: 10240 x 922
 
-# Going Fullscreen
-   * Processing
-      * size(10240, 922, P2D or P3D);
-      * surface.setLocation(0, 200);
-   * [OpenFrameworks](https://forum.openframeworks.cc/t/multi-display-fullscreen-0-9-0-osx/22010)
-   * Unity: 
-      * [Screen.SetResolution](https://docs.unity3d.com/ScriptReference/Screen.SetResolution.html)
-   * Unreal: 
-      * [Add this file](https://drive.google.com/open?id=1kieVtLc-wuRdoQHwHa5s2ZAjEpPXc3p8) to NoWindowsEditor/YourProjectName/Config
+# Real-time
+   * Compiled code should be compiled (e.g. Processing, OF, Unity, Unreal)
+   * You will set a specific window size (10240, 922)
+   * And a specific window location (TBD)
+
+### p5.js
+   * createCanvas(windowWidth, windowHeight);
+### Processing
+   * size(10240, 922, P2D or P3D);
+   * surface.setLocation(0, 200);
+### [OpenFrameworks]
+   * (https://forum.openframeworks.cc/t/multi-display-fullscreen-0-9-0-osx/22010)
+### Unity: 
+   * [Screen.SetResolution](https://docs.unity3d.com/ScriptReference/Screen.SetResolution.html)
+### Unreal: 
+   * [Add this file](https://drive.google.com/open?id=1kieVtLc-wuRdoQHwHa5s2ZAjEpPXc3p8) to NoWindowsEditor/YourProjectName/Config
 
 # Adobe After Effects
    * 10240x922
