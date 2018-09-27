@@ -9,10 +9,8 @@
    * [OpenFrameworks](https://forum.openframeworks.cc/t/multi-display-fullscreen-0-9-0-osx/22010)
    * Unity: 
       * [Screen.SetResolution](https://docs.unity3d.com/ScriptReference/Screen.SetResolution.html)
-      * [Display.SetParams](https://docs.unity3d.com/ScriptReference/Display.SetParams.html)
    * Unreal: 
-      * [Set window size in Unreal](https://answers.unrealengine.com/questions/402265/new-version-doesnt-pay-attention-to-window-size.html)
-      * [Compiling Unreal](https://docs.unrealengine.com/en-us/Programming/Development/CompilingProjects)
+      * [Add this file](https://drive.google.com/open?id=1kieVtLc-wuRdoQHwHa5s2ZAjEpPXc3p8) to <Project Folder>/Config
 
 # Adobe After Effects
    * 10240x922
