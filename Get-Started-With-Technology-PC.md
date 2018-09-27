@@ -14,7 +14,7 @@
 ### Processing
    * size(10240, 922, P2D or P3D);
    * surface.setLocation(0, 200);
-### [OpenFrameworks]
+### OpenFrameworks
    * (https://forum.openframeworks.cc/t/multi-display-fullscreen-0-9-0-osx/22010)
 ### Unity: 
    * [Screen.SetResolution](https://docs.unity3d.com/ScriptReference/Screen.SetResolution.html)
