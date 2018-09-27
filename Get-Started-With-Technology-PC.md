@@ -10,7 +10,7 @@
    * Unity: 
       * [Screen.SetResolution](https://docs.unity3d.com/ScriptReference/Screen.SetResolution.html)
    * Unreal: 
-      * [Add this file](https://drive.google.com/open?id=1kieVtLc-wuRdoQHwHa5s2ZAjEpPXc3p8) to <Project Folder>/Config
+      * [Add this file](https://drive.google.com/open?id=1kieVtLc-wuRdoQHwHa5s2ZAjEpPXc3p8) to NoWindowsEditor/YourProjectName/Config
 
 # Adobe After Effects
    * 10240x922
