@@ -6,7 +6,7 @@
 
 # Going Fullscreen
    * Processing
-      * size(10240, 922, P2D or P3D)
+      * size(10240, 922, P2D or P3D);
       * surface.setLocation(0, 200);
    * [OpenFrameworks](https://forum.openframeworks.cc/t/multi-display-fullscreen-0-9-0-osx/22010)
    * Unity: 
