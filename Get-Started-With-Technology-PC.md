@@ -22,7 +22,8 @@
    * [Add this file](https://drive.google.com/open?id=1kieVtLc-wuRdoQHwHa5s2ZAjEpPXc3p8) to NoWindowsEditor/YourProjectName/Config
 
 # Adobe After Effects
-   * 10240x922
+   * [Take a look at the template](https://drive.google.com/open?id=1-CiC4NBqW9KO-M-kVcU1hSze3gpINA8l)
+   * Resolution: 10240x922
    * Mono Sound
    * [Adobe Tutorials](https://helpx.adobe.com/after-effects/tutorials.html)
 
