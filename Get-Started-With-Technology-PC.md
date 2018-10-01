@@ -5,7 +5,7 @@
 ## Our Resolution: 10240 x 922
 
 # Real-time
-   * Compiled code should be compiled (e.g. Processing, OF, Unity, Unreal)
+   * Compiled code should be compiled FOR WINDOWS (e.g. Processing, OF, Unity, Unreal)
    * You will set a specific window size (10240, 922)
    * And a specific window location (TBD)
 
