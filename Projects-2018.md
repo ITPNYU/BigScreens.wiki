@@ -1,12 +1,14 @@
 # Scheduling Time
 
 ### Week 5 Friday Oct 5
-   * Noon - 1:30PM: Coding Tutorial
+   * **Noon - 1:30PM: Coding Tutorial**
       * Frameworks: p5, Processing and OpenFrameworks
       * Topics: Sizing, Position and Scaling Windows, OSC Communication to get data from the lobby to the screen.
-   * 1:30PM - 3PM: Editing Tutorial
+      * Please bring a laptop to follow along.
+   * **1:30PM - 3PM: Editing Tutorial**
       * Tools: AfterEffects and Premiere
       * Topics: Importing content. Basic editing and animation.
+      * Please bring or checkout a production laptop that has After Effects and Premier installed on it.
 
 ### Week 4 Friday Sept 28
    * 11-1PM
