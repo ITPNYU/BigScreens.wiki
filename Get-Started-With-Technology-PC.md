@@ -10,10 +10,10 @@
    * And a specific window location (TBD)
 
 ### p5.js
-   * createCanvas(windowWidth, windowHeight);
-### Processing
-   * size(10240, 922, P2D or P3D);
-   * surface.setLocation(0, 200);
+   * Size and Scale Example | [Sketch](https://editor.p5js.org/mimi/sketches/SJQRwhycX)
+### Processing | [Folder] (https://drive.google.com/open?id=1KcKY26JPrkUXZRNebk-5YJy_uKvNfbNG)
+   * Size and Scale Example [Sketch](https://drive.google.com/open?id=1KuTLBYwjTx4WtvWPkoCLT5VBu9OpI2s8)
+   * OSC Example | [Sketch](https://drive.google.com/open?id=1VnS1oA93pd1wBHY6_UPj-J1_jqYJEg9-)
 ### OpenFrameworks
    * [Set and Position Window](https://openframeworks.cc/learning/01_basics/how_to_set_the_dimensions_of_the_window/)
 ### Unity: 
