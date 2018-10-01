@@ -13,8 +13,8 @@
    * **1:30PM - 3PM: Editing Tutorial**
       * Tools: AfterEffects and Premiere
       * Topics: Importing content. Basic editing and animation.
-      * Please bring or checkout a production laptop that has After Effects and Premier installed on it.
-      * Please install Google Photos on your phone and link it to your NYU account so you can easily access photos and videos from your phone.
+      * Bring or checkout a production laptop that has After Effects and Premier installed on it.
+      * Install Google Photos on your phone and link it to your NYU account so you can easily access photos and videos from your phone.
 
 ### Week 4 Friday Sept 28
    * 11-1PM
