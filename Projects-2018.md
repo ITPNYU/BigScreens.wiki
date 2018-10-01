@@ -5,7 +5,11 @@
    * **Noon - 1:30PM: Coding Tutorial**
       * Frameworks: p5, Processing and OpenFrameworks
       * Topics: Sizing, Position and Scaling Windows, OSC Communication to get data from the lobby to the screen.
-      * Please bring a laptop to follow along.
+      * To prepare...bring a laptop.
+         * Create an p5 editor account if you don’t have one: https://editor.p5js.org/
+         * Download Processing: https://processing.org/download/
+         * Download Visual Studio for OpenFrameworks: https://openframeworks.cc/setup/vs/
+         * BRING A WINDOWS LAPTOP IF YOU ARE INTERESTED IN OPENFRAMEWORKS
    * **1:30PM - 3PM: Editing Tutorial**
       * Tools: AfterEffects and Premiere
       * Topics: Importing content. Basic editing and animation.
