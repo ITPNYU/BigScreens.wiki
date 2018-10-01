@@ -1,6 +1,7 @@
 # Scheduling Time
 
 ### Week 5 Friday Oct 5
+   * Location: Conference Room
    * **Noon - 1:30PM: Coding Tutorial**
       * Frameworks: p5, Processing and OpenFrameworks
       * Topics: Sizing, Position and Scaling Windows, OSC Communication to get data from the lobby to the screen.
