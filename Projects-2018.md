@@ -1,6 +1,14 @@
-# Scheduling Time @IAC
+# Scheduling Time
 
-### Week 3: Friday Sept 28
+### Week 5 Friday Oct 5
+   * Noon - 1:30PM: Coding Tutorial
+      * Frameworks: p5, Processing and OpenFrameworks
+      * Topics: Sizing, Position and Scaling Windows, OSC Communication to get data from the lobby to the screen.
+   * 1:30PM - 3PM: Editing Tutorial
+      * Tools: AfterEffects and Premiere
+      * Topics: Importing content. Basic editing and animation.
+
+### Week 4 Friday Sept 28
    * 11-1PM
       * Kim, Fanni, Esther, Manuela
       * Alice, Chaery, Yu-Hsuan
