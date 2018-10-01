@@ -16,6 +16,8 @@
    * OSC Example | [Sketch](https://drive.google.com/open?id=1VnS1oA93pd1wBHY6_UPj-J1_jqYJEg9-)
 ### OpenFrameworks
    * [Set and Position Window](https://openframeworks.cc/learning/01_basics/how_to_set_the_dimensions_of_the_window/)
+   * [Scaling]: [Documentation](https://forum.openframeworks.cc/t/scaling-entire-application/18903
+https://openframeworks.cc/documentation/graphics/ofGraphics/#show_ofScale) | [Discussion](https://openframeworks.cc/documentation/graphics/ofGraphics/#show_ofScale)
 ### Unity: 
    * [Screen.SetResolution](https://docs.unity3d.com/ScriptReference/Screen.SetResolution.html)
 ### Unreal: 
