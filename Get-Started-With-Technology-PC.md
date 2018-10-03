@@ -37,7 +37,7 @@
 ## Adobe After Effects
    * [Take a look at the template](https://drive.google.com/open?id=1LOXUmlXtvkJ28C8keOd73h-j22YKayEl)
    * Resolution: 8192x740
-   * Export to Media Encoder
+   * File >> Export >> Add to to Media Encoder Queue
    * Video Codec: HVEC (H.265)
    * Audio Channels: Mono Sound
    * [Adobe Tutorials](https://helpx.adobe.com/after-effects/tutorials.html)
