@@ -27,6 +27,7 @@
 # Pre-Rendered Content
    * You will probably need to acquire an external USB hard drive
    * And [format it to work with both Mac and PC](https://support.apple.com/guide/disk-utility/format-a-disk-for-windows-computers-dskutl1010/mac)
+   * Budget 1 week to 10 days for just rendering depending on what you're doing.
 
 ## Using IAC's Watchout System
    * After Effects templates coming soon
