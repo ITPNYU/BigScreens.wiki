@@ -28,6 +28,11 @@
    * You will probably need to acquire an external USB hard drive
    * And [format it to work with both Mac and PC](https://support.apple.com/guide/disk-utility/format-a-disk-for-windows-computers-dskutl1010/mac)
 
+## Using IAC's Watchout System
+   * After Effects templates coming soon
+   * Full resolution: 24,000 x 2160 (not recommended)
+   * Half resolution: 12,000 x 1080
+
 ## Adobe After Effects
    * [Take a look at the template](https://drive.google.com/open?id=1LOXUmlXtvkJ28C8keOd73h-j22YKayEl)
    * Resolution: 8192x740
