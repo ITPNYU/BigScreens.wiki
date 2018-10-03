@@ -29,9 +29,11 @@
    * And [format it to work with both Mac and PC](https://support.apple.com/guide/disk-utility/format-a-disk-for-windows-computers-dskutl1010/mac)
 
 ## Adobe After Effects
-   * [Take a look at the template](https://drive.google.com/open?id=1-CiC4NBqW9KO-M-kVcU1hSze3gpINA8l)
-   * Resolution: 10240x922
-   * Mono Sound
+   * [Take a look at the template](https://drive.google.com/open?id=1LOXUmlXtvkJ28C8keOd73h-j22YKayEl)
+   * Resolution: 8192x740
+   * Export to Media Encoder
+   * Video Codec: HVEC (H.265)
+   * Audio Channels: Mono Sound
    * [Adobe Tutorials](https://helpx.adobe.com/after-effects/tutorials.html)
 
 ## Video
