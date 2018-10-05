@@ -15,10 +15,16 @@
    * Size and Scale Example [Sketch](https://drive.google.com/open?id=1KuTLBYwjTx4WtvWPkoCLT5VBu9OpI2s8)
    * OSC Example | [Sketch](https://drive.google.com/open?id=1VnS1oA93pd1wBHY6_UPj-J1_jqYJEg9-)
 ### OpenFrameworks | [Folder](https://drive.google.com/open?id=1sIsF2m21WiRCXH184lRPle1RGj-C5Jj9)
-   * [OF Set-up with Visual Studio](https://openframeworks.cc/setup/vs/)
-   * [Installation F&A](https://www.notion.so/yeseul/Setting-Up-openFrameworks-on-Visual-Studio-36c008e2592d4a54944d907bafe562ed)
-   * [If the above doesn't work... this worked for me](https://www.notion.so/yeseul/it-worked-for-me-Setting-up-OpenFrameworks-on-Visual-Studio-5a0dd79b46ff4c68b95184ad056ab6c2)
-   * Examples coming soon!
+   * Setting Up oF on Visual Studio
+   ** [OF Set-up with Visual Studio](https://openframeworks.cc/setup/vs/)
+   ** [Installation F&A](https://www.notion.so/yeseul/Setting-Up-openFrameworks-on-Visual-Studio-36c008e2592d4a54944d907bafe562ed)
+   ** [If the above doesn't work... this worked for me](https://www.notion.so/yeseul/it-worked-for-me-Setting-up-OpenFrameworks-on-Visual-Studio-5a0dd79b46ff4c68b95184ad056ab6c2)
+   * Examples in the [Folder](https://drive.google.com/open?id=1sIsF2m21WiRCXH184lRPle1RGj-C5Jj9)
+   ** An Empty Example for the Big Screen
+   ** Size and Scale Example
+   ** OSC Sender
+   ** OSC Receiver
+
    * [Set and Position Window](https://openframeworks.cc/learning/01_basics/how_to_set_the_dimensions_of_the_window/)
    * Scaling: [ofScale(h,v)](https://forum.openframeworks.cc/t/scaling-entire-application/18903) | [Discussion](https://openframeworks.cc/documentation/graphics/ofGraphics/#show_ofScale)
 ### Unity: 
