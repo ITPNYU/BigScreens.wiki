@@ -30,10 +30,12 @@
    * [Screen.SetResolution](https://docs.unity3d.com/ScriptReference/Screen.SetResolution.html)
    * You can build for Windows from a Mac. However, you may need to [install the module.](https://forum.unity.com/threads/missing-a-module-just-reopen-the-download-assistant.378077/)
 ### Unreal: 
-   * When working, you can set window size for Play in Standalone Game in Play>>Advanced Settings.
-   * You have to build for Windows from a Windows machine.
-   * Working on your screen: 1920x173
-   * [Add this file](https://drive.google.com/open?id=1kieVtLc-wuRdoQHwHa5s2ZAjEpPXc3p8) to NoWindowsEditor/YourProjectName/Config
+   * When working, you can set window size for "Play in New Editor Window" mode in Play>>Advanced Settings.
+   * Working on your laptop screen: 1920x173
+   * Working on Big Screens: 10240x922
+   * Compiling:
+      * You have to build for Windows from a Windows machine.
+      * [Add this file](https://drive.google.com/open?id=1kieVtLc-wuRdoQHwHa5s2ZAjEpPXc3p8) to NoWindowsEditor/YourProjectName/Config
 
 # Pre-Rendered Content
    * You will probably need to acquire an external USB hard drive
@@ -62,11 +64,14 @@
    * [360 Video Tutorial](https://itp.nyu.edu/residents/360-video-workshop/)
 
 ## Unreal
-   * Maximum resolution is 7680x720
-   * Working on your screen: 1920x173
-   * Exporting movie: 7680x691
-   * [Create Render Sequence](https://docs.unrealengine.com/en-US/Engine/Sequencer/Overview)
-   * [Export as Movie](https://docs.unrealengine.com/en-US/Engine/Sequencer/Workflow/CustomRenderPass)
-   * Resize and render out in After Effects.
+   * When working, you can set window size for "Play in New Editor Window" mode in Play>>Advanced Settings.
+      * Working on your laptop screen: 1920x173
+      * Working on Big Screens: 10240x922
+   * Exporting pre-rendered content
+      * Maximum width is 7680
+      * Exporting movie: 7680x691
+      * [Create Render Sequence](https://docs.unrealengine.com/en-US/Engine/Sequencer/Overview)
+      * [Export as Movie](https://docs.unrealengine.com/en-US/Engine/Sequencer/Workflow/CustomRenderPass)
+      * Resize and render out in After Effects.
 
 
