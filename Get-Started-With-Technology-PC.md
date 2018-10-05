@@ -45,7 +45,8 @@
    * Half resolution: 12,000 x 1080
 
 ## Adobe After Effects
-   * [Take a look at the template](https://drive.google.com/open?id=1LOXUmlXtvkJ28C8keOd73h-j22YKayEl)
+   * [Take a look at the template for CC 2018](https://drive.google.com/open?id=1LOXUmlXtvkJ28C8keOd73h-j22YKayEl)
+   * [Take a look at the template for CC 2014-2017](https://drive.google.com/open?id=1MLFeszyp7jK1n8kj2-y6Q2sIx3oxGh4E)
    * Resolution: 8192x740
    * File >> Export >> Add to to Media Encoder Queue
    * Video Codec: HVEC (H.265)
