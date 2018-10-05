@@ -32,6 +32,7 @@
 ### Unreal: 
    * When working, you can set window size for Play in Standalone Game in Play>>Advanced Settings.
    * You have to build for Windows from a Windows machine.
+   * Working on your screen: 1920x173
    * [Add this file](https://drive.google.com/open?id=1kieVtLc-wuRdoQHwHa5s2ZAjEpPXc3p8) to NoWindowsEditor/YourProjectName/Config
 
 # Pre-Rendered Content
@@ -62,6 +63,8 @@
 
 ## Unreal
    * Maximum resolution is 7680x720
+   * Working on your screen: 1920x173
+   * Exporting movie: 7680x691
    * [Create Render Sequence](https://docs.unrealengine.com/en-US/Engine/Sequencer/Overview)
    * [Export as Movie](https://docs.unrealengine.com/en-US/Engine/Sequencer/Workflow/CustomRenderPass)
    * Resize and render out in After Effects.
