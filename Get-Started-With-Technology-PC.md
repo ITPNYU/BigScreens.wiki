@@ -53,4 +53,10 @@
    * [Stitching Video](https://github.com/ITPNYU/BigScreens/wiki/Stitching-Videos)
    * [360 Video Tutorial](https://itp.nyu.edu/residents/360-video-workshop/)
 
+## Unreal
+   * Maximum resolution is 7680x720
+   * [Create Render Sequence](https://docs.unrealengine.com/en-US/Engine/Sequencer/Overview)
+   * [Export as Movie](https://docs.unrealengine.com/en-US/Engine/Sequencer/Workflow/CustomRenderPass)
+   * Resize and render out in After Effects.
+
 
