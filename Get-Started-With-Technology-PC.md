@@ -24,7 +24,6 @@
        * Size and Scale Example
        * OSC Sender
        * OSC Receiver
-
    * [Set and Position Window](https://openframeworks.cc/learning/01_basics/how_to_set_the_dimensions_of_the_window/)
    * Scaling: [ofScale(h,v)](https://forum.openframeworks.cc/t/scaling-entire-application/18903) | [Discussion](https://openframeworks.cc/documentation/graphics/ofGraphics/#show_ofScale)
 ### Unity: 
