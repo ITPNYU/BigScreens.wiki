@@ -25,6 +25,7 @@
    * [Screen.SetResolution](https://docs.unity3d.com/ScriptReference/Screen.SetResolution.html)
    * You can build for Windows from a Mac. However, you may need to [install the module.](https://forum.unity.com/threads/missing-a-module-just-reopen-the-download-assistant.378077/)
 ### Unreal: 
+   * When working, you can set window size for Play in Standalone Game in Play>>Advanced Settings.
    * You have to build for Windows from a Windows machine.
    * [Add this file](https://drive.google.com/open?id=1kieVtLc-wuRdoQHwHa5s2ZAjEpPXc3p8) to NoWindowsEditor/YourProjectName/Config
 
