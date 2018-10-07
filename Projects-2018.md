@@ -1,6 +1,14 @@
 # Scheduling Time
 
-### Week 5 Friday Oct 5
+### Week 6 Thursday Oct 11 @IAC
+   * 11AM: Fanni, Kim, Esther, Manuela 
+   * Noon: Nico, Jarone, Jack, Annabel
+   * 1PM: Ivy, Yang, Sarah
+   * 2PM: Chaery, Yu-Hsuan, Alice
+   * 3PM: Brandon, Haiyi, Ella, Hafi 
+   * 4PM: Nini, Chian, Lu, Jeff
+
+### Week 5 Friday Oct 5 @ITP
    * Location: Conference Room
    * **Noon - 1:30PM: Coding Tutorial**
       * Frameworks: p5, Processing and OpenFrameworks
