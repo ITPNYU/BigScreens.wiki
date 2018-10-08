@@ -54,6 +54,7 @@
    * File >> Export >> Add to to Media Encoder Queue
    * Video Codec: HVEC (H.265)
    * Audio Channels: Mono Sound
+   * [Screen Capture of Jenny's Tutorial](https://drive.google.com/file/d/1m5u4ihLLfrM6K3ppovtZCktKIzRztEyn/view)
    * [Adobe Tutorials](https://helpx.adobe.com/after-effects/tutorials.html)
 
 ## Video
