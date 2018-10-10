@@ -19,6 +19,8 @@
        * [OF Set-up with Visual Studio](https://openframeworks.cc/setup/vs/)
        * [Installation F&A](https://www.notion.so/yeseul/Setting-Up-openFrameworks-on-Visual-Studio-36c008e2592d4a54944d907bafe562ed)
        * [If the above doesn't work... this worked for me](https://www.notion.so/yeseul/it-worked-for-me-Setting-up-OpenFrameworks-on-Visual-Studio-5a0dd79b46ff4c68b95184ad056ab6c2)
+   * Creating oF project on Visual Studio
+       * [Video Tutorial](https://www.youtube.com/watch?v=BS99un8daTU&feature=youtu.be)
    * Examples in the [Folder](https://drive.google.com/open?id=1sIsF2m21WiRCXH184lRPle1RGj-C5Jj9)
        * An Empty Example to display on the Big Screen
        * Size and Scale Example
