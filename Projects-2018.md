@@ -9,7 +9,7 @@
       * Team2: Alice, Chaery, Yu-Hsuan
    * 4:30-6:30PM
       * Team 1: Nico, Jarone, Jack, Annabel
-      * Team 2
+      * Team 2: Chian, Jeff, Nini, Lu
 
 ### Week 6 Thursday Oct 11 @IAC
    * 11AM: Fanni, Kim, Esther, Manuela 
