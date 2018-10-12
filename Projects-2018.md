@@ -2,7 +2,7 @@
 
 ### Week 7 Friday Oct 19 @IAC
    * 12:30-2:30PM
-      * Team 1
+      * Team 1: Kim, Fanni, Manuela, Esther
       * Team 2
    * 2:30-4:30PM
       * Team1: Ivy, Yang, Sarah
