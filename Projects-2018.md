@@ -1,5 +1,16 @@
 # Scheduling Time
 
+### Week 7 Friday Oct 19 @IAC
+   * 12:30-2:30PM
+      * Team 1
+      * Team 2
+   * 2:30-4:30PM
+      * Team 1
+      * Team 2
+   * 4:30-6:30PM
+      * Team 1
+      * Team 2
+
 ### Week 6 Thursday Oct 11 @IAC
    * 11AM: Fanni, Kim, Esther, Manuela 
    * Noon: Nico, Jarone, Jack, Annabel
