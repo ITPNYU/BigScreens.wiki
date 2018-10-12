@@ -6,7 +6,7 @@
       * Team 2
    * 2:30-4:30PM
       * Team1: Ivy, Yang, Sarah
-      * Team 2
+      * Team2: Alice, Chaery, Yu-Hsuan Lin
    * 4:30-6:30PM
       * Team 1: Nico, Jarone, Jack, Annabel
       * Team 2
