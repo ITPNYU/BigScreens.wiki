@@ -8,7 +8,7 @@
       * Team 1
       * Team 2
    * 4:30-6:30PM
-      * Team 1
+      * Team 1: Nico, Jarone, Jack, Annabel
       * Team 2
 
 ### Week 6 Thursday Oct 11 @IAC
