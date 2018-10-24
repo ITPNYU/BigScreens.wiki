@@ -1,5 +1,15 @@
 # Scheduling Time
 
+### Week 8: Friday Oct 26 Midterms@IAC!!! Load-in schedule
+   * 1-2PM
+      * AJJN
+      * EFKM
+      * BEHH
+   * 2-3PM
+      * CJLN
+      * ISY
+      * ACY
+ 
 ### Week 7 Friday Oct 19 @IAC
    * 12:30-2:30PM
       * Team 1: Kim, Fanni, Manuela, Esther
