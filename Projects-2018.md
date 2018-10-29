@@ -1,5 +1,13 @@
 # Scheduling Time
 
+### Week 9: Friday Nov 2 @IAC
+   * 11AM: Haiyi, Hafi, Ella, Brandon
+   * Noon: Team 2
+   * 1PM: Team 3
+   * 2PM: Team 4
+   * 3PM: Nico, Jarone, Jack, Annabel
+   * 4PM: Fanni, Kim, Esther, Manuela 
+
 ### Week 8: Friday Oct 26 Midterms@IAC!!! Load-in schedule
    * 1-2PM
       * AJJN
