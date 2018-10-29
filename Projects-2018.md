@@ -4,7 +4,7 @@
    * 11AM: Haiyi, Hafi, Ella, Brandon
    * Noon: Team 2
    * 1PM: Team 3
-   * 2PM: Team 4
+   * 2PM: ACY
    * 3PM: Nico, Jarone, Jack, Annabel
    * 4PM: Fanni, Kim, Esther, Manuela 
 
