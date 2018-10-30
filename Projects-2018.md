@@ -3,7 +3,7 @@
 ### Week 9: Friday Nov 2 @IAC
    * 11AM: Haiyi, Hafi, Ella, Brandon
    * Noon: Team 2
-   * 1PM: Team 3
+   * 1PM: Chian, Lu, Nini, Jeff
    * 2PM: Ivy, Sarah, Yang
    * 3PM: Nico, Jarone, Jack, Annabel
    * 4PM: Fanni, Kim, Esther, Manuela 
