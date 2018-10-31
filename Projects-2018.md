@@ -1,12 +1,15 @@
 # Scheduling Time
 
-### Week 9: Friday Nov 2 @IAC
-   * 11AM: Haiyi, Hafi, Ella, Brandon
-   * Noon: Team 2
-   * 1PM: Chian, Lu, Nini, Jeff
-   * 2PM: Alice, Chaery, Yu-Hsuan
-   * 3PM: Nico, Jarone, Jack, Annabel
-   * 4PM: Fanni, Kim, Esther, Manuela 
+### Week 9: Friday Nov 2 @ITP
+   * 3:20-4:20
+      * Team 1
+      * Team 2
+   * 4:20-5:20
+      * Team 1
+      * Team 2
+   * 5:20-6:20
+      * Team 1
+      * Team 2
 
 ### Week 8: Friday Oct 26 Midterms@IAC!!! Load-in schedule
    * 1-2PM
