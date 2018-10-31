@@ -3,7 +3,7 @@
 ### Week 9: Friday Nov 2 @ITP
    * 3:20-4:20
       * ACY
-      * Team 2
+      * BEHH
    * 4:20-5:20
       * EFKM
       * AJJN
