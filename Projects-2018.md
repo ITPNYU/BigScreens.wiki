@@ -4,7 +4,7 @@
    * 11AM: Haiyi, Hafi, Ella, Brandon
    * Noon: Team 2
    * 1PM: Chian, Lu, Nini, Jeff
-   * 2PM: Ivy, Sarah, Yang
+   * 2PM: Alice, Chaery, Yu-Hsuan
    * 3PM: Nico, Jarone, Jack, Annabel
    * 4PM: Fanni, Kim, Esther, Manuela 
 
