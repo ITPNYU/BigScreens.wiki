@@ -9,7 +9,7 @@
       * AJJN
    * 5:20-6:20
       * CJLN
-      * Team 2
+      * ISY
 
 ### Week 8: Friday Oct 26 Midterms@IAC!!! Load-in schedule
    * 1-2PM
