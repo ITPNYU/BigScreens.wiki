@@ -8,7 +8,7 @@
       * EFKM
       * AJJN
    * 5:20-6:20
-      * Team 1
+      * CJLN
       * Team 2
 
 ### Week 8: Friday Oct 26 Midterms@IAC!!! Load-in schedule
