@@ -5,7 +5,7 @@
       * Team 1
       * Team 2
    * 4:20-5:20
-      * Team 1
+      * EFKM
       * Team 2
    * 5:20-6:20
       * Team 1
