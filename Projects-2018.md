@@ -1,7 +1,7 @@
 # Scheduling Time
 
 ### Week 10 Friday Nov 9 @IAC
-   * 11AM: EFKM
+   * Noon: EFKM
    * 1PM: CNLJ
    * 2PM: Team 4
    * 3PM: ACY
