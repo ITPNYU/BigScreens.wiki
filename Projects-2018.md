@@ -5,7 +5,7 @@
    * Noon: Team 2
    * 1PM: Team 3
    * 2PM: Team 4
-   * 3PM: Team 5 
+   * 3PM: ACY
    * 4PM: AJJN
 
 ### Week 9: Friday Nov 2 @ITP
