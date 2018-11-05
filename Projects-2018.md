@@ -1,5 +1,13 @@
 # Scheduling Time
 
+### Week 10 Friday Nov 9 @IAC
+   * 11AM: Team 1
+   * Noon: Team 2
+   * 1PM: Team 3
+   * 2PM: Team 4
+   * 3PM: Team 5 
+   * 4PM: AJJN
+
 ### Week 9: Friday Nov 2 @ITP
    * 3:20-4:20
       * ACY
