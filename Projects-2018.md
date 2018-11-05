@@ -3,7 +3,7 @@
 ### Week 10 Friday Nov 9 @IAC
    * Noon: EFKM
    * 1PM: CNLJ
-   * 2PM: Team 4
+   * 2PM: ISY
    * 3PM: ACY
    * 4PM: AJJN
    * 5PM: BEHH
