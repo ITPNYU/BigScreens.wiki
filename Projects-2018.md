@@ -1,5 +1,14 @@
 # Scheduling Time
 
+### Week 11 Friday Nov 16 @IAC
+   
+   * 3:00PM: Work Session: Your team here
+   * 3:30PM: Work Session: Your team here
+   * 4:00PM: Work Session: Your team here
+   * 4:30PM: Work Session: Your team here
+   * 5PM: Load in final content
+   * 6PM: Dress Rehearsal
+
 ### Week 10 Friday Nov 9 @IAC
    * Noon: EFKM
    * 1PM: CNLJ
