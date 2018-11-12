@@ -4,7 +4,7 @@
    
    * 2:00PM: Work Session: Your team here
    * 2:30PM: Work Session: Your team here
-   * 3:00PM: Work Session: Your team here
+   * 3:00PM: ISY
    * 3:30PM: CNLJ
    * 4PM: Test credits
    * 5PM: Load in final content
