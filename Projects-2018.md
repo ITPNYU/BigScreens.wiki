@@ -2,10 +2,11 @@
 
 ### Week 11 Friday Nov 16 @IAC
    
+   * 2:00PM: Work Session: Your team here
+   * 2:30PM: Work Session: Your team here
    * 3:00PM: Work Session: Your team here
    * 3:30PM: Work Session: Your team here
-   * 4:00PM: Work Session: Your team here
-   * 4:30PM: Work Session: Your team here
+   * 4PM: Test credits
    * 5PM: Load in final content
    * 6PM: Dress Rehearsal
 
