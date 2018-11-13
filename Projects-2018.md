@@ -2,7 +2,7 @@
 
 ### Week 11 Friday Nov 16 @IAC
    
-   * 2:00PM: Work Session: Your team here
+   * 2:00PM: EFKM
    * 2:30PM: ACY
    * 3:00PM: ISY
    * 3:30PM: CNLJ
