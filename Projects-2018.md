@@ -4,7 +4,7 @@
    * 1:30PM
    * 2:00PM EFKM
    * 2:30PM
-   * 3:00PM
+   * 3:00PM AAJN
    * 3:30PM CJNL
    * 4:00PM Yeseul
    * 5:00PM BEHH
