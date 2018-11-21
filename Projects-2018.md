@@ -2,7 +2,7 @@
 
 ### Wednesday Nov 28 @IAC
    * 1:30PM
-   * 2:00PM
+   * 2:00PM EFKM
    * 2:30PM
    * 3:00PM
    * 3:30PM CJNL
