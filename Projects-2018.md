@@ -1,5 +1,14 @@
 # Scheduling Time
 
+### Wednesday Nov 28 @IAC
+   * 1:30PM
+   * 2:00PM
+   * 2:30PM
+   * 3:00PM
+   * 3:30PM
+   * 4:00PM Yeseul
+   * 5:00PM BEHH
+
 ### Week 11 Friday Nov 16 @IAC
    
    * 2:00PM: EFKM
