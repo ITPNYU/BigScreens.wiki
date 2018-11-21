@@ -9,4 +9,4 @@
 
 Your render will probably take longer than you are used to.
 
-[Screenshot of Settings](https://drive.google.com/file/d/1WnL2nHL6EUdzPdzUi32XEcNYmqUT8Yga/view?usp=sharing)
+See [Screenshot of Settings](https://drive.google.com/file/d/1WnL2nHL6EUdzPdzUi32XEcNYmqUT8Yga/view?usp=sharing) | [Comparison between h.265 and v9](https://drive.google.com/file/d/11dMqqekwpxcEd-JR7jBbus294rjzFCs8/view?usp=sharing).
