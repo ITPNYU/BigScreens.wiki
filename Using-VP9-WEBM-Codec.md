@@ -9,4 +9,4 @@
 
 Your render will probably take longer than you are used to.
 
-
+[Screenshot of Settings](https://drive.google.com/file/d/1WnL2nHL6EUdzPdzUi32XEcNYmqUT8Yga/view?usp=sharing)
