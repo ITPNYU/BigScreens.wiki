@@ -5,7 +5,7 @@
    * 2:00PM
    * 2:30PM
    * 3:00PM
-   * 3:30PM
+   * 3:30PM CJNL
    * 4:00PM Yeseul
    * 5:00PM BEHH
 
