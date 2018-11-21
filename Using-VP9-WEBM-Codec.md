@@ -6,7 +6,7 @@
    * In Codec Settings: Take the quality slider up to 100
    * Change Bit Depth to 12-bit
    * Check Maximum Render Quality at the bottom
-1 If you're still seeing banding, you can also try adding "-lossless 1" in the custom args box. However this will make your render take much longer.
+1 If you're still seeing banding, you can also try adding "-lossless 1" in the Custom Args box. However this will make your render take much longer.
 
 Your render will probably take longer than you are used to.
 
