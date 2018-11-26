@@ -1,7 +1,7 @@
 # Scheduling Time
 
 ### Wednesday Nov 28 @IAC
-   * 1:30PM
+   * 1:30PM ISY
    * 2:00PM EFKM
    * 2:30PM
    * 3:00PM AAJN
